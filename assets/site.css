@@ -908,6 +908,9 @@
       background: var(--bg-soft);
     }
     .footer-inner { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; justify-content: space-between; }
+    /* The brand takes a row of its own: with four link columns beside it the last one wrapped
+       under the others at desktop width. */
+    .footer-brand { flex: 1 1 100%; }
     .footer-brand p { color: var(--faint); font-size: 0.86rem; max-width: 380px; margin-top: 12px; }
     .footer-col h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--faint); margin-bottom: 14px; }
     .footer-col ul { display: grid; gap: 8px; }
@@ -1526,6 +1529,44 @@ section.tinted {
 .related-card:hover { transform: translateY(-3px); border-color: var(--border-strong); }
 .related-card h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .related-card p { color: var(--faint); font-size: 0.9rem; margin: 0; }
+
+/* Products hub. The card is the .insight-card recipe — gradient panel, hairline, large radius — as a
+   <div>, because it holds more than one link: a card that is itself a link cannot contain buttons.
+   So it does not lift on hover. The featured card (Podz.AI) spans the row and keeps the 2px
+   gradient rule on top all the time: the «riquadro in evidenza» of the visual vocabulary. */
+.product-list {
+  display: grid; gap: 20px; margin-top: 40px;
+  grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
+}
+.product-card {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column;
+  background: linear-gradient(170deg, var(--panel-2), var(--panel) 60%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+}
+.product-card.featured { grid-column: 1 / -1; border-color: var(--border-strong); }
+.product-card.featured::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gradient);
+}
+.product-card .kicker { margin-bottom: 10px; }
+.product-card h3 { font-size: 1.18rem; font-weight: 700; margin: 0 0 10px; }
+.product-card.featured h3 { font-family: var(--font-display); font-size: clamp(1.5rem, 2.6vw, 1.9rem); font-weight: 600; }
+.product-card p { color: var(--muted); font-size: 0.94rem; margin: 0; }
+.product-card.featured p { max-width: 720px; font-size: 1.02rem; }
+.product-card .tag { pointer-events: none; }
+/* The actions sit at the foot of the card, so the buttons line up across a row of cards. */
+.product-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;
+  margin-top: auto; padding-top: 22px;
+}
+.product-actions .card-link, .products-more .card-link { margin-top: 0; }
+.products-more {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 32px;
+}
+.products-more p { color: var(--muted); margin: 0; flex-basis: 100%; }
 
 /* The closing band sits on the page background, like the homepage contact section, with a hairline
    to separate it from the related pages above. */

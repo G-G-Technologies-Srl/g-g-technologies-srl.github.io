@@ -20,6 +20,8 @@ Contatti / Contact: info@ggtechnologies.sm
 
 - [DigiSense® — il framework di G&G Technologies](https://ggtechnologies.sm/digisense/index.md): DigiSense® è il framework registrato di G&G Technologies: la base tecnologica di ogni nostra implementazione con AI, sensori e robot.
 - [Podz.AI: l'AI che resta sul vostro computer](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI è la workstation AI personale sviluppata da G&G Technologies: l'AI lavora sul computer di chi ha dati riservati. Costruita sul framework DigiSense®.
+- [Prodotti: Podz.AI, Titanium e app gratuite](https://ggtechnologies.sm/prodotti/index.md): I prodotti di G&G Technologies: Podz.AI per l'intelligenza artificiale sul vostro computer, le utility della suite Titanium e le app gratuite nel browser.
+- [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium è la suite di app desktop di G&G Technologies: la pagina dei download elenca l'ultima versione di ogni app ed è anche il canale di aggiornamento delle app.
 
 ## Servizi e progetti (italiano)
 
@@ -78,6 +80,8 @@ Contatti / Contact: info@ggtechnologies.sm
 
 - [DigiSense® — the G&G Technologies framework](https://ggtechnologies.sm/en/digisense/index.md): DigiSense® is the registered G&G Technologies framework: the technology base under every implementation we build with AI, sensors and robots.
 - [Podz.AI: the AI that stays on your computer](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI is the personal AI workstation by G&G Technologies: AI that works on the computer of people with confidential data. Built on the DigiSense® framework.
+- [Products: Podz.AI, Titanium and free apps](https://ggtechnologies.sm/en/products/index.md): G&G Technologies products: Podz.AI for artificial intelligence on your own computer, the utilities of the Titanium suite and free apps in the browser.
+- [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium is the G&G Technologies desktop app suite: the download page lists the latest version of each app and is also the update channel for the apps.
 
 ## Services and projects (English)
 

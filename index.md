@@ -98,7 +98,7 @@ Sette corsi a programma definito, di quattro ore in due incontri: dall'uso profe
 
 - [Consultate i corsi](https://ggtechnologies.sm/formazione/)
 
-*Il nostro prodotto*
+*Il prodotto principale*
 
 ## Podz.AI — L'AI sul vostro computer. I dati restano dove sono.
 
@@ -124,6 +124,8 @@ Se un lavoro passa dal cloud, i dati personali possono essere mascherati prima d
 #### Specialisti con un clic
 
 Assistente Legale, Ricercatore Web, Screening CV: competenze pronte, come le app.
+
+[Tutti i prodotti di G&G, con le utility Titanium e le app gratuite →](https://ggtechnologies.sm/prodotti/)
 
 *Progetto in sviluppo*
 

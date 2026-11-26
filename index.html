@@ -1012,6 +1012,9 @@
       background: var(--bg-soft);
     }
     .footer-inner { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; justify-content: space-between; }
+    /* The brand takes a row of its own: with four link columns beside it the last one wrapped
+       under the others at desktop width. */
+    .footer-brand { flex: 1 1 100%; }
     .footer-brand p { color: var(--faint); font-size: 0.86rem; max-width: 380px; margin-top: 12px; }
     .footer-col h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--faint); margin-bottom: 14px; }
     .footer-col ul { display: grid; gap: 8px; }
@@ -1068,10 +1071,9 @@
 
       <div class="nav-links" id="navLinks">
         <a href="#services"><span class="it">Servizi</span></a>
+        <a class="it" href="/prodotti/">Prodotti</a>
         <a class="it" href="/formazione/">Formazione</a>
-        <a href="#podz">Podz.AI</a>
         <a class="it" href="/insights/">Insights</a>
-        <a class="it" href="/app/">App</a>
         <a class="it" href="/chi-siamo/">Chi siamo</a>
         <a href="#contact"><span class="it">Contatti</span></a>
       </div>
@@ -1375,7 +1377,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">
-            <span class="it">Il nostro prodotto</span>
+            <span class="it">Il prodotto principale</span>
             
           </div>
           <h2 class="it">Podz.AI — L'AI sul vostro computer.<br><span class="grad-text">I dati restano dove sono.</span></h2>
@@ -1459,6 +1461,10 @@
               </div>
             </div>
           </div>
+        </div>
+        <div class="reveal">
+          <a class="card-link it" href="/prodotti/">Tutti i prodotti di G&amp;G, con le utility Titanium e le app gratuite &rarr;</a>
+          
         </div>
       </div>
     </section>
@@ -1770,17 +1776,25 @@
         </div>
 
         <div class="footer-col">
-          <h4><span class="it">Prodotti e ricerca</span></h4>
+          <h4><span class="it">Prodotti</span></h4>
           <ul>
+            <li><a class="it" href="/prodotti/">Tutti i prodotti</a></li>
             <li><a class="it" href="/podz-ai/">Podz.AI</a></li>
-            <li><a class="it" href="/progetti/robot-assistenza-domiciliare/">Robot per l'assistenza domiciliare</a></li>
-            <li><a class="it" href="/digisense/">DigiSense&reg;</a></li>
-            <li><a class="it" href="/insights/">Insights</a></li>
             <li><a class="it" href="/app/">App gratuite</a></li>
             <li><a class="it" href="/app/installare/">Installare le app</a></li>
             <li><a href="https://ggtechnologies.sm/digisense-releases/" target="_blank" rel="noopener"><span class="it">Sito ufficiale Podz.AI</span></a></li>
             <li><a href="https://ggtechnologies.sm/digisense-releases/download.html" target="_blank" rel="noopener"><span class="it">Scaricate Podz.AI</span></a></li>
             <li><a href="https://github.com/G-G-Technologies-Srl/digisense-releases/releases" target="_blank" rel="noopener"><span class="it">Release Podz.AI</span></a></li>
+            <li><a class="it" href="https://ggtechnologies.sm/gg-releases/?lang=it" target="_blank" rel="noopener">Download Titanium</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4><span class="it">Ricerca</span></h4>
+          <ul>
+            <li><a class="it" href="/digisense/">DigiSense&reg;</a></li>
+            <li><a class="it" href="/progetti/robot-assistenza-domiciliare/">Robot per l'assistenza domiciliare</a></li>
+            <li><a class="it" href="/insights/">Insights</a></li>
           </ul>
         </div>
 

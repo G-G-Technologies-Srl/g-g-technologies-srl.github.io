@@ -98,7 +98,7 @@ Seven courses with a set programme, four hours in two sessions: from professiona
 
 - [See the courses](https://ggtechnologies.sm/en/training/)
 
-*Our product*
+*Our main product*
 
 ## Podz.AI — AI on your own computer. Your data stays where it is.
 
@@ -124,6 +124,8 @@ If a job goes through the cloud, personal data can be masked before it is sent.
 #### One-click specialists
 
 Legal Assistant, Web Researcher, CV Screening: ready-made expertise, like apps.
+
+[All G&G products, with the Titanium utilities and the free apps →](https://ggtechnologies.sm/en/products/)
 
 *Project in development*
 
