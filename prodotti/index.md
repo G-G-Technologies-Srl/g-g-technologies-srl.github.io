@@ -88,7 +88,7 @@ Ogni applicazione ha una pagina propria, che propone il file adatto al sistema i
 
 ### Titanium Monitor
 
-Titanium Monitor è un'utility per la barra dei menu di macOS. Mostra come vengono usati processore, scheda grafica, memoria, rete e disco, e indica che cosa sta rallentando il sistema.
+Titanium Monitor è un'utility per la barra dei menu di macOS. Mostra come vengono usati processore, GPU (il processore grafico), memoria, rete e disco, indica che cosa appesantisce il Mac e libera lo spazio occupato da cache e file residui, sempre passando dal Cestino. È gratuita, e lo resterà sempre.
 
 Gratuita · macOS
 
