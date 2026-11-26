@@ -15,6 +15,14 @@ We write about what we design and build: sensors, robots, artificial intelligenc
 
 The sources for each article are listed and verifiable at the foot of its page.
 
+*Software · 26 November 2026*
+
+### [Slow Mac: what to check](https://ggtechnologies.sm/en/insights/titanium-monitor-mac/)
+
+What causes a slow Mac: processor, memory, swap, a nearly full disk. How to read it, and free space with Titanium Monitor, a free system monitor.
+
+Software
+
 *Data · 10 November 2026*
 
 ### [Where a browser app keeps its data](https://ggtechnologies.sm/en/insights/browser-apps-data/)

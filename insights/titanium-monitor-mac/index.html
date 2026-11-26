@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mac lento: come scoprire che cosa lo rallenta — G&amp;G</title>
+  <meta name="description" content="Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.">
+  <meta name="author" content="Gian Angelo Geminiani">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1220">
+  <link rel="canonical" href="https://ggtechnologies.sm/insights/titanium-monitor-mac/">
+  <link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/insights/titanium-monitor-mac/">
+  <link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/titanium-monitor-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/titanium-monitor-mac/">
+  <link rel="alternate" type="text/markdown" href="https://ggtechnologies.sm/insights/titanium-monitor-mac/index.md">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="G&amp;G Technologies">
+  <meta property="og:title" content="Mac lento: come scoprire che cosa lo rallenta — G&amp;G">
+  <meta property="og:description" content="Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.">
+  <meta property="og:url" content="https://ggtechnologies.sm/insights/titanium-monitor-mac/">
+  <meta property="og:image" content="https://ggtechnologies.sm/assets/og-titanium-monitor-mac-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mac lento: come scoprire che cosa lo rallenta — G&amp;G">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="article:published_time" content="2026-11-26">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac lento: come scoprire che cosa lo rallenta — G&amp;G">
+  <meta name="twitter:description" content="Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.">
+  <meta name="twitter:image" content="https://ggtechnologies.sm/assets/og-titanium-monitor-mac-it.jpg">
+  <meta name="twitter:image:alt" content="Mac lento: come scoprire che cosa lo rallenta — G&amp;G">
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <script>
+    (function () {
+      var theme = '';
+      try { theme = localStorage.getItem('gg-theme') || ''; } catch (ignored) { /* unavailable */ }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/site.css?v=025.13b10e82">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ggtechnologies.sm/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights",
+        "item": "https://ggtechnologies.sm/insights/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mac lento: che cosa controllare",
+        "item": "https://ggtechnologies.sm/insights/titanium-monitor-mac/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Che cosa rende lento il Mac, e come scoprirlo con Titanium Monitor.",
+    "name": "Mac lento: che cosa controllare",
+    "url": "https://ggtechnologies.sm/insights/titanium-monitor-mac/",
+    "description": "Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.",
+    "inLanguage": "it",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "image": "https://ggtechnologies.sm/assets/og-titanium-monitor-mac-it.jpg",
+    "author": {
+      "@id": "https://ggtechnologies.sm/chi-siamo/#person",
+      "@type": "Person",
+      "name": "Gian Angelo Geminiani",
+      "url": "https://ggtechnologies.sm/chi-siamo/"
+    },
+    "publisher": {
+      "@id": "https://ggtechnologies.sm/#organization"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://ggtechnologies.sm/insights/titanium-monitor-mac/"
+    }
+  }
+]
+  </script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs></svg>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><linearGradient id="artEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent-strong)"/></linearGradient><linearGradient id="artPanel" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="var(--panel-2)"/><stop offset="0.6" stop-color="var(--panel)"/></linearGradient><radialGradient id="artGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="var(--glow-a)"/><stop offset="1" stop-color="var(--glow-a)" stop-opacity="0"/></radialGradient></defs></svg>
+  <a class="skip-link" href="#main">Contenuto principale</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigazione principale">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><linearGradient id="ggMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eecab"/><stop offset="1" stop-color="#10b981"/></linearGradient><mask id="ggWire"><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#fff" stroke-width="13"/><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#000" stroke-width="10"/></mask></defs><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">G&amp;G Technologies</span>
+          <span class="brand-payoff">Accendiamo il futuro</span>
+        </span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/servizi/">Servizi</a>
+        <a href="/prodotti/">Prodotti</a>
+        <a href="/formazione/">Formazione</a>
+        <a href="/insights/">Insights</a>
+        <a href="/chi-siamo/">Chi siamo</a>
+        <a href="/#contact">Contatti</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tema chiaro/scuro · Light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 14.5A8.3 8.3 0 0 1 9.5 3.8a8.3 8.3 0 1 0 10.7 10.7Z"/>
+          </svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="current">IT</span>
+          <a href="https://ggtechnologies.sm/en/insights/titanium-monitor-mac/" hreflang="en" lang="en">EN</a>
+        </div>
+        <a class="btn btn-primary nav-cta" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- article-hero on top of the shared page-hero: on every other page the hero ends the
+         screen, here it is followed by the banner, and the two blocks have to read as one. -->
+    <section class="hero page-hero article-hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+      </div>
+
+      <div class="container">
+        <div class="prose">
+          <nav class="breadcrumb" aria-label="Percorso"><ol><li><a href="/">Home</a></li><li><a href="/insights/">Insights</a></li><li aria-current="page">Mac lento: che cosa controllare</li></ol></nav>
+          <div class="kicker">Software · 26 novembre 2026</div>
+          <h1>Che cosa rende lento il Mac, e <span class="grad-text">come scoprirlo con Titanium Monitor</span>.</h1>
+          <p class="hero-sub">Quali risorse controllare quando il Mac rallenta, dal processore alla memoria e al disco, e come Titanium Monitor le misura e ne spiega lo stato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-body">
+      <div class="container">
+        <figure class="article-art reveal">
+          <svg viewBox="0 0 1000 340" role="img"
+               aria-labelledby="titaniummonitormacT titaniummonitormacD">
+            <title id="titaniummonitormacT">Le app che usano il Mac e il carico nel tempo</title>
+            <desc id="titaniummonitormacD">A sinistra un riquadro con cinque barre di lunghezza diversa: sono le app, e la più lunga, nel colore di accento, è quella che usa più risorse. A destra un secondo riquadro con il carico misurato nel tempo, una fila di piccoli quadrati che sale e poi ridiscende: i punti sopra la linea di soglia sono nel colore di accento.</desc>
+            <ellipse cx="720" cy="156" rx="300" ry="177" fill="url(#artGlow)"/><rect x="40" y="53" width="400" height="233" rx="18" fill="url(#artPanel)" stroke="var(--border)"/><rect x="62.8" y="52.4" width="354.4" height="2.0" rx="1" fill="url(#artEdge)"/><rect x="480" y="53" width="480" height="233" rx="18" fill="url(#artPanel)" stroke="var(--border)"/><rect x="507.4" y="52.4" width="425.3" height="2.0" rx="1" fill="url(#artEdge)"/><rect x="76" y="93" width="283" height="10" rx="4" fill="url(#artEdge)" opacity="0.95"/><rect x="76" y="130" width="151" height="10" rx="4" fill="var(--muted)" opacity="0.36"/><rect x="76" y="168" width="112" height="10" rx="4" fill="var(--muted)" opacity="0.42"/><rect x="76" y="205" width="85" height="10" rx="4" fill="var(--muted)" opacity="0.30"/><rect x="76" y="242" width="59" height="10" rx="4" fill="var(--muted)" opacity="0.36"/><rect x="509" y="203" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="522" y="193" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="536" y="199" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="550" y="210" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="564" y="212" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="577" y="212" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="591" y="220" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="605" y="225" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="619" y="216" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="632" y="202" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="646" y="199" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="660" y="193" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="674" y="172" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="687" y="151" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="701" y="143" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="715" y="142" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="729" y="132" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="743" y="115" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="756" y="107" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="770" y="110" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="784" y="112" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="798" y="114" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="811" y="130" width="10" height="10" rx="4" fill="url(#artEdge)" opacity="1.00"/><rect x="825" y="162" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="839" y="189" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="853" y="207" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="866" y="216" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="880" y="219" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="894" y="215" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="908" y="201" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="921" y="194" width="10.0" height="10.0" rx="2" fill="url(#artEdge)" opacity="0.50"/><rect x="504.0" y="162.0" width="432.0" height="2.0" rx="1" fill="url(#artEdge)"/>
+          </svg>
+        </figure>
+        <p class="article-meta">
+          <strong><a href="/chi-siamo/">Gian Angelo Geminiani</a></strong> · 26 novembre 2026 ·
+          6 minuti di lettura<br>
+          Per chi lavora ogni giorno sul Mac e vuole capire che cosa lo appesantisce prima di intervenire.<br>
+          Innovation Manager, certificato EITCA/AI, fra gli autori di due studi su «Sensors».
+        </p>
+        <p class="article-tags"><span class="tag-label">Argomenti</span><a class="tag" href="/insights/?tag=software">Software</a></p>
+        <!-- No .reveal here on purpose: this is the text the reader came for, and fading in a
+             whole article as one block means the page looks empty until it fills the screen.
+             The animation belongs to cards and to the banner, not to the body copy. -->
+        <div class="prose">
+          <h2>Perché è utile sapere che cosa succede dentro il Mac</h2>
+          <p>Quando un Mac diventa lento, dietro c'è una causa precisa, che si può individuare: un'app che tiene occupato il processore, una memoria che non basta per le app aperte, un disco quasi pieno. Sono cause diverse, e ognuna ha un rimedio diverso: chiudere un'app, riavviarla, liberare spazio, oppure lasciare terminare un'operazione che per sua natura richiede molte risorse.</p>
+          <p>Individuare la causa evita due errori opposti. Il primo è sostituire o riparare un computer che sta solo lavorando molto. Il secondo è ignorare un segnale vero, per esempio un programma che si avvia da solo senza che nessuno lo abbia installato di proposito.</p>
+          <p>macOS ha già uno strumento per vederlo, Monitoraggio Attività, nella cartella Utility. Mostra molti dati, ma lascia a chi lo usa il compito di interpretarli. Titanium Monitor misura le stesse risorse e, in più, spiega con parole semplici che cosa significano.</p>
+          <h2>Le risorse da controllare su un Mac lento</h2>
+          <p><strong>Il processore.</strong> Una percentuale alta di processore non è di per sé un problema: compilare un progetto, esportare un video o indicizzare il disco sono lavori che lo occupano per qualche minuto. Merita attenzione, invece, un'app che resta a lungo in cima all'elenco senza svolgere un lavoro utile, oppure un processo bloccato che non risponde più.</p>
+          <p><strong>La memoria e lo swap.</strong> Sul Mac la memoria libera non è un buon indicatore. Apple spiega che macOS ottiene le prestazioni migliori usando tutta la memoria disponibile, e che avere memoria inutilizzata non rende il computer più veloce. L'indicatore da guardare è la pressione della memoria, che macOS calcola dalla memoria libera, dalla frequenza dello swap, dalla memoria riservata al sistema e dalla cache dei file.</p>
+          <p>Lo swap è la memoria che macOS sposta temporaneamente sul disco quando quella fisica non basta. Un uso moderato dello swap è normale. Se lo swap continua a crescere mentre la pressione resta alta, le app aperte richiedono più memoria di quella installata nel Mac.</p>
+          <p><strong>Lo spazio su disco.</strong> Un disco quasi pieno rallenta il sistema e può impedire di installare gli aggiornamenti. Una parte dello spazio occupato è fatta di cache e file temporanei, che macOS e le app ricreano quando servono. Apple ricorda anche un dettaglio che spesso sfugge: lo spazio di un file spostato nel Cestino torna disponibile solo quando il Cestino viene svuotato.</p>
+          <p><strong>I programmi che si avviano da soli.</strong> Molte app installano componenti che restano attivi in background, per esempio per controllare gli aggiornamenti. Di solito servono all'app che li ha installati, ed è utile sapere quali sono e da dove vengono. macOS verifica il software con Gatekeeper: un'app distribuita fuori dal Mac App Store dovrebbe essere firmata con un certificato Developer ID e, di norma, autenticata da Apple con la notarizzazione, un controllo automatico che cerca codice malevolo noto.</p>
+          <h2>Titanium Monitor, il monitor di sistema nella barra dei menu</h2>
+          <p><a href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/" rel="noopener">Titanium Monitor</a> è un monitor di sistema per Mac, gratuito anche nelle versioni future. Vive nella barra dei menu e mostra le cifre che si scelgono, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con CPU, GPU, memoria e rete, e con le app che le usano di più.</p>
+          <figure class="article-shot">
+            <a href="/assets/shot-titanium-monitor-popover-it.png" target="_blank" rel="noopener"><img src="/assets/shot-titanium-monitor-popover-it.png" width="760" height="1086" loading="lazy" decoding="async" alt="Il riquadro della barra dei menu di Titanium Monitor: CPU, GPU, memoria e rete, con le app che le usano di più. Le schermate sono state generate dall'app su un Mac dimostrativo, con dati di esempio."></a>
+            <figcaption>Il riquadro della barra dei menu di Titanium Monitor: CPU, GPU, memoria e rete, con le app che le usano di più. Le schermate sono state generate dall'app su un Mac dimostrativo, con dati di esempio.</figcaption>
+          </figure>
+          <h2>La panoramica spiega che cosa appesantisce il Mac</h2>
+          <p>La finestra principale si apre con lo stato del Mac scritto in una frase: un'app che tiene occupato il processore, un processo bloccato, memoria scarsa, swap, disco quasi pieno o surriscaldamento. Sotto ci sono gli indicatori di CPU, GPU e memoria, i grafici dello storico e le app che pesano di più. Dove Apple Intelligence è attiva, l'app può riassumere la situazione in poche righe, elaborate sul Mac.</p>
+          <figure class="article-shot">
+            <a href="/assets/shot-titanium-monitor-overview-it.png" target="_blank" rel="noopener"><img src="/assets/shot-titanium-monitor-overview-it.png" width="1600" height="1391" loading="lazy" decoding="async" alt="La panoramica di Titanium Monitor: in alto lo stato del Mac in parole semplici, poi gli indicatori di CPU, GPU e memoria, i grafici del processore e della rete e le app che usano più risorse."></a>
+            <figcaption>La panoramica di Titanium Monitor: in alto lo stato del Mac in parole semplici, poi gli indicatori di CPU, GPU e memoria, i grafici del processore e della rete e le app che usano più risorse.</figcaption>
+          </figure>
+          <h2>I processi raggruppati per app, e la scheda di ciascuno</h2>
+          <p>Un browser avvia molti processi di servizio. Titanium Monitor li raggruppa sotto l'app a cui appartengono, quindi un browser occupa una sola riga. Per ogni app mostra processore, memoria, GPU, rete e consumo, e consente la chiusura normale o forzata, la sospensione e la ripresa.</p>
+          <p>La scheda di ogni processo indica che cos'è e a quale app appartiene, chi ha firmato il codice e se Apple lo ha verificato, ed elenca i file aperti e le connessioni di rete. Dove Apple Intelligence è attiva, il pulsante Spiega descrive il processo in poche frasi, con un'elaborazione che avviene sul Mac.</p>
+          <figure class="article-shot">
+            <a href="/assets/shot-titanium-monitor-processes-it.png" target="_blank" rel="noopener"><img src="/assets/shot-titanium-monitor-processes-it.png" width="1600" height="954" loading="lazy" decoding="async" alt="L'elenco dei processi raggruppati per app e, a destra, la scheda di Xcode: la verifica di Apple, i comandi per chiudere l'app, la spiegazione e i grafici di processore e memoria."></a>
+            <figcaption>L'elenco dei processi raggruppati per app e, a destra, la scheda di Xcode: la verifica di Apple, i comandi per chiudere l'app, la spiegazione e i grafici di processore e memoria.</figcaption>
+          </figure>
+          <p>L'app segnala anche i rilievi che meritano attenzione: firme non valide, codice senza una firma riconosciuta che si avvia da cartelle temporanee o comunica in rete, nuovi programmi che si avviano da soli. Ogni rilievo spiega che cosa significa, perché un avviso senza spiegazione non basta per decidere.</p>
+          <h2>Lo spazio si libera passando sempre dal Cestino</h2>
+          <p>Titanium Monitor mostra quanto occupano ogni app e i suoi dati. Cache, log e i file che Xcode ricrea si scelgono da un elenco, con il totale sempre visibile; i resti delle app già rimosse si spostano uno alla volta. Tutto passa dal Cestino, quindi ogni scelta si può annullare finché il Cestino non viene svuotato. I dati delle app restano dove sono.</p>
+          <p>Per disinstallare un'app, Titanium Monitor la sposta nel Cestino insieme ai suoi dati e, prima della conferma, indica che cosa il suo programma di installazione ha messo in altre cartelle.</p>
+          <h2>Storico e avvisi</h2>
+          <p>Lo storico mostra che cosa ha pesato sul Mac e per quanto tempo, con i grafici dell'ultima ora e dell'ultimo giorno. È utile quando il rallentamento è già passato e si vuole sapere che cosa lo ha causato. Se attivata, una notifica avvisa quando il Mac resta sotto sforzo o la memoria si esaurisce, con il nome dell'app responsabile.</p>
+          <h2>I dati di Titanium Monitor restano sul Mac</h2>
+          <p>Ciò che l'app misura resta sul Mac. Esce solo con un clic esplicito: il pulsante VirusTotal invia l'impronta SHA-256 di un programma, cioè un codice che lo identifica senza contenerlo, e il pulsante Cerca invia il nome di un processo al motore di ricerca scelto. Una volta al giorno l'app chiede al sito di G&amp;G qual è l'ultima versione, inviando solo il proprio nome e la versione; il controllo si può disattivare nelle Impostazioni.</p>
+          <h2>Come iniziare a usare Titanium Monitor</h2>
+          <ol><li>Scaricare Titanium Monitor dalla <a href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/" rel="noopener">pagina dell'app</a>. Richiede macOS 26 o successivo.</li><li>Scegliere nelle Impostazioni quali cifre mostrare nella barra dei menu.</li><li>Quando il Mac è lento, aprire la panoramica e leggere lo stato in cima alla finestra.</li><li>Se serve spazio, scegliere dall'elenco che cosa spostare nel Cestino, poi svuotarlo.</li></ol>
+          <p>Titanium Monitor fa parte della suite Titanium. Le altre app sono descritte nella pagina dei <a href="/prodotti/">prodotti di G&amp;G</a>.</p>
+          <h2>Fonti</h2>
+          <ul><li><a href="https://support.apple.com/it-it/guide/activity-monitor/actmntr1004/mac" rel="noopener">Visualizzare l'utilizzo della memoria in Monitoraggio Attività sul Mac — Supporto Apple</a></li><li><a href="https://support.apple.com/it-it/guide/activity-monitor/actmntr34865/mac" rel="noopener">Verificare se il Mac ha bisogno di più RAM in Monitoraggio Attività — Supporto Apple</a></li><li><a href="https://support.apple.com/it-it/102624" rel="noopener">Liberare spazio di archiviazione sul Mac — Supporto Apple</a></li><li><a href="https://support.apple.com/it-it/guide/security/sec5599b66df/web" rel="noopener">Protezione in fase di esecuzione e Gatekeeper in macOS — Sicurezza delle piattaforme Apple</a></li><li><a href="https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution" rel="noopener">Notarizing macOS software before distribution — Apple Developer</a></li></ul>
+        </div>
+        <div class="share">
+          <span class="share-label">Condivisione</span>
+          <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fggtechnologies.sm%2Finsights%2Ftitanium-monitor-mac%2F" title="Condivisione su LinkedIn" aria-label="Condivisione su LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.2 1.46-2.2 2.96V21h-4z"/></svg><span>LinkedIn</span></a><a class="share-btn" href="https://x.com/intent/post?url=https%3A%2F%2Fggtechnologies.sm%2Finsights%2Ftitanium-monitor-mac%2F&amp;text=Mac%20lento%3A%20come%20scoprire%20che%20cosa%20lo%20rallenta%20%E2%80%94%20G%26G" title="Condivisione su X" aria-label="Condivisione su X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3h3.1l-6.8 7.75L21.6 21h-6.3l-4.9-6.4L4.8 21H1.7l7.25-8.3L1.9 3h6.45l4.45 5.9Zm-1.1 16.1h1.7L7.9 4.8H6.05Z"/></svg><span>X</span></a><a class="share-btn" href="mailto:?subject=Mac%20lento%3A%20come%20scoprire%20che%20cosa%20lo%20rallenta%20%E2%80%94%20G%26G&amp;body=https%3A%2F%2Fggtechnologies.sm%2Finsights%2Ftitanium-monitor-mac%2F" title="Invio per email" aria-label="Invio per email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 8.1L20 7.2V6.6L12 12 4 6.6v.6Z"/></svg><span>Email</span></a>
+          <button class="share-btn" type="button" data-share-copy="https://ggtechnologies.sm/insights/titanium-monitor-mac/"
+                  data-share-done="Link copiato"
+                  title="Copia del link" aria-label="Copia del link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l1.4-1.4a1 1 0 0 1 1.4 1.4l-1.4 1.4a1 1 0 0 1-1.4 0Zm-3.3 5.4a4.5 4.5 0 0 1 0-6.4l2.6-2.6 1.4 1.4-2.6 2.6a2.5 2.5 0 0 0 3.5 3.5l2.6-2.6 1.4 1.4-2.6 2.6a4.5 4.5 0 0 1-6.3 0Zm4-11.2 2.6-2.6a4.5 4.5 0 0 1 6.4 6.4l-2.6 2.6-1.4-1.4 2.6-2.6a2.5 2.5 0 0 0-3.5-3.5l-2.6 2.6Z"/></svg><span>Copia del link</span></button>
+        </div>
+        <p class="article-disclaimer">Questo articolo ha finalità informative. Il comportamento di macOS è quello documentato da Apple alla data di pubblicazione, e può cambiare con le versioni successive.</p>
+      </div>
+    </section>
+
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <h2>Per approfondire</h2>
+        </div>
+        <div class="related-grid">
+          <a class="related-card reveal" href="/servizi/ai-sviluppo-software/">
+            <h3>AI per lo sviluppo del software</h3>
+            <p>Agenti che scrivono codice dentro il vostro processo, con i costi stimati prima.</p>
+          </a>
+          <a class="related-card reveal" href="/servizi/ai-sicurezza/">
+            <h3>AI per la sicurezza</h3>
+            <p>Agenti con un perimetro di azioni definito, e la revisione di quelli già in uso.</p>
+          </a>
+          <a class="related-card reveal" href="/podz-ai/">
+            <h3>Podz.AI</h3>
+            <p>Il prodotto già pronto: si installa, legge i file sul computer, 30 giorni di prova.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>Vi serve un'applicazione su misura per i computer della vostra azienda?</h2>
+        <p class="section-intro">Descriveteci che cosa volete controllare e su quanti computer. Risponde una persona del team, non un form.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="brand">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+            G&amp;G Technologies
+          </a>
+          <p>Progettiamo e realizziamo tecnologia: wearable medicali, robotica e intelligenza artificiale. Sul nostro framework DigiSense® nasce Podz.AI.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servizi</h4>
+          <ul>
+            <li><a href="/servizi/">Tutti i servizi</a></li>
+            <li><a href="/servizi/wearable-medicale/">Wearable medicali</a></li>
+            <li><a href="/servizi/robotica-automazione/">Robotica &amp; Automazione</a></li>
+            <li><a href="/servizi/intelligenza-artificiale/">Intelligenza Artificiale</a></li>
+            <li><a href="/servizi/ai-on-premise/">AI on-premise</a></li>
+            <li><a href="/servizi/ai-sicurezza/">AI per la sicurezza</a></li>
+            <li><a href="/servizi/ai-sviluppo-software/">AI per lo sviluppo del software</a></li>
+            <li><a href="/formazione/">Formazione</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Prodotti</h4>
+          <ul>
+            <li><a href="/prodotti/">Tutti i prodotti</a></li>
+            <li><a href="/podz-ai/">Podz.AI</a></li>
+            <li><a href="/app/">App gratuite</a></li>
+            <li><a href="/app/installare/">Installare le app</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/" target="_blank" rel="noopener">Sito ufficiale Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/download.html" target="_blank" rel="noopener">Scaricate Podz.AI</a></li>
+            <li><a href="https://github.com/G-G-Technologies-Srl/digisense-releases/releases" target="_blank" rel="noopener">Release Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/gg-releases/it/" target="_blank" rel="noopener">Download di Titanium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ricerca</h4>
+          <ul>
+            <li><a href="/digisense/">DigiSense®</a></li>
+            <li><a href="/progetti/robot-assistenza-domiciliare/">Robot per l&#x27;assistenza domiciliare</a></li>
+            <li><a href="/insights/">Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="/chi-siamo/">Chi siamo</a></li>
+            <li><a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></li>
+            <li><a href="tel:+3780549900824">+378 0549 900824</a></li>
+            <li><a href="https://www.linkedin.com/company/gg-technologies-srl" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="/privacy/">Informativa privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> G&amp;G Technologies Srl · Via Marino Moretti 23, 47899 Serravalle (RSM) · C.O.E./VAT SM29141</span>
+        <span>DigiSense® è un marchio registrato. Questo sito non usa cookie né tracker.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/site.js?v=001.e222d9a6" defer></script>
+</body>
+</html>

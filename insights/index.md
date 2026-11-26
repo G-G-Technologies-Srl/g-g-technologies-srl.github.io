@@ -15,6 +15,14 @@ Scriviamo di quello che progettiamo e realizziamo: sensori, robot, intelligenza 
 
 Le fonti di ogni articolo sono elencate e verificabili in fondo alla pagina.
 
+*Software · 26 novembre 2026*
+
+### [Mac lento: che cosa controllare](https://ggtechnologies.sm/insights/titanium-monitor-mac/)
+
+Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.
+
+Software
+
 *Dati · 10 novembre 2026*
 
 ### [Dove stanno i dati di un'app nel browser](https://ggtechnologies.sm/insights/app-nel-browser-dati/)
