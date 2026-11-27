@@ -13,87 +13,119 @@ translation: https://ggtechnologies.sm/en/insights/index.md
 
 Scriviamo di quello che progettiamo e realizziamo: sensori, robot, intelligenza artificiale, software gestionale. Ogni articolo chiude con le cose da fare.
 
-Le fonti di ogni articolo sono elencate e verificabili in fondo alla pagina.
+11 articoli pubblicati; l'ultimo è del 27 novembre 2026. Le fonti di ogni articolo sono elencate e verificabili in fondo alla pagina.
 
-*Software · 26 novembre 2026*
+## In apertura
+
+Software · 27 novembre 2026
+
+### [Più account di Claude](https://ggtechnologies.sm/insights/piu-account-claude/)
+
+Perché tenere separati gli account di Claude, con esempi per avvocati, sviluppatori, segreterie, manager e titolari, e come leggere la stima dei costi.
+
+Gian Angelo Geminiani · 9 minuti di lettura
+
+Software · IA
+
+## Pubblicati di recente
+
+Software · 26 novembre 2026
 
 ### [Mac lento: che cosa controllare](https://ggtechnologies.sm/insights/titanium-monitor-mac/)
 
 Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.
 
+6 minuti di lettura
+
 Software
 
-*Dati · 10 novembre 2026*
+Dati · 10 novembre 2026
 
 ### [Dove stanno i dati di un'app nel browser](https://ggtechnologies.sm/insights/app-nel-browser-dati/)
 
 Dove conservano i dati le app che funzionano nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella.
 
+3 minuti di lettura
+
 Automazione
 
-*Fatturazione · 6 ottobre 2026*
+Fatturazione · 6 ottobre 2026
 
 ### [La fattura elettronica fra aziende sammarinesi](https://ggtechnologies.sm/insights/fattura-elettronica-san-marino/)
 
 Dal 2027 la fatturazione elettronica interna è obbligatoria a San Marino sopra i 100.000 € di ricavi: chi, come, entro quando, e cosa preparare.
 
+11 minuti di lettura
+
 Automazione
 
-*Organizzazione · 18 settembre 2026*
+*Archivio*
 
-### [Pianificare un progetto che non slitta](https://ggtechnologies.sm/insights/pianificazione-progetti/)
+## Tutti gli articoli, mese per mese
+
+### Settembre 2026
+
+1 articolo
+
+Organizzazione · 18 settembre 2026
+
+#### [Pianificare un progetto che non slitta](https://ggtechnologies.sm/insights/pianificazione-progetti/)
 
 Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
 
-Automazione
+11 minuti di lettura · Automazione
 
-*Misura · 12 agosto 2026*
+### Agosto 2026
 
-### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
+6 articoli
+
+Misura · 12 agosto 2026
+
+#### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
 
 Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
 
-Wearable · IA
+20 minuti di lettura · Wearable · IA
 
-*Progettazione · 11 agosto 2026*
+Progettazione · 11 agosto 2026
 
-### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
+#### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
 
 Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un documento che regge: la procedura da una parte, i valori che scadono dall'altra.
 
-Automazione · Robotica
+9 minuti di lettura · Automazione · Robotica
 
-*Agenti autonomi · 11 agosto 2026*
+Agenti autonomi · 11 agosto 2026
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+#### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 
-IA · Automazione
+10 minuti di lettura · IA · Automazione
 
-*Progettazione · 11 agosto 2026*
+Progettazione · 11 agosto 2026
 
-### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+#### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
 Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
 
-Robotica · Automazione
+10 minuti di lettura · Robotica · Automazione
 
-*Progettazione · 11 agosto 2026*
+Progettazione · 11 agosto 2026
 
-### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
+#### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
 
 Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
 
-Wearable · Robotica
+10 minuti di lettura · Wearable · Robotica
 
-*AI Act · 7 agosto 2026*
+AI Act · 7 agosto 2026
 
-### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
+#### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
 Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
 
-IA
+13 minuti di lettura · IA
 
 *Come sono scritti*
 
@@ -103,4 +135,4 @@ Gli articoli nascono dai progetti: wearable medicali, robotica e automazione, in
 
 Il metodo è lo stesso per tutti. Si parte dal testo della norma o dalla documentazione tecnica, si ricostruisce che cosa comporta nella pratica e si chiude con le cose da fare.
 
-Il filtro raccoglie le analisi tecniche in quattro argomenti: robotica, automazione, wearable e intelligenza artificiale.
+Il filtro raccoglie le analisi tecniche in cinque argomenti: robotica, automazione, wearable, intelligenza artificiale e software.

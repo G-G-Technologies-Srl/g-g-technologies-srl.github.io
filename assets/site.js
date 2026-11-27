@@ -174,7 +174,12 @@
     var bar = document.querySelector('[data-filters]');
     if (!bar) return;
     var buttons = [].slice.call(bar.querySelectorAll('[data-tag]'));
-    var cards = [].slice.call(document.querySelectorAll('.insight-card[data-tags]'));
+    // Every filterable entry is a link carrying data-tags, whatever block it sits in: on /insights
+    // the cover, the cards and the archive rows; on /app/ the cards.
+    var cards = [].slice.call(document.querySelectorAll('a[data-tags]'));
+    // Blocks that hold entries: the cover, the recent cards, the archive and each of its months.
+    // One left empty by the filter is hidden whole, heading included.
+    var groups = [].slice.call(document.querySelectorAll('[data-filter-group]'));
     var empty = document.querySelector('[data-filter-empty]');
 
     // The bar ships hidden and is revealed here: without JavaScript it would be a row of buttons
@@ -190,6 +195,15 @@
       });
       buttons.forEach(function (button) {
         button.setAttribute('aria-pressed', button.getAttribute('data-tag') === tag ? 'true' : 'false');
+      });
+      groups.forEach(function (group) {
+        var visible = [].slice.call(group.querySelectorAll('a[data-tags]'))
+          .filter(function (card) { return !card.hidden; }).length;
+        group.hidden = visible === 0;
+        var count = group.querySelector(':scope > * > [data-filter-count]');
+        if (count) {
+          count.textContent = visible + ' ' + count.getAttribute(visible === 1 ? 'data-one' : 'data-many');
+        }
       });
       if (empty) empty.hidden = shown > 0;
       // Keep the address bar in step, so a filtered view can be sent to somebody.

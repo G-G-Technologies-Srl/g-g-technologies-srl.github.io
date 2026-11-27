@@ -1385,7 +1385,8 @@ section.tinted {
    beats it. Both of these do, so setting el.hidden from JavaScript would change nothing unless
    they say it themselves: the filter would mark cards as hidden and leave them on screen, and the
    bar would show up for visitors without JavaScript. */
-.insight-card[hidden], .filters[hidden] { display: none; }
+.insight-card[hidden], .filters[hidden], .mag-cover[hidden], .mag-row[hidden],
+[data-filter-group][hidden] { display: none; }
 
 /* Tags and filter: the same pill again, quieter. A tag is a label, not a call to action. */
 .tag, .filter-btn {
@@ -1412,7 +1413,7 @@ section.tinted {
 .filter-empty { color: var(--faint); margin-top: 32px; }
 .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 /* Inside a card the whole tile is the link, so the tags must not look clickable on their own. */
-.insight-card .tag { pointer-events: none; }
+a[data-tags] .tag { pointer-events: none; }
 
 /* Share bar: the same pill as .btn-ghost, one size down. Nothing new invented, and no third-party
    widget — the networks' own buttons ship a tracker with them. */
@@ -1507,6 +1508,84 @@ section.tinted {
 .insight-card .kicker { margin-bottom: 10px; }
 .insight-card h3 { font-size: 1.18rem; font-weight: 700; margin: 0 0 10px; }
 .insight-card p { color: var(--muted); font-size: 0.94rem; margin: 0; }
+
+/* /insights as a magazine: the newest article opens the page, the next three follow as cards, the
+   rest go into an archive by month. Nothing new invented: the cover's drawing sits in the panel
+   recipe, the cards are .insight-card, the rows are hairlines like the share bar, and every title
+   is in the display serif like the h2s. The block labels are h2 for the outline but drawn as the
+   kicker, which is what they are on screen. */
+.mag-block { margin-top: 48px; }
+/* When the filter empties both blocks above the archive, the top section would keep its bottom
+   padding over nothing and stack it on the archive's: a hole under the filter bar. */
+.mag-top:not(:has(.mag-block:not([hidden]))) { padding-bottom: 0; }
+h2.mag-label {
+  font-family: var(--font); font-size: 0.78rem; line-height: 1.6;
+  letter-spacing: 0.14em; margin: 0 0 22px;
+}
+.mag-rule { display: flex; align-items: center; gap: 18px; margin-bottom: 22px; }
+.mag-rule .mag-label { margin: 0; }
+.mag-rule::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.mag-rubric, .insight-card .mag-rubric {
+  margin: 0 0 10px; color: var(--accent-text);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.mag-meta, .insight-card .mag-meta { color: var(--faint); font-size: 0.85rem; margin: 0; }
+.insight-card .mag-meta { margin-top: 14px; }
+
+.mag-cover {
+  display: grid; gap: 44px; align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  text-decoration: none; color: inherit;
+}
+.mag-cover .insight-thumb, .mag-row .insight-thumb {
+  margin: 0; overflow: hidden;
+  border: 1px solid var(--border); background: var(--bg-soft);
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+.mag-cover .insight-thumb { position: relative; border-radius: var(--radius-lg); }
+.mag-cover .insight-thumb::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gradient);
+}
+.mag-cover:hover .insight-thumb { transform: translateY(-4px); border-color: var(--border-strong); }
+.mag-cover h3, .mag-row h4, .mag-block .insight-card h3, .mag-month-head h3 {
+  font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em;
+  transition: color 0.18s ease;
+}
+.mag-cover h3 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.12; margin: 0 0 16px; }
+.mag-lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 18px; }
+.mag-cover:hover h3, .mag-row:hover h4 { color: var(--accent-text); }
+
+/* Three across, not the two of the plain grid: the block holds exactly three cards, and two plus
+   one left a hole beside the third. On a narrow screen the minimum width drops them to one. */
+.mag-block .insight-list { margin-top: 0; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.mag-block .insight-card h3 { font-size: 1.4rem; line-height: 1.22; }
+
+.mag-month { display: flex; flex-wrap: wrap; gap: 24px 48px; margin-top: 44px; }
+.mag-month-head { flex: 0 0 200px; }
+.mag-month-head h3 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 6px; }
+.mag-rows { flex: 999 1 560px; min-width: 0; border-top: 1px solid var(--border-strong); }
+.mag-row {
+  display: flex; gap: 28px; align-items: flex-start;
+  padding: 26px 0; border-bottom: 1px solid var(--border);
+  text-decoration: none; color: inherit;
+}
+.mag-row-text { flex: 1 1 auto; min-width: 0; }
+.mag-row h4 { font-size: 1.45rem; line-height: 1.22; margin: 0 0 8px; }
+.mag-row-text > p:not(.mag-rubric) { color: var(--muted); font-size: 0.94rem; margin: 0 0 12px; max-width: 620px; }
+.mag-row-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.mag-row-meta .mag-meta { margin-right: 6px; }
+.mag-row .insight-thumb { flex: 0 0 168px; width: 168px; border-radius: var(--radius); }
+.mag-row:hover .insight-thumb { border-color: var(--border-strong); }
+
+@media (max-width: 640px) {
+  .mag-cover { gap: 22px; }
+  .mag-month-head { flex-basis: 100%; }
+  .mag-row { gap: 16px; padding: 20px 0; }
+  .mag-row h4 { font-size: 1.2rem; }
+  .mag-row-text > p:not(.mag-rubric) { display: none; }
+  .mag-row .insight-thumb { flex-basis: 92px; width: 92px; }
+}
 
 @media (max-width: 640px) {
   .prose h2 { margin-top: 42px; }

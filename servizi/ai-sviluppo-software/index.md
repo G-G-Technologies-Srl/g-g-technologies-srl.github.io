@@ -157,6 +157,10 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
 
+### [Più account di Claude](https://ggtechnologies.sm/insights/piu-account-claude/)
+
+Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.
+
 ## Per approfondire
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)

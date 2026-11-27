@@ -157,6 +157,10 @@ To an AI agent, the content it reads and the instructions it receives are the sa
 
 Why project estimates are almost always optimistic, what research has measured, and seven planning habits for small companies and professional firms.
 
+### [Multiple Claude accounts](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/)
+
+How to use several Claude Desktop accounts on one computer, with examples for lawyers, developers and managers, and the Claude Code cost estimate.
+
 ## Where to go next
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
