@@ -1557,6 +1557,31 @@ section.tinted {
 .product-card p { color: var(--muted); font-size: 0.94rem; margin: 0; }
 .product-card.featured p { max-width: 720px; font-size: 1.02rem; }
 .product-card .tag { pointer-events: none; }
+/* The thumbnail bleeds to the card's edges, as on an article card, and shows the top of the
+   screenshot: that is where an app says what it is. */
+.product-thumb {
+  display: block; margin: -30px -28px 24px;
+  aspect-ratio: 16 / 10; overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+.product-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+/* The featured card spans the row: across the full width the picture would be taller than the
+   text, so on a wide screen it moves to the right and takes the height of the card. */
+@media (min-width: 901px) {
+  .product-card.featured {
+    display: grid; column-gap: 40px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .product-card.featured > * { grid-column: 1; }
+  .product-card.featured > .product-thumb {
+    grid-column: 2; grid-row: 1 / -1;
+    margin: -30px -28px -30px 0; aspect-ratio: auto; min-height: 300px;
+    border-bottom: 0; border-left: 1px solid var(--border);
+  }
+  .product-card.featured::before { z-index: 1; }
+}
 /* The actions sit at the foot of the card, so the buttons line up across a row of cards. */
 .product-actions {
   display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;

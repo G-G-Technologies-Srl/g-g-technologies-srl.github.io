@@ -92,8 +92,15 @@ Titanium Monitor is a utility for the macOS menu bar. It shows how the processor
 
 Free · macOS
 
-- [Download for macOS](https://ggtechnologies.sm/gg-releases/titanium-monitor/?download=macos)
+- [Titanium Monitor details ↗](https://ggtechnologies.sm/gg-releases/titanium-monitor/)
 
-[Release notes and versions ↗](https://ggtechnologies.sm/gg-releases/titanium-monitor/)
+*Titanium suite*
 
+### Titanium Profiles
+
+Titanium Profiles keeps several Claude Desktop accounts open side by side on the same computer, each with its own login: for example a company account and a personal one. For each profile it also measures the use of Claude Code and estimates its cost at Anthropic's API list prices: a reference for judging what the same work would cost through the API. It is an unofficial tool, not affiliated with Anthropic.
+
+Free · macOS · Windows
+
+- [Titanium Profiles details ↗](https://ggtechnologies.sm/gg-releases/titanium-profiles/)
 - [Titanium download page ↗](https://ggtechnologies.sm/gg-releases/)
