@@ -35,7 +35,7 @@
 //
 //     node app/plan-scope/test/folders.mjs
 
-import { available as folderAvailable } from "biz/folder.js";
+import { available as folderAvailable, queryPermission } from "biz/folder.js";
 import * as db from "./db.js";
 import { PROJECT_FILE } from "./vault.js";
 
@@ -187,7 +187,8 @@ export async function permission(id, ask = false) {
   const handle = _handleOf(id);
   if (!handle) return "none";
   const options = { mode: "readwrite" };
-  let outcome = await handle.queryPermission(options);
+  // Through `biz/folder.js`, which gives up on a browser that never answers: see the note there.
+  let outcome = await queryPermission(handle, options);
   if (outcome === "prompt" && ask) outcome = await handle.requestPermission(options);
   return outcome;
 }

@@ -11,7 +11,7 @@
 //    start. Swapping the files under a running app means changing the code under somebody who is
 //    halfway through a game.
 
-const VERSION = '0.15.7';
+const VERSION = '0.15.8';
 const CACHE = `recinto-v${VERSION}`;
 
 // Every file the app is made of, plus the shared modules it borrows. Kept by hand and checked by
@@ -70,10 +70,14 @@ self.addEventListener('install', (event) => {
     (cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' })))));
 });
 
+// Only this app's own older versions go. The cache storage belongs to the origin, not to the scope:
+// every app of ggtechnologies.sm sees the same list, and «all the others» used to mean the other
+// apps' caches too — updating one app emptied the precache of every other, and the reminder
+// digest of the two business apps with it.
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) => Promise.all(
-      names.filter((name) => name !== CACHE).map((name) => caches.delete(name)),
+      names.filter((name) => name.startsWith('recinto-v') && name !== CACHE).map((name) => caches.delete(name)),
     )),
   );
 });

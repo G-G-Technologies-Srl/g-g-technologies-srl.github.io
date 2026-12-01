@@ -89,7 +89,7 @@ Italian and English, following your browser language.
 
 Apache-2.0. The code is public and reusable, commercial work included.
 
-**Version** 0.3.15 · **Updated** 27 October 2026 · **Licence** Apache-2.0 · [Source code](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/astrodroid)
+**Version** 0.3.16 · **Updated** 1 December 2026 · **Licence** Apache-2.0 · [Source code](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/astrodroid)
 
 *FAQ*
 

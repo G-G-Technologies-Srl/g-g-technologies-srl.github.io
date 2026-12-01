@@ -12,7 +12,7 @@
 //    a running app means changing the code while somebody is halfway through an invoice, and
 //    saving them one reload is not worth that — here least of all.
 
-const VERSION = '0.80.2';
+const VERSION = '0.80.3';
 const CACHE = `invoice-scope-v${VERSION}`;
 
 // La cache dei promemoria, e **l'unica che sopravvive a un aggiornamento**. Il nome non porta la
@@ -147,10 +147,14 @@ self.addEventListener('install', (event) => {
     (cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' })))));
 });
 
+// Only this app's own older versions go. The cache storage belongs to the origin, not to the scope:
+// every app of ggtechnologies.sm sees the same list, and «all the others» used to mean the other
+// apps' caches too — updating one app emptied the precache of every other, and the reminder
+// digest of the two business apps with it.
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) => Promise.all(
-      names.filter((name) => name !== CACHE && name !== NOTES).map((name) => caches.delete(name)),
+      names.filter((name) => name.startsWith('invoice-scope-v') && name !== CACHE && name !== NOTES).map((name) => caches.delete(name)),
     )),
   );
 });

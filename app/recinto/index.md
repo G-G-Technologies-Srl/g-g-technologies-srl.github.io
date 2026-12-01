@@ -76,7 +76,7 @@ Tastiera, mouse, tocco. Le stesse regole per tutti e tre.
 
 Apache-2.0: il codice è quello che il browser scarica, senza passi di build in mezzo.
 
-**Versione** 0.15.7 · **Aggiornata il** 27 ottobre 2026 · **Licenza** Apache-2.0 · [Codice sorgente](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/recinto)
+**Versione** 0.15.8 · **Aggiornata il** 1 dicembre 2026 · **Licenza** Apache-2.0 · [Codice sorgente](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/recinto)
 
 *FAQ*
 

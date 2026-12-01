@@ -49,6 +49,7 @@ export const KEEP_DAYS = 30;
 
 const WRITE_DELAY_MS = 3000;            // a change settles before the file is rewritten
 const WRITE_EVERY_MS = 60 * 1000;       // and whatever was missed is caught up once a minute
+const PERMISSION_WAIT_MS = 2000;        // a question about the permission that gets no answer is a «prompt»
 
 // -----------------------------------------------------------------------------------------------------------------
 //  p u b l i c   —   s m a l l   t h i n g s   s h a r e d
@@ -70,6 +71,27 @@ export function hash(text) {
   let h = 5381;
   for (let i = 0; i < text.length; i += 1) h = ((h * 33) ^ text.charCodeAt(i)) >>> 0;
   return `${h.toString(16)}:${text.length}`;
+}
+
+/**
+ * What the browser says about the permission on a saved handle: "granted", "prompt" or "denied".
+ *
+ * **With a time limit, because the answer may never come.** On Chrome 158 (December 2026)
+ * `queryPermission()` on a handle taken back from IndexedDB stayed pending for good, in the browser
+ * and in the installed app: no error, no answer. Both apps ask it while they start, before the first
+ * screen is drawn, so the whole app waited behind one question about a backup folder and opened as
+ * an empty frame. A question that does not answer is taken as «prompt»: the folder shows as waiting
+ * for its permission, «Riprendi» asks again from a click, and everything else works.
+ *
+ * `requestPermission()` keeps no limit: it waits for the person, and a person may take their time.
+ */
+export function queryPermission(handle, options = { mode: "readwrite" }) {
+  let timer = null;
+  const late = new Promise((resolve) => { timer = setTimeout(() => resolve("prompt"), PERMISSION_WAIT_MS); });
+  const asked = Promise.resolve()
+    .then(() => handle.queryPermission(options))
+    .catch(() => "prompt");
+  return Promise.race([asked, late]).finally(() => clearTimeout(timer));
 }
 
 /** Take turns under `name`: one tab at a time. Where locks do not exist, just run. */
@@ -98,7 +120,7 @@ export function linkFolder({ id, load, save, key = "folderHandle" }) {
   const permission = async (ask = false) => {
     if (!handle) return "none";
     const options = { mode: "readwrite" };
-    let outcome = await handle.queryPermission(options);
+    let outcome = await queryPermission(handle, options);
     if (outcome === "prompt" && ask) outcome = await handle.requestPermission(options);
     return outcome;
   };

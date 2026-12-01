@@ -16,7 +16,7 @@
 //     node --import ./app/invoice-scope/test/loader.mjs app/invoice-scope/test/backup.mjs
 
 import assert from "node:assert/strict";
-import { writeSnapshot, copies, backupWriter, KEEP_DAYS } from "biz/folder.js";
+import { writeSnapshot, copies, backupWriter, queryPermission, KEEP_DAYS } from "biz/folder.js";
 
 const LATEST = "invoice-scope.json";
 const writeInto = (dir, text, options) => writeSnapshot(dir, text, { prefix: "invoice-scope", ...options });
@@ -327,6 +327,30 @@ await prova("nell'elenco entrano solo le copie, e niente altro della cartella", 
 
 await prova("una cartella senza copie dà un elenco vuoto, e non un errore", async () => {
   assert.deepEqual(await copies(folder(), { prefix: "invoice-scope" }), []);
+});
+
+// -----------------------------------------------------------------------------------------------------------------
+//  i l   p e r m e s s o   c h e   n o n   r i s p o n d e
+// -----------------------------------------------------------------------------------------------------------------
+//
+// Chrome 158, dicembre 2026: `queryPermission()` su un handle ripreso da IndexedDB non rispondeva
+// mai, e le due app restavano ferme prima della prima schermata. La domanda ora ha un tempo massimo.
+
+await prova("il permesso che il browser dà si legge così com'è", async () => {
+  const handle = { async queryPermission() { return "granted"; } };
+  assert.equal(await queryPermission(handle), "granted");
+});
+
+await prova("una domanda sul permesso che non risponde vale «prompt», e non ferma l'avvio", async () => {
+  const handle = { queryPermission: () => new Promise(() => {}) };
+  const started = Date.now();
+  assert.equal(await queryPermission(handle), "prompt");
+  assert.ok(Date.now() - started < 5000);
+});
+
+await prova("una domanda sul permesso che fallisce vale «prompt»", async () => {
+  const handle = { async queryPermission() { throw new Error("NotAllowedError"); } };
+  assert.equal(await queryPermission(handle), "prompt");
 });
 
 console.log(`backup: ${passed} prove passate`);
