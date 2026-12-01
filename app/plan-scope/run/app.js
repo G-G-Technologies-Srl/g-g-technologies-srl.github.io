@@ -1424,6 +1424,8 @@ async function _paintBackupSection() {
   el("backupPick").textContent = state.kind === "prompt" ? t("backupResume")
     : state.kind === "held" ? t("backupChoose") : t("backupPick");
   el("backupUnlink").hidden = state.kind === "none" || state.kind === "unavailable";
+  // La spiegazione si apre da sola quando serve; altrimenti resta come l'ha lasciata chi legge.
+  if (state.kind === "stale") el("backupHelp").open = true;
   const copies = none ? [] : await backup.copies();
   el("backupCopiesTitle").hidden = none;
   el("backupCopiesNone").hidden = none || copies.length > 0;

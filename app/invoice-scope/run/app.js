@@ -1251,6 +1251,8 @@ async function _drawBackup() {
       + (isInstalled() ? "" : ` ${t("promptInstallHint")}`);
   }
   else if (stato.kind === "stale") line.textContent = tf("backupStale", { folder: stato.folder });
+  // La spiegazione si apre da sola quando serve; altrimenti resta come l'ha lasciata chi legge.
+  if (stato.kind === "stale") el("backupHelp").open = true;
   else if (stato.kind === "held") line.textContent = tf("backupHeld", { folder: stato.folder });
   else if (stato.error) line.textContent = tf("backupError", { folder: stato.folder, error: stato.error });
   else if (stato.lastWrite) {

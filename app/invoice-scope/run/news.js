@@ -38,10 +38,12 @@ export const NEWS = [
     it: [
       "Se il browser non risponde sulla cartella di backup, l'applicazione si apre comunque e la riga della cartella spiega come ricollegarla.",
       "Se l'avvio non si completa, la schermata lo dice e permette di esportare tutti i dati.",
+      "Accanto alla cartella di backup, una spiegazione di come scade l'autorizzazione del browser e di come ricollegare la cartella.",
     ],
     en: [
       "If the browser does not answer about the backup folder, the app opens all the same and the folder's line explains how to link it again.",
       "If the start does not complete, the screen says so and lets you export all the data.",
+      "Beside the backup folder, an explanation of how the browser's permission lapses and how to link the folder again.",
     ],
   },
   {

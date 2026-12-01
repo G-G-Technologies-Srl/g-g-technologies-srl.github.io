@@ -1769,6 +1769,20 @@
         <button type="button" class="button ghost" id="backupUnlink" data-t="backupUnlink" hidden></button>
       </div>
       <p class="note" id="backupLine" aria-live="polite"></p>
+      <!-- Perché il permesso scade, e la strada per ricollegare la cartella quando il collegamento
+           salvato smette di funzionare: il 1° dicembre 2026 Chrome 158 non rispondeva più, e
+           «Riprendi» non faceva niente. Si apre da solo quando la cartella è `stale`. -->
+      <details class="backup-help" id="backupHelp">
+        <summary data-t="backupHelpTitle"></summary>
+        <p data-t="backupHelpWhy"></p>
+        <p data-t="backupHelpSign"></p>
+        <p data-t="backupHelpFixIntro"></p>
+        <ol>
+          <li data-t="backupHelpFix1"></li>
+          <li data-t="backupHelpFix2"></li>
+          <li data-t="backupHelpFix3"></li>
+        </ol>
+      </details>
 
       <!-- Le copie che stanno nella cartella. Scritte da sempre, e fino a oggi non apribili da qui:
            trenta copie datate che nessuno può riaprire sono trenta copie tenute per nessuno. -->

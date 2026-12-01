@@ -340,8 +340,9 @@ async function _setupBackup() {
 /** The backup folder's line in the saved-results dialog, and which of its buttons apply. */
 async function _drawBackup() {
   const stato = backup ? await backup.status() : { kind: "unavailable" };
-  // Da `stale` il permesso non si riprende più: scegliere di nuovo la cartella è l'unica via.
-  el("backupPick").hidden = stato.kind !== "none" && stato.kind !== "stale";
+  // Da `stale` il permesso non si riprende più: scegliere di nuovo la cartella è l'unica via. Da
+  // `held` il pulsante riporta alla domanda rimasta aperta sulle copie trovate.
+  el("backupPick").hidden = !["none", "stale", "held"].includes(stato.kind);
   el("backupResume").hidden = stato.kind !== "prompt";
   el("backupUnlink").hidden = stato.kind === "none" || stato.kind === "unavailable";
   const line = el("backupLine");
@@ -349,6 +350,7 @@ async function _drawBackup() {
   else if (stato.kind === "none") line.textContent = t("backupNone");
   else if (stato.kind === "prompt") line.textContent = tf("backupPrompt", { folder: stato.folder });
   else if (stato.kind === "stale") line.textContent = tf("backupStale", { folder: stato.folder });
+  else if (stato.kind === "held") line.textContent = tf("backupHeld", { folder: stato.folder });
   else if (stato.error) line.textContent = tf("backupError", { folder: stato.folder, error: stato.error });
   else if (stato.lastWrite) {
     const when = new Date(stato.lastWrite);
@@ -487,6 +489,10 @@ function _applyText() {
   el("backupPick").textContent = t("backupPick");
   el("backupResume").textContent = t("backupResume");
   el("backupUnlink").textContent = t("backupUnlink");
+  for (const id of ["backupHelpTitle", "backupHelpWhy", "backupHelpSign", "backupHelpFixIntro",
+    "backupHelpFix1", "backupHelpFix2", "backupHelpFix3"]) {
+    el(id).textContent = t(id);
+  }
   _drawBackup();
 
   el("goHome").textContent = t("goHome");
@@ -1721,7 +1727,16 @@ function _wire() {
 
   el("savedClose").addEventListener("click", () => el("savedDialog").close());
   el("backupPick").addEventListener("click", async () => {
-    if (backup && await backup.link()) await _drawBackup();
+    if (!backup) return;
+    // Una cartella che tiene già delle copie non viene scritta finché qualcuno non lo conferma:
+    // ricollegare la cartella di sempre, dopo un aggiornamento del browser, è il caso normale, e
+    // fino al 1° dicembre 2026 qui la copia si fermava senza dirlo.
+    const found = ((await backup.link()) || {}).found;
+    await _drawBackup();
+    if (found && found.length && await _ask(tf("backupFoundWrite", { n: found.length }))) {
+      await backup.release();
+      await _drawBackup();
+    }
   });
   el("backupResume").addEventListener("click", async () => {
     if (backup) await backup.resume();

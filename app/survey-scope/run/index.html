@@ -177,6 +177,19 @@
         <button type="button" id="backupUnlink" hidden></button>
       </div>
       <p class="small" id="backupLine" aria-live="polite"></p>
+      <!-- Perché il permesso scade, e la strada per ricollegare la cartella quando il collegamento
+           salvato smette di funzionare (1° dicembre 2026). Si apre da solo quando la cartella è `stale`. -->
+      <details class="backup-help" id="backupHelp">
+        <summary id="backupHelpTitle"></summary>
+        <p id="backupHelpWhy"></p>
+        <p id="backupHelpSign"></p>
+        <p id="backupHelpFixIntro"></p>
+        <ol>
+          <li id="backupHelpFix1"></li>
+          <li id="backupHelpFix2"></li>
+          <li id="backupHelpFix3"></li>
+        </ol>
+      </details>
     </details>
 
     <!-- Sempre visibile. La prima versione la nascondeva sotto le sei righe, applicando la regola

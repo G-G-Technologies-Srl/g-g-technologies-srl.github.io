@@ -887,6 +887,20 @@
           <button type="button" id="backupGuide" data-t="installGuide" hidden></button>
           <button type="button" id="backupUnlink" class="ghost small danger" data-t="backupUnlink" hidden></button>
         </div>
+        <!-- Perché il permesso scade, e la strada per ricollegare la cartella quando il collegamento
+             salvato smette di funzionare: il 1° dicembre 2026 Chrome 158 non rispondeva più, e
+             «Riprendi» non faceva niente. Si apre da solo quando la cartella è `stale`. -->
+        <details class="backup-help" id="backupHelp">
+          <summary data-t="backupHelpTitle"></summary>
+          <p data-t="backupHelpWhy"></p>
+          <p data-t="backupHelpSign"></p>
+          <p data-t="backupHelpFixIntro"></p>
+          <ol>
+            <li data-t="backupHelpFix1"></li>
+            <li data-t="backupHelpFix2"></li>
+            <li data-t="backupHelpFix3"></li>
+          </ol>
+        </details>
         <h3 data-t="backupCopies" id="backupCopiesTitle"></h3>
         <p class="note" id="backupCopiesNone" data-t="backupCopiesNone" hidden></p>
         <ul class="list" id="backupCopyList"></ul>

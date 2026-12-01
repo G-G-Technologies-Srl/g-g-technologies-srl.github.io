@@ -119,10 +119,35 @@ const IT = {
   savedClear: "Svuota",
   savedClearAsk: "Cancello i risultati salvati? Non si può annullare.",
   backupTitle: "Copia automatica in una cartella",
-  backupNote: "Scegli una cartella e l'app ci scrive da sola i risultati a ogni modifica — lo stesso "
+  backupNote: "Scelta una cartella, l'applicazione vi scrive da sola i risultati a ogni modifica — lo stesso "
     + "file di «Esporta» — più una copia al giorno degli ultimi trenta giorni. Dentro Dropbox o "
     + "iCloud, la copia arriva da sé sugli altri vostri computer.",
   backupPick: "Scegli la cartella…",
+  backupHeld: "La cartella «{folder}» teneva già delle copie, e non è stata scritta: «Scegli la "
+    + "cartella…», scegliendo la stessa cartella, chiede di nuovo se scriverci i risultati di questo browser.",
+  backupFoundWrite: "Questa cartella tiene già {n} copie dei risultati. I risultati in questo "
+    + "browser sono i più recenti: li scrivo nella cartella? Le copie dei giorni precedenti restano.",
+  // The explanation beside the folder: why the permission lapses, and the way back when the
+  // saved link stops working (1 December 2026).
+  backupHelpTitle: "L'autorizzazione del browser sulla cartella, e come ripristinarla",
+  backupHelpWhy: "Il browser consente all'applicazione di scrivere nella cartella solo con "
+    + "un'autorizzazione esplicita. Con l'applicazione aperta in una scheda, l'autorizzazione "
+    + "scade quando si chiudono tutte le sue finestre: alla riapertura «Riprendi la cartella» "
+    + "la rinnova con un clic. Se il browser propone «Consenti a ogni visita», l'autorizzazione "
+    + "resta valida anche per le aperture successive. Con l'applicazione installata, Chrome ed "
+    + "Edge in genere la conservano senza chiederla di nuovo.",
+  backupHelpSign: "Finché l'autorizzazione manca, nella cartella non arriva nessuna copia, e la riga qui "
+    + "sopra lo indica.",
+  backupHelpFixIntro: "Il collegamento salvato può anche smettere di funzionare, per esempio dopo un "
+    + "aggiornamento del browser: «Riprendi la cartella» non apre nessuna richiesta, oppure la "
+    + "riga indica che il browser non risponde più. In questo caso la cartella si ricollega in "
+    + "tre passaggi, senza perdere niente:",
+  backupHelpFix1: "«Scollega la cartella». L'applicazione dimentica soltanto il collegamento: i file nella "
+    + "cartella restano dove sono.",
+  backupHelpFix2: "«Scegli la cartella…» e la stessa cartella di prima. Alla richiesta del browser si "
+    + "consente la modifica, scegliendo «Consenti a ogni visita» se è proposto.",
+  backupHelpFix3: "Alla domanda sulle copie già presenti si conferma la scrittura: i risultati in questo "
+    + "browser sono i più recenti.",
   // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
   backupStale: "Chrome non risponde più alle richieste di permesso per la cartella «{folder}». "
     + "Sceglietela di nuovo con «Scegli la cartella…»: i file restano dove sono, e l'applicazione "
@@ -134,8 +159,8 @@ const IT = {
   backupUnavailable: "Questo browser non consente di aprire una cartella: funziona con Chrome o Edge sul "
     + "computer. Qui resta «Esporta».",
   backupNone: "Nessuna cartella collegata.",
-  backupPrompt: "La cartella «{folder}» aspetta il vostro permesso: il browser lo chiede di nuovo a "
-    + "ogni apertura.",
+  backupPrompt: "La cartella «{folder}» aspetta il vostro permesso: «Riprendi la cartella» lo "
+    + "rinnova con un clic.",
   backupLinked: "Cartella «{folder}» · ultima copia {when}.",
   backupNever: "Cartella «{folder}» · nessuna copia ancora.",
   backupError: "Non è stato possibile scrivere nella cartella «{folder}» ({error}). Controlla che esista "
@@ -512,6 +537,28 @@ const EN = {
     + "the same file as «Export» — plus one copy a day for the last thirty days. Inside Dropbox "
     + "or iCloud, the copy reaches your other computers on its own.",
   backupPick: "Choose the folder…",
+  backupHeld: "The folder «{folder}» already held copies, so nothing was written to it: «Choose "
+    + "the folder…», choosing the same folder, asks again whether to write this browser's results there.",
+  backupFoundWrite: "This folder already holds {n} copies of the results. The results in this "
+    + "browser are the most recent: shall I write them into the folder? The copies of earlier days stay.",
+  // The explanation beside the folder: why the permission lapses, and the way back when the
+  // saved link stops working (1 December 2026).
+  backupHelpTitle: "The browser's permission on the folder, and how to restore it",
+  backupHelpWhy: "The browser lets the app write into the folder only with an explicit permission. With "
+    + "the app open in a tab, the permission lapses when all its windows are closed: on the "
+    + "next opening «Resume the folder» renews it with one click. If the browser offers «Allow "
+    + "on every visit», the permission stays valid for the following openings too. With the app "
+    + "installed, Chrome and Edge usually keep it without asking again.",
+  backupHelpSign: "While the permission is missing, no copy reaches the folder, and the line above says so.",
+  backupHelpFixIntro: "The saved link can also stop working, for example after a browser update: «Resume the "
+    + "folder» opens no request, or the line says the browser no longer answers. In that case "
+    + "the folder is linked again in three steps, and nothing is lost:",
+  backupHelpFix1: "«Unlink the folder». The app forgets only the link: the files in the folder stay where "
+    + "they are.",
+  backupHelpFix2: "«Choose the folder…» and the same folder as before. When the browser asks, allow the "
+    + "change, choosing «Allow on every visit» if it is offered.",
+  backupHelpFix3: "To the question about the copies already there, confirm the writing: the results in this "
+    + "browser are the most recent.",
   // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
   backupStale: "Chrome no longer answers permission requests for the folder «{folder}». "
     + "Choose it again with «Choose the folder…»: the files stay where they are, and the app asks "
@@ -523,8 +570,8 @@ const EN = {
   backupUnavailable: "This browser cannot open a folder: it works with Chrome or Edge on a "
     + "computer. Here, «Export» remains.",
   backupNone: "No folder linked.",
-  backupPrompt: "The folder «{folder}» is waiting for your permission: the browser asks for it "
-    + "again at every opening.",
+  backupPrompt: "The folder «{folder}» is waiting for your permission: «Resume the folder» renews "
+    + "it with one click.",
   backupLinked: "Folder «{folder}» · last copy {when}.",
   backupNever: "Folder «{folder}» · no copy yet.",
   backupError: "Cannot write into the folder «{folder}» ({error}). Check that it still exists, "
