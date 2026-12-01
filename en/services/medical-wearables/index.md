@@ -1,6 +1,6 @@
 ---
-title: "Wearable medical device development — G&G Technologies"
-description: "Wearable devices for remote vital-signs monitoring, designed in San Marino: custom electronics, firmware and remote patient monitoring platforms."
+title: "Medical wearables and remote monitoring — G&G Technologies"
+description: "Medical wearables for remote vital-signs monitoring, designed in San Marino: custom electronics, firmware and remote patient monitoring platforms."
 publisher: "G&G Technologies"
 lang: en
 canonical: https://ggtechnologies.sm/en/services/medical-wearables/
@@ -28,6 +28,8 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 The chain starts at the sensor and ends when a doctor or a coach acts on the reading. If one link is weak — battery life, signal quality, the way the data reaches the person who has to read it — the device ends up in a drawer.
 
 We design the whole chain. Electronics and firmware on one side, the platform that collects and processes the data on the other. We have built wearable solutions for vital-signs monitoring in both healthcare and sport.
+
+Remote patient monitoring works when every link in the chain is designed together: the sensor, the firmware, the transmission and the platform the clinician reads. G&G develops them as a single project, in San Marino.
 
 #### Healthcare
 

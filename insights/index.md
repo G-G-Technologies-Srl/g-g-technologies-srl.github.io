@@ -43,7 +43,7 @@ Dati · 10 novembre 2026
 
 ### [Dove stanno i dati di un'app nel browser](https://ggtechnologies.sm/insights/app-nel-browser-dati/)
 
-Dove conservano i dati le app che funzionano nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella.
+Dove conservano i dati le app nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella.
 
 3 minuti di lettura
 

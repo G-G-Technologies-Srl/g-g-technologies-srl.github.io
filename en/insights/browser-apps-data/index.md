@@ -1,6 +1,6 @@
 ---
 title: "Browser apps: where the data lives and how to protect it — G&G"
-description: "Where apps that run in the browser keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder."
+description: "Where browser apps keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
@@ -22,7 +22,7 @@ Invoice Scope, Plan Scope and Survey Scope handle information that many business
 
 The choice has a practical consequence. Without a server there is no remote copy: the archive lives in one place only, the storage the browser sets aside for the site, and the second copy has to be arranged by whoever uses the app.
 
-## The most common causes of data loss in the browser
+## The most common causes of data loss in browser apps
 
 - **Clearing browsing data.** Deleting cookies and site data, for instance to fix a sign-in problem, also removes the apps' archive.
 - **Disk space.** When space runs short, browsers may remove the data of sites without permanent storage, starting with the least recently used.
@@ -39,7 +39,7 @@ In Safari there is one detail to consider: the app added to the Dock or to the H
 
 ## The second copy in a folder on the computer
 
-With Chrome and Edge on a computer, an app can be given permission to write into a folder chosen by whoever uses it. Invoice Scope, Plan Scope and Survey Scope use it to keep a second copy: at every change they write the archive into the linked folder. All three also keep one copy a day for the last thirty days. If the folder is inside Dropbox, iCloud Drive or OneDrive, the copy also reaches that service with no further steps.
+With Chrome and Edge on a computer, an app can be given permission to write into a folder chosen by whoever uses it. Invoice Scope, Plan Scope and Survey Scope use it to keep a second copy: at every change they write the archive into the linked folder. All three also keep one copy a day for the last thirty days. If the folder is inside Dropbox, iCloud Drive or OneDrive, the copy also reaches that service with no further steps. For browser apps, this second copy is in effect the data backup.
 
 The feature relies on an interface that, for now, only browsers built on Chromium, such as Chrome and Edge, make available. On Safari and Firefox the second copy is made by exporting the archive by hand, and Invoice Scope and Plan Scope remind you when the last export is too old.
 

@@ -43,7 +43,7 @@ Data · 10 November 2026
 
 ### [Where a browser app keeps its data](https://ggtechnologies.sm/en/insights/browser-apps-data/)
 
-Where apps that run in the browser keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder.
+Where browser apps keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder.
 
 3 minute read
 

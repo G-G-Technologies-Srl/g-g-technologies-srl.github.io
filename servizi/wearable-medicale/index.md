@@ -29,6 +29,8 @@ La catena parte dal sensore e finisce quando un medico o un allenatore agisce su
 
 Progettiamo l'intera catena. L'elettronica e il firmware da una parte, la piattaforma che raccoglie ed elabora i dati dall'altra. Abbiamo realizzato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo.
 
+Il telemonitoraggio dei pazienti funziona quando ogni anello della catena è progettato insieme: il sensore, il firmware, la trasmissione e la piattaforma che il medico consulta. G&G li sviluppa come un unico progetto, a San Marino.
+
 #### Sanità
 
 Monitoraggio di pazienti e anziani, con i dati leggibili da chi assiste.

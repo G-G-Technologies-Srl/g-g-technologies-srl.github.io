@@ -111,6 +111,10 @@ Manutenzione, aggiornamento dei modelli ed evoluzione nel tempo.
 
 ## Domande frequenti
 
+### Posso usare un LLM locale con i documenti riservati dell'azienda?
+
+Sì. Il modello gira sui vostri server, in sede o in un data center scelto da voi, e i documenti restano nella vostra infrastruttura.
+
 ### Che macchina serve per far girare l'AI on-premise?
 
 Dipende dalla dimensione del modello e dal carico, e in pratica dipende dalla memoria della GPU. Per un uso personale bastano un Mac con chip Apple Silicon o un PC con GPU dedicata; per un uso aziendale continuo serve un server con GPU. Il dimensionamento esatto lo facciamo insieme, prima del preventivo. È un mestiere che facciamo da prima che servisse all'AI: alla fine degli anni Novanta il nostro amministratore delegato assemblava workstation con le schede video scelte per far girare il CAD, e il vincolo da rispettare era lo stesso.

@@ -1,6 +1,6 @@
 ---
 title: "App nel browser: dove stanno i dati e come proteggerli — G&G"
-description: "Dove conservano i dati le app che funzionano nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella."
+description: "Dove conservano i dati le app nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
@@ -39,7 +39,7 @@ In Safari va considerato un dettaglio: l'app aggiunta al Dock o alla schermata H
 
 ## La seconda copia in una cartella del computer
 
-Con Chrome ed Edge sul computer, un'app può ricevere il permesso di scrivere in una cartella scelta da chi la usa. Invoice Scope, Plan Scope e Survey Scope lo usano per tenere una seconda copia: a ogni modifica scrivono l'archivio nella cartella collegata. Tutte e tre conservano inoltre una copia al giorno degli ultimi trenta giorni. Se la cartella si trova dentro Dropbox, iCloud Drive o OneDrive, la copia raggiunge anche quel servizio senza altri passaggi.
+Con Chrome ed Edge sul computer, un'app può ricevere il permesso di scrivere in una cartella scelta da chi la usa. Invoice Scope, Plan Scope e Survey Scope lo usano per tenere una seconda copia: a ogni modifica scrivono l'archivio nella cartella collegata. Tutte e tre conservano inoltre una copia al giorno degli ultimi trenta giorni. Se la cartella si trova dentro Dropbox, iCloud Drive o OneDrive, la copia raggiunge anche quel servizio senza altri passaggi. Per un'app nel browser, questa seconda copia è a tutti gli effetti il backup dei dati.
 
 La funzione si basa su un'interfaccia che, per ora, mettono a disposizione solo i browser costruiti su Chromium, come Chrome ed Edge. Su Safari e su Firefox la seconda copia si ottiene esportando l'archivio a mano, e Invoice Scope e Plan Scope lo ricordano quando l'ultima esportazione è troppo vecchia.
 

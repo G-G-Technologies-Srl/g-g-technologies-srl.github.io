@@ -111,6 +111,10 @@ Maintenance, model updates and evolution over time.
 
 ## Frequently asked questions
 
+### Can I use a local LLM with confidential company documents?
+
+Yes. The model runs on your own servers, on site or in a data centre you choose, and the documents stay within your infrastructure.
+
 ### What machine does it take to run AI on-premise?
 
 It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple Silicon or a PC with a dedicated GPU. For continuous business use, a server with a GPU. Exact sizing we do together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.
