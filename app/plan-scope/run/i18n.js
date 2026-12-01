@@ -319,7 +319,7 @@ const IT = {
 
   // ---- la cartella locale: la copia di tutto, scritta dall'app invece che da chi si ricorda
   backupTitle: "Copia automatica in una cartella",
-  backupHint: "Scelta una cartella, l'applicazione vi scrive da sola tutto quello che c'è qui: gli "
+  backupHint: "Scegli una cartella e l'app ci scrive da sola tutto quello che c'è qui: gli "
     + "stessi dati di «Backup di tutto», più le immagini delle pagine. Da lì in poi si aggiorna a "
     + "ogni modifica, e non c'è niente da premere.",
   backupNote: "Tiene anche una copia al giorno degli ultimi trenta giorni, così una modifica sbagliata "
@@ -363,8 +363,8 @@ const IT = {
   backupUnavailable: "Questo browser non consente di scrivere in una cartella: serve Chrome o "
     + "Edge sul computer. Qui resta «Backup di tutto», nel menu ⋯, che produce lo stesso file.",
   backupNone: "Nessuna cartella collegata.",
-  backupPrompt: "La cartella «{folder}» aspetta il vostro permesso: «Riprendi la cartella» lo "
-    + "rinnova con un clic. Con l'applicazione installata il browser in genere non lo chiede più.",
+  backupPrompt: "La cartella «{folder}» aspetta il vostro permesso: riprendila ricordando la scelta, "
+    + "oppure installa l'app, e il browser non lo chiede più.",
   backupLinked: "Cartella «{folder}» · ultima copia {when}.",
   backupNever: "Cartella «{folder}» · la prima copia arriva alla prossima modifica.",
   backupError: "La cartella «{folder}» risponde {error}. Controlla che esista ancora, o scegline "
@@ -388,7 +388,7 @@ const IT = {
   backupRestoreDone: "Archivio riportato: {records} record e {images} immagini.",
   backupRestoreFail: "La copia resta com'è: {reason}",
   backupNoFolder: "Nessuna cartella collegata.",
-  backupNoPermission: "La cartella aspetta il vostro permesso: riprendetela con «Riprendi la cartella» e riprovate.",
+  backupNoPermission: "La cartella aspetta il vostro permesso: riprendila e riprova.",
   backupCopyGone: "Questa copia non è più nella cartella.",
   logTitle: "Dalla cartella",
   logLine: "{who}: {added} in più, {changed} aggiornate, {conflicts} da confrontare",
@@ -1806,8 +1806,8 @@ const EN = {
   backupUnavailable: "This browser cannot write into a folder: that takes Chrome or Edge on a "
     + "computer. Here there is “Back up everything”, in the ⋯ menu, which makes the same file.",
   backupNone: "No folder linked.",
-  backupPrompt: "The folder “{folder}” is waiting for your permission: “Resume the folder” renews "
-    + "it with one click. With the app installed the browser usually stops asking.",
+  backupPrompt: "The folder “{folder}” is waiting for your permission: take it up and let the "
+    + "browser remember, or install the app, and it stops asking.",
   backupLinked: "Folder “{folder}” · last copy {when}.",
   backupNever: "Folder “{folder}” · the first copy comes at the next change.",
   backupError: "The folder “{folder}” answers {error}. Check that it is still there, or choose "
@@ -1830,7 +1830,7 @@ const EN = {
   backupRestoreDone: "Archive brought back: {records} records and {images} images.",
   backupRestoreFail: "The copy stays as it is: {reason}",
   backupNoFolder: "No folder linked.",
-  backupNoPermission: "The folder is waiting for your permission: renew it with “Resume the folder” and try again.",
+  backupNoPermission: "The folder is waiting for your permission: take it up again and try once more.",
   backupCopyGone: "This copy is no longer in the folder.",
   logTitle: "From the folder",
   logLine: "{who}: {added} added, {changed} updated, {conflicts} to compare",

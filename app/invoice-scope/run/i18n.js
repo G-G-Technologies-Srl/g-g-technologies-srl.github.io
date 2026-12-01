@@ -1110,7 +1110,7 @@ const IT = {
   settingsPersistUnknown: "Questo browser non dice se conserva l'archivio in modo permanente.",
 
   backupTitle: "Copia automatica in una cartella",
-  backupNote: "Scelta una cartella, l'applicazione vi scrive da sola l'archivio a ogni modifica — lo "
+  backupNote: "Scegli una cartella e l'app ci scrive da sola l'archivio a ogni modifica — lo "
     + "stesso file di «Esporta tutto». Se la cartella è dentro Dropbox o iCloud, la copia arriva da "
     + "sé sugli altri vostri computer. Tiene anche una copia al giorno degli ultimi trenta giorni. "
     + "Da qui scrive un computer solo: sull'altro l'archivio si apre con «Importa un archivio». "
@@ -1205,7 +1205,7 @@ const IT = {
   backupRestoreBad: "Questa copia non si è potuta riportare: il file non è un archivio di Invoice "
     + "Scope.",
   backupNoFolder: "Nessuna cartella collegata.",
-  backupNoPermission: "La cartella aspetta il vostro permesso: riprendetela con «Riprendi la cartella» e riprovate.",
+  backupNoPermission: "La cartella aspetta il vostro permesso: riprendila e riprova.",
   backupCopyGone: "Questa copia non è più nella cartella.",
   backupError: "Non è stato possibile scrivere nella cartella «{folder}» ({error}). Controlla che esista "
     + "ancora, oppure scegline un'altra.",
@@ -3177,7 +3177,7 @@ const EN = {
   backupRestoreDone: "Archive brought back: {n} records.",
   backupRestoreBad: "This copy could not be brought back: the file is not an Invoice Scope archive.",
   backupNoFolder: "No folder linked.",
-  backupNoPermission: "The folder is waiting for your permission: renew it with «Resume the folder» and try again.",
+  backupNoPermission: "The folder is waiting for your permission: take it up again and try once more.",
   backupCopyGone: "This copy is no longer in the folder.",
   backupPick: "Choose the folder…",
   // The explanation beside the folder: why the permission lapses, and the way back when the

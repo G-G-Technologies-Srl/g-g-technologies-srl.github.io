@@ -119,7 +119,7 @@ const IT = {
   savedClear: "Svuota",
   savedClearAsk: "Cancello i risultati salvati? Non si può annullare.",
   backupTitle: "Copia automatica in una cartella",
-  backupNote: "Scelta una cartella, l'applicazione vi scrive da sola i risultati a ogni modifica — lo stesso "
+  backupNote: "Scegli una cartella e l'app ci scrive da sola i risultati a ogni modifica — lo stesso "
     + "file di «Esporta» — più una copia al giorno degli ultimi trenta giorni. Dentro Dropbox o "
     + "iCloud, la copia arriva da sé sugli altri vostri computer.",
   backupPick: "Scegli la cartella…",
