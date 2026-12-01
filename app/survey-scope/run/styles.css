@@ -1148,3 +1148,38 @@ button.review-row:hover { border-color: var(--border-strong); background: rgba(1
 .saved-backup { margin: 14px 0 4px; border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px; }
 .saved-backup summary { cursor: pointer; font-weight: 600; font-size: 14px; }
 .saved-backup .row { margin: 10px 0; }
+
+/* -----------------------------------------------------------------------------------------------------------------
+   b o o t   g u a r d   —   the message of `biz/boot.js`, in the recipe of the minor box
+   ----------------------------------------------------------------------------------------------------------------- */
+
+.boot-stuck {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.boot-stuck[hidden] { display: none; }
+
+.boot-stuck-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display, serif);
+  font-size: 1.25rem;
+}
+
+.boot-stuck-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.boot-stuck-said {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.boot-stuck-said:empty { display: none; }

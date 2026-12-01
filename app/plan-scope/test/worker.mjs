@@ -226,6 +226,25 @@ await both("un aggiornamento butta le cache vecchie e risparmia quella dei prome
   assert.ok(!left.includes(`${app.key}-v0.0.0`), "una cache di una versione vecchia è rimasta in piedi");
 });
 
+// Le cache sono dell'origine, non dello scope: ogni app del sito vede le altre. Fino al 1° dicembre
+// 2026 l'attivazione buttava «tutto quello che non è mio», e ogni aggiornamento di un'app svuotava
+// le cache delle altre — la precache e il digest dei promemoria dell'altra gestionale.
+await both("un aggiornamento lascia stare le cache delle altre app del sito", async (app) => {
+  const caches = fakeCaches();
+  const others = ["invoice-scope-v0.80.2", "invoice-scope-remind", "plan-scope-v4.62.0",
+    "plan-scope-remind", "csv-scope-v0.15.15", "survey-scope-v1.33.0"]
+    .filter((name) => !name.startsWith(`${app.key}-`));
+  for (const name of others) await caches.open(name);
+  await caches.open(`${app.key}-v0.0.0`);
+  const worker = load(app.source, caches);
+  let waited = Promise.resolve();
+  await worker.listeners.get("activate")({ waitUntil: (promise) => { waited = promise; } });
+  await waited;
+  const left = await caches.keys();
+  for (const name of others) assert.ok(left.includes(name), `la cache «${name}» di un'altra app è sparita`);
+  assert.ok(!left.includes(`${app.key}-v0.0.0`), "la versione vecchia di questa app è rimasta in piedi");
+});
+
 // Il digest porta la sua intestazione, ma se manca il titolo è quello dell'app: il file è uno solo
 // per due app, e un avviso che si presentasse con il nome dell'altra sarebbe il difetto che
 // l'unione poteva introdurre.

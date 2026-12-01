@@ -12,7 +12,7 @@
 //    running app means changing the questionnaire while somebody is half way through answering it,
 //    and saving them one reload is not worth an edition that changes under their hands.
 
-const VERSION = '1.33.1';
+const VERSION = '1.34.0';
 const CACHE = `survey-scope-v${VERSION}`;
 
 // Every file the app is made of. Kept by hand and checked by _src/check_apps.py against the
@@ -60,6 +60,7 @@ const ASSETS = [
   '../../_lib/update.js',
   '../../_lib/store.js',
   '../../_lib/io.js',
+  '../../_business/boot.js',
   '../../_business/folder.js',
 ];
 

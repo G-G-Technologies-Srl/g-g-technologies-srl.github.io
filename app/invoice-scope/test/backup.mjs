@@ -16,7 +16,7 @@
 //     node --import ./app/invoice-scope/test/loader.mjs app/invoice-scope/test/backup.mjs
 
 import assert from "node:assert/strict";
-import { writeSnapshot, copies, backupWriter, queryPermission, KEEP_DAYS } from "biz/folder.js";
+import { writeSnapshot, copies, backupWriter, linkFolder, queryPermission, requestPermission, KEEP_DAYS } from "biz/folder.js";
 
 const LATEST = "invoice-scope.json";
 const writeInto = (dir, text, options) => writeSnapshot(dir, text, { prefix: "invoice-scope", ...options });
@@ -351,6 +351,35 @@ await prova("una domanda sul permesso che non risponde vale «prompt», e non fe
 await prova("una domanda sul permesso che fallisce vale «prompt»", async () => {
   const handle = { async queryPermission() { throw new Error("NotAllowedError"); } };
   assert.equal(await queryPermission(handle), "prompt");
+});
+
+await prova("una richiesta da un clic a cui il browser non risponde vale «stale»", async () => {
+  const handle = { requestPermission: () => new Promise(() => {}) };
+  assert.equal(await requestPermission(handle, { mode: "readwrite" }, 50), "stale");
+});
+
+await prova("una richiesta che il browser rifiuta vale «denied», non «stale»", async () => {
+  const handle = { async requestPermission() { throw new Error("AbortError"); } };
+  assert.equal(await requestPermission(handle, { mode: "readwrite" }, 50), "denied");
+});
+
+await prova("la cartella che non risponde a «Riprendi» risulta «stale», e una nuova scelta la rimette a posto", async () => {
+  const saved = new Map();
+  const dead = { name: "_invoice_scope", kind: "directory",
+    queryPermission: () => new Promise(() => {}), requestPermission: () => new Promise(() => {}) };
+  saved.set("backupFolder", dead);
+  const folder = linkFolder({ id: "prova", load: async (key) => saved.get(key) || null,
+    save: async (key, value) => { saved.set(key, value); }, key: "backupFolder", requestWait: 50 });
+  const writer = backupWriter({ folder, snapshot: async () => ({ text: "{}", fingerprint: "x" }),
+    prefix: "invoice-scope", load: async () => null, save: async () => {} });
+  await writer.setup();
+  assert.equal((await writer.status()).kind, "prompt", "prima di «Riprendi» è solo in attesa");
+  assert.equal(await writer.resume(), false);
+  const after = await writer.status();
+  assert.equal(after.kind, "stale");
+  assert.equal(after.folder, "_invoice_scope");
+  await writer.unlink();
+  assert.equal((await writer.status()).kind, "none", "scollegata, si può scegliere di nuovo");
 });
 
 console.log(`backup: ${passed} prove passate`);

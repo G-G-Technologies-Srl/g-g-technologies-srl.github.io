@@ -47,6 +47,18 @@ const IT = {
   versionUpdate: "Aggiorna alla versione {next}",
   versionUpdateUnknown: "Aggiorna alla versione nuova",
   versionReload: "Aggiornata: ricarica",
+  // The message of `biz/boot.js`, for a start that has not finished: what happened, where, and the
+  // way to the data.
+  bootStuckTitle: "L'avvio non si è completato",
+  bootStuckBody: "L'applicazione si è fermata durante questo passaggio: {step}. I dati restano nel browser e si possono esportare da qui. Versione in uso: {version}.",
+  bootStuckExport: "Esporta tutto",
+  bootStuckExportDone: "Il file è stato scaricato. Conservatelo finché l'applicazione non riparte.",
+  bootStuckExportFailed: "Non è stato possibile esportare i dati da qui. Provate a ricaricare la pagina.",
+  bootStuckReload: "Ricarica",
+  bootStep_start: "la preparazione",
+  bootStep_data: "l'apertura dei dati",
+  bootStep_screen: "il disegno della prima schermata",
+  bootStep_backup: "il collegamento alla cartella di backup",
   versionUpToDate: "v{version} · aggiornata",
   installButton: "Installa",
   installHint: "Per installarla: «Condividi» — in iOS 26 dal pulsante ⋯ accanto all'indirizzo — poi «Aggiungi alla schermata Home».",
@@ -111,6 +123,10 @@ const IT = {
     + "file di «Esporta» — più una copia al giorno degli ultimi trenta giorni. Dentro Dropbox o "
     + "iCloud, la copia arriva da sé sugli altri vostri computer.",
   backupPick: "Scegli la cartella…",
+  // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
+  backupStale: "Chrome non risponde più alle richieste di permesso per la cartella «{folder}». "
+    + "Sceglietela di nuovo con «Scegli la cartella…»: i file restano dove sono, e l'applicazione "
+    + "chiede che cosa fare delle copie che trova.",
   backupResume: "Riprendi la cartella",
   backupUnlink: "Scollega la cartella",
   backupUnlinkAsk: "L'app smette di scrivere nella cartella. I file che ci sono restano dove "
@@ -426,6 +442,18 @@ const EN = {
   versionUpdate: "Update to version {next}",
   versionUpdateUnknown: "Update to the new version",
   versionReload: "Updated: reload",
+  // The message of `biz/boot.js`, for a start that has not finished: what happened, where, and the
+  // way to the data.
+  bootStuckTitle: "The app did not finish starting",
+  bootStuckBody: "The app stopped during this step: {step}. Your data stays in the browser and can be exported from here. Version in use: {version}.",
+  bootStuckExport: "Export everything",
+  bootStuckExportDone: "The file has been downloaded. Keep it until the app starts again.",
+  bootStuckExportFailed: "The data could not be exported from here. Please try reloading the page.",
+  bootStuckReload: "Reload",
+  bootStep_start: "preparation",
+  bootStep_data: "opening the data",
+  bootStep_screen: "drawing the first screen",
+  bootStep_backup: "connecting to the backup folder",
   versionUpToDate: "v{version} · up to date",
   installButton: "Install",
   installHint: "To install it: “Share” — in iOS 26 from the ⋯ button next to the address — then “Add to Home Screen”.",
@@ -484,6 +512,10 @@ const EN = {
     + "the same file as «Export» — plus one copy a day for the last thirty days. Inside Dropbox "
     + "or iCloud, the copy reaches your other computers on its own.",
   backupPick: "Choose the folder…",
+  // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
+  backupStale: "Chrome no longer answers permission requests for the folder «{folder}». "
+    + "Choose it again with «Choose the folder…»: the files stay where they are, and the app asks "
+    + "what to do with the copies it finds.",
   backupResume: "Resume the folder",
   backupUnlink: "Unlink the folder",
   backupUnlinkAsk: "The app stops writing into the folder. The files already there stay where "

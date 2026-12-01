@@ -12,7 +12,7 @@
 //    running app means changing the code while somebody has unsaved keystrokes in a page, and
 //    saving them one reload is not worth that.
 
-const VERSION = '4.62.1';
+const VERSION = '4.63.0';
 const CACHE = `plan-scope-v${VERSION}`;
 
 // La cache dei promemoria, e **l'unica che sopravvive a un aggiornamento**. Il nome non porta la
@@ -79,6 +79,7 @@ const ASSETS = [
   '../../_lib/store.js',
   '../../_lib/io.js',
   '../../_business/zip.js',
+  '../../_business/boot.js',
   '../../_business/folder.js',
   '../../_business/plan-markdown.js',
   '../../_business/plan-editor.js',

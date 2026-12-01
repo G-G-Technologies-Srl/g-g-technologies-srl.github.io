@@ -22,11 +22,15 @@ prova("cartella collegata che scrive: non c'è niente da dire", () => {
   assert.equal(advice({ ...molti, stato: { kind: "linked", folder: "Copie", lastWrite: "2026-09-15T09:00:00.000Z" } }), null);
 });
 
-prova("le tre cartelle che sembrano collegate e non scrivono", () => {
+prova("le quattro cartelle che sembrano collegate e non scrivono", () => {
   // Trattenuta: teneva già delle copie e nessuno ha detto quale versione vale.
   assert.equal(advice({ ...molti, stato: { kind: "held", folder: "Copie" } }).key, "safetyHeld");
   // Il permesso che il browser ha lasciato scadere.
   assert.equal(advice({ ...molti, stato: { kind: "prompt", folder: "Copie" } }).key, "safetyPrompt");
+  // Il browser che non risponde più sulla cartella salvata (Chrome 158, dicembre 2026): va scelta
+  // di nuovo, e la Situazione lo dice anche con un documento solo.
+  assert.equal(advice({ ...molti, stato: { kind: "stale", folder: "Copie" } }).key, "safetyStale");
+  assert.equal(advice({ documenti: 1, stato: { kind: "stale", folder: "Copie" } }).key, "safetyStale");
   // L'ultima scrittura fallita: il disco pieno, la cartella spostata, la chiavetta tolta.
   const rotta = advice({ ...molti, stato: { kind: "linked", folder: "Copie", lastWrite: OGGI, error: "NotFoundError" } });
   assert.equal(rotta.key, "safetyError");

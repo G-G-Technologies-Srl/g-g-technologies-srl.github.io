@@ -187,6 +187,8 @@ const IT = {
     + "aspetta di sapere quale versione vale.",
   safetyPrompt: "La cartella «{folder}» aspetta il permesso del browser: finché non viene "
     + "concesso, nessuna copia ci arriva.",
+  safetyStale: "Il browser non risponde più per la cartella «{folder}», e nessuna copia ci arriva. "
+    + "Nelle impostazioni, sceglietela di nuovo con «Scegli la cartella…».",
   safetyError: "L'ultima copia nella cartella «{folder}» non è riuscita ({error}). Da allora il vostro "
     + "archivio sta solo qui.",
   safetyNever: "La cartella «{folder}» è collegata, e non ha ancora ricevuto nessuna copia.",
@@ -1115,6 +1117,10 @@ const IT = {
     + "Accanto all'archivio, nella stessa cartella, finiscono le immagini dei progetti e le "
     + "ricevute dei pagamenti.",
   backupPick: "Scegli la cartella…",
+  // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
+  backupStale: "Chrome non risponde più alle richieste di permesso per la cartella «{folder}». "
+    + "Sceglietela di nuovo con «Scegli la cartella…»: i file restano dove sono, e l'applicazione "
+    + "chiede che cosa fare delle copie che trova.",
   backupResume: "Riprendi la cartella",
   backupUnlink: "Scollega la cartella",
   backupUnlinkAsk: "L'app smette di scrivere nella cartella. I file che ci sono restano dove "
@@ -1484,6 +1490,18 @@ const IT = {
   versionUpdate: "Aggiorna alla versione {next}",
   versionUpdateUnknown: "Aggiorna alla versione nuova",
   versionReload: "Aggiornata: ricarica",
+  // The message of `biz/boot.js`, for a start that has not finished: what happened, where, and the
+  // way to the data.
+  bootStuckTitle: "L'avvio non si è completato",
+  bootStuckBody: "L'applicazione si è fermata durante questo passaggio: {step}. I dati restano nel browser e si possono esportare da qui. Versione in uso: {version}.",
+  bootStuckExport: "Esporta tutto",
+  bootStuckExportDone: "Il file è stato scaricato. Conservatelo finché l'applicazione non riparte.",
+  bootStuckExportFailed: "Non è stato possibile esportare i dati da qui. Provate a ricaricare la pagina.",
+  bootStuckReload: "Ricarica",
+  bootStep_start: "la preparazione",
+  bootStep_data: "l'apertura dei dati",
+  bootStep_screen: "il disegno della prima schermata",
+  bootStep_backup: "il collegamento alla cartella di backup",
   versionUpToDate: "v{version} · aggiornata",
   installIos: "Per installarla: «Condividi» — in iOS 26 dal pulsante ⋯ accanto all'indirizzo — "
     + "poi «Aggiungi alla schermata Home».",
@@ -2189,6 +2207,8 @@ const EN = {
     + "it is waiting for you to say which version counts.",
   safetyPrompt: "Folder «{folder}» is waiting for the browser's permission: until you give it, no "
     + "copy reaches it.",
+  safetyStale: "The browser no longer answers about folder «{folder}», and no copy reaches it. "
+    + "In the settings, choose it again with «Choose the folder…».",
   safetyError: "The last copy in folder «{folder}» did not make it ({error}). Since then your "
     + "archive has been here alone.",
   safetyNever: "Folder «{folder}» is linked, and has not received a copy yet.",
@@ -3138,6 +3158,10 @@ const EN = {
   backupNoPermission: "The folder is waiting for your permission: take it up again and try once more.",
   backupCopyGone: "This copy is no longer in the folder.",
   backupPick: "Choose the folder…",
+  // `biz/folder.js` says `stale` when the browser stopped answering about the saved folder.
+  backupStale: "Chrome no longer answers permission requests for the folder «{folder}». "
+    + "Choose it again with «Choose the folder…»: the files stay where they are, and the app asks "
+    + "what to do with the copies it finds.",
   backupResume: "Resume the folder",
   backupUnlink: "Unlink the folder",
   backupUnlinkAsk: "The app stops writing into the folder. The files already there stay where "
@@ -3449,6 +3473,18 @@ const EN = {
   versionUpdate: "Update to version {next}",
   versionUpdateUnknown: "Update to the new version",
   versionReload: "Updated: reload",
+  // The message of `biz/boot.js`, for a start that has not finished: what happened, where, and the
+  // way to the data.
+  bootStuckTitle: "The app did not finish starting",
+  bootStuckBody: "The app stopped during this step: {step}. Your data stays in the browser and can be exported from here. Version in use: {version}.",
+  bootStuckExport: "Export everything",
+  bootStuckExportDone: "The file has been downloaded. Keep it until the app starts again.",
+  bootStuckExportFailed: "The data could not be exported from here. Please try reloading the page.",
+  bootStuckReload: "Reload",
+  bootStep_start: "preparation",
+  bootStep_data: "opening the data",
+  bootStep_screen: "drawing the first screen",
+  bootStep_backup: "connecting to the backup folder",
   versionUpToDate: "v{version} · up to date",
   installIos: "To install it: «Share» — in iOS 26 from the ⋯ button next to the address — then "
     + "«Add to Home Screen».",

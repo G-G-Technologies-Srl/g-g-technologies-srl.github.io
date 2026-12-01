@@ -15,6 +15,7 @@
 import { setup as setupInstall, isInstalled, system, canPrompt, promptInstall, browser } from "gg/install.js";
 import * as update from "gg/update.js";
 import * as remind from "biz/remind.js";
+import { bootGuard } from "biz/boot.js";
 import { apply as applyTheme, initial as initialTheme, toggle as toggleTheme } from "gg/theme.js";
 import { download, restore } from "gg/io.js";
 import { get, put, list, persist } from "gg/store.js";
@@ -1237,7 +1238,8 @@ async function _drawBackup() {
   const stato = await backup.status();
   backupLinked = stato.kind === "linked" && !stato.error;
   // Anche da trattenuta il pulsante c'è: è la strada per rispondere a una domanda lasciata aperta.
-  el("backupPick").hidden = stato.kind !== "none" && stato.kind !== "held";
+  // E da `stale`: lì il permesso non si riprende più, e scegliere di nuovo la cartella è l'unica via.
+  el("backupPick").hidden = stato.kind !== "none" && stato.kind !== "held" && stato.kind !== "stale";
   el("backupPick").textContent = stato.kind === "held" ? t("backupChoose") : t("backupPick");
   el("backupResume").hidden = stato.kind !== "prompt";
   el("backupUnlink").hidden = stato.kind === "none" || stato.kind === "unavailable";
@@ -1248,6 +1250,7 @@ async function _drawBackup() {
     line.textContent = tf("backupPrompt", { folder: stato.folder })
       + (isInstalled() ? "" : ` ${t("promptInstallHint")}`);
   }
+  else if (stato.kind === "stale") line.textContent = tf("backupStale", { folder: stato.folder });
   else if (stato.kind === "held") line.textContent = tf("backupHeld", { folder: stato.folder });
   else if (stato.error) line.textContent = tf("backupError", { folder: stato.folder, error: stato.error });
   else if (stato.lastWrite) {
@@ -1594,6 +1597,26 @@ async function main() {
   setLang(resolveLang());
   _translate();
 
+  // The guard first, the update check second, and only then anything that can hang. See
+  // `biz/boot.js`: on 1 December 2026 a question about the backup folder that Chrome never answered
+  // kept this app on an empty frame, and the update check — which then stood at the end of this
+  // function — never ran, so not even the fix could arrive by itself.
+  const guard = bootGuard({
+    panel: el("bootStuck"),
+    texts: {
+      title: t("bootStuckTitle"),
+      body: ({ step, version }) => tf("bootStuckBody", { step, version: version || "?" }),
+      exportLabel: t("bootStuckExport"),
+      exportDone: t("bootStuckExportDone"),
+      exportFailed: t("bootStuckExportFailed"),
+      reloadLabel: t("bootStuckReload"),
+    },
+    step: (key) => t(`bootStep_${key}`),
+    version: () => el("appVersion").textContent.trim(),
+    rescue: () => download(db, { app: NAME, schema: VERSION, stores: EXPORTED }),
+  });
+  if (!isDemo()) _setupUpdate(guard.settled);
+
   el("theme").addEventListener("click", () => applyTheme(toggleTheme()));
   el("lang").addEventListener("click", async () => {
     setLang(otherLang());
@@ -1628,6 +1651,7 @@ async function main() {
     _askInstall();
   });
 
+  guard.step("data");
   db = await openDatabase();
   // Il modello dei progetti si aggancia al deposito **prima** del dimostrativo: il seme scrive i
   // suoi progetti passando dal modello, come farebbe una persona, e senza la porta collegata non
@@ -1725,7 +1749,10 @@ async function main() {
   // The backup folder wakes up after the screens are wired: its status line is one of them, and
   // it reports to it whenever a write lands or fails. Not in the demo — there is nothing to keep.
   el("backupSection").hidden = isDemo();
-  if (!isDemo()) await backup.setup(db, { status: () => { _drawBackup().then(_refresh); } });
+  // Atteso, ma con un tempo massimo: una cartella che non risponde lascia passare l'app, e la sua
+  // riga lo dirà quando risponderà.
+  if (!isDemo()) await guard.optional("backup", () => backup.setup(db, { status: () => { _drawBackup().then(_refresh); } }));
+  guard.step("screen");
   el("exportCsv").addEventListener("click", async () => {
     const text = await csv(db);
     const url = URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" }));
@@ -1892,6 +1919,7 @@ async function main() {
   });
   await _loadCompany();
   await _route();
+  guard.done();
 
   // A private window turns IndexedDB off, and saying so is the whole handling: an app that keeps
   // invoices and silently forgets them would be worse than one that admits it cannot remember.
@@ -1900,36 +1928,45 @@ async function main() {
   // so waiting here would leave everything else unset up until somebody clicked — no form, no
   // navigation, no service worker. An announcement must not hold the app it is announcing about.
   if (!db) tell(t("loadFailed"));
+}
 
+
+/**
+ * The update check, started by the second line of the boot.
+ *
+ * It used to be the last thing `main` did, and a start that never finished never asked whether a
+ * fixed version existed. Now the worker is registered and the badge drawn before anything that can
+ * hang; what needs the screen — the news, the reminders on opening — waits for `settled`.
+ */
+function _setupUpdate(settled) {
   // Il service worker resta fuori dal dimostrativo: metterebbe in cache una copia dell'app aperta
   // con dei dati che non sono di nessuno, e sotto l'orologio dello screenshot è una delle due cose
   // che non tornano indietro in tempo.
   // The library registers the worker, watches for a newer version and shows the line at the foot
   // when one is waiting. It also tells the settings screen which version is running.
-  if (!isDemo()) {
-    update.setup({
-      badge: el("appVersion"),
-      texts: {
-        version: (v) => t("versionLabel").replace("{version}", v),
-        // Without a running version to name — a worker from before the channel — the line is «→ 0.30.0».
+  update.setup({
+    badge: el("appVersion"),
+    texts: {
+      version: (v) => t("versionLabel").replace("{version}", v),
+      // Without a running version to name — a worker from before the channel — the line is «→ 0.30.0».
 
-        next: (current, v) => (v ? t("versionNext") : t("versionNextUnknown")).replace("v{current}", current ? `v${current}` : "").replace("{next}", v || "").trim(),
+      next: (current, v) => (v ? t("versionNext") : t("versionNextUnknown")).replace("v{current}", current ? `v${current}` : "").replace("{next}", v || "").trim(),
 
-        update: (v) => (v ? t("versionUpdate").replace("{next}", v) : t("versionUpdateUnknown")),
+      update: (v) => (v ? t("versionUpdate").replace("{next}", v) : t("versionUpdateUnknown")),
 
-        reload: () => t("versionReload"),
+      reload: () => t("versionReload"),
 
-        upToDate: (v) => t("versionUpToDate").replace("{version}", v),
-      },
-      onVersion: _whatsNew,
-    }).then((registration) => {
-      worker = registration;
-      alarms.connect(registration);
-      // Il riepilogo dopo il registro, così la riga sullo stato sa già se questo browser sveglia
-      // l'app da solo.
-      _remindOnOpen();
-    });
-  }
+      upToDate: (v) => t("versionUpToDate").replace("{version}", v),
+    },
+    // Le novità e i promemoria all'apertura parlano alla schermata, quindi aspettano che ci sia.
+    onVersion: (...args) => settled.then(() => _whatsNew(...args)),
+  }).then((registration) => {
+    worker = registration;
+    alarms.connect(registration);
+    // Il riepilogo dopo il registro, così la riga sullo stato sa già se questo browser sveglia
+    // l'app da solo.
+    settled.then(() => _remindOnOpen());
+  });
 }
 
 /**

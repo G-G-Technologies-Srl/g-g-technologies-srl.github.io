@@ -71,6 +71,9 @@ export function advice({ stato = {}, ultimoArchivio = null, ultimoMovimento = nu
   if (kind === "prompt") {
     return { key: "safetyPrompt", values: { folder: stato.folder || "" }, action: "settings" };
   }
+  if (kind === "stale") {
+    return { key: "safetyStale", values: { folder: stato.folder || "" }, action: "settings" };
+  }
   if (kind === "linked" && stato.error) {
     return { key: "safetyError", values: { folder: stato.folder || "", error: stato.error }, action: "settings" };
   }

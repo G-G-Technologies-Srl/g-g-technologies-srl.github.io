@@ -50,6 +50,7 @@ export const KEEP_DAYS = 30;
 const WRITE_DELAY_MS = 3000;            // a change settles before the file is rewritten
 const WRITE_EVERY_MS = 60 * 1000;       // and whatever was missed is caught up once a minute
 const PERMISSION_WAIT_MS = 2000;        // a question about the permission that gets no answer is a «prompt»
+const REQUEST_WAIT_MS = 15000;          // a request from a click that shows nothing by now never will
 
 // -----------------------------------------------------------------------------------------------------------------
 //  p u b l i c   —   s m a l l   t h i n g s   s h a r e d
@@ -85,12 +86,30 @@ export function hash(text) {
  *
  * `requestPermission()` keeps no limit: it waits for the person, and a person may take their time.
  */
-export function queryPermission(handle, options = { mode: "readwrite" }) {
+export function queryPermission(handle, options = { mode: "readwrite" }, ms = PERMISSION_WAIT_MS) {
   let timer = null;
-  const late = new Promise((resolve) => { timer = setTimeout(() => resolve("prompt"), PERMISSION_WAIT_MS); });
+  const late = new Promise((resolve) => { timer = setTimeout(() => resolve("prompt"), ms); });
   const asked = Promise.resolve()
     .then(() => handle.queryPermission(options))
     .catch(() => "prompt");
+  return Promise.race([asked, late]).finally(() => clearTimeout(timer));
+}
+
+/**
+ * The request from a click: "granted", "denied", "prompt" — or **"stale"**, when nothing came back.
+ *
+ * The limit here is long, because a person may be reading the browser's question. But on Chrome 158
+ * the request on a handle saved in September showed no question at all and never settled: the
+ * button did nothing, every time. After fifteen seconds without an answer the handle is taken as
+ * dead, and the app says the one thing that works — choose the folder again, which hands out a new
+ * handle to the same files.
+ */
+export function requestPermission(handle, options = { mode: "readwrite" }, ms = REQUEST_WAIT_MS) {
+  let timer = null;
+  const late = new Promise((resolve) => { timer = setTimeout(() => resolve("stale"), ms); });
+  const asked = Promise.resolve()
+    .then(() => handle.requestPermission(options))
+    .catch(() => "denied");
   return Promise.race([asked, late]).finally(() => clearTimeout(timer));
 }
 
@@ -114,20 +133,26 @@ export function withLock(name, fn) {
  * which an app calls at start-up, and nothing is asked of the person until `link()` or `resume()`,
  * which need a click.
  */
-export function linkFolder({ id, load, save, key = "folderHandle" }) {
+export function linkFolder({ id, load, save, key = "folderHandle", requestWait = REQUEST_WAIT_MS }) {
   let handle = null;
+  let stale = false;
 
   const permission = async (ask = false) => {
     if (!handle) return "none";
     const options = { mode: "readwrite" };
     let outcome = await queryPermission(handle, options);
-    if (outcome === "prompt" && ask) outcome = await handle.requestPermission(options);
+    if (outcome === "prompt" && ask) {
+      outcome = await requestPermission(handle, options, requestWait);
+      if (outcome === "stale") stale = true;
+    }
     return outcome;
   };
 
   return {
     get handle() { return handle; },
     get name() { return handle ? handle.name : null; },
+    /** The browser stopped answering about this handle: only a new pick gives a working one. */
+    get stale() { return stale; },
     available,
     permission,
 
@@ -147,6 +172,7 @@ export function linkFolder({ id, load, save, key = "folderHandle" }) {
         return false;
       }
       handle = chosen;
+      stale = false;
       await save(key, chosen);
       return true;
     },
@@ -159,6 +185,7 @@ export function linkFolder({ id, load, save, key = "folderHandle" }) {
     /** «Scollega la cartella»: forget the handle; the files on disk stay where they are. */
     async unlink() {
       handle = null;
+      stale = false;
       await save(key, null);
     },
   };
@@ -511,7 +538,8 @@ export function backupWriter({ folder, snapshot, prefix, load, save, onStatus = 
 
     /**
      * What a settings screen shows: `unavailable` (no picker in this browser), `none` (no folder),
-     * `prompt` (a folder waiting for its permission), `linked` — with `folder`, `lastWrite` and
+     * `prompt` (a folder waiting for its permission), `stale` (the browser no longer answers about
+     * the saved folder: it has to be chosen again), `held`, `linked` — with `folder`, `lastWrite` and
      * the name of the last `error`, if one stopped the last write.
      */
     async status() {
@@ -519,7 +547,8 @@ export function backupWriter({ folder, snapshot, prefix, load, save, onStatus = 
       if (!folder.handle) return { kind: "none" };
       const permission = await folder.permission();
       return {
-        kind: permission !== "granted" ? "prompt" : held ? "held" : "linked",
+        // `stale` before `prompt`: asking again cannot work, and «Riprendi» would be a dead button.
+        kind: permission === "granted" ? (held ? "held" : "linked") : folder.stale ? "stale" : "prompt",
         folder: folder.name,
         lastWrite,
         error: lastError ? (lastError.name || String(lastError)) : null,

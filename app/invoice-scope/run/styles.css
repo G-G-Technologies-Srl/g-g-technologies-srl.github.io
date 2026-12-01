@@ -1636,3 +1636,38 @@ input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 1px 
 
 /* The actions of a row in the list of documents: a compact menu, the width of its longest entry. */
 .row-actions { width: auto; min-width: 0; padding: 4px 28px 4px 10px; font-size: 0.85rem; }
+
+/* -----------------------------------------------------------------------------------------------------------------
+   b o o t   g u a r d   —   the message of `biz/boot.js`, in the recipe of the minor box
+   ----------------------------------------------------------------------------------------------------------------- */
+
+.boot-stuck {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.boot-stuck[hidden] { display: none; }
+
+.boot-stuck-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display, serif);
+  font-size: 1.25rem;
+}
+
+.boot-stuck-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.boot-stuck-said {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.boot-stuck-said:empty { display: none; }

@@ -28,6 +28,7 @@ import * as update from "gg/update.js";
 import * as store from "gg/store.js";
 import { download, restore, collect } from "gg/io.js";
 import { hash, linkFolder, backupWriter } from "biz/folder.js";
+import { bootGuard } from "biz/boot.js";
 
 const el = (id) => document.getElementById(id);
 
@@ -339,13 +340,15 @@ async function _setupBackup() {
 /** The backup folder's line in the saved-results dialog, and which of its buttons apply. */
 async function _drawBackup() {
   const stato = backup ? await backup.status() : { kind: "unavailable" };
-  el("backupPick").hidden = stato.kind !== "none";
+  // Da `stale` il permesso non si riprende più: scegliere di nuovo la cartella è l'unica via.
+  el("backupPick").hidden = stato.kind !== "none" && stato.kind !== "stale";
   el("backupResume").hidden = stato.kind !== "prompt";
   el("backupUnlink").hidden = stato.kind === "none" || stato.kind === "unavailable";
   const line = el("backupLine");
   if (stato.kind === "unavailable") line.textContent = t("backupUnavailable");
   else if (stato.kind === "none") line.textContent = t("backupNone");
   else if (stato.kind === "prompt") line.textContent = tf("backupPrompt", { folder: stato.folder });
+  else if (stato.kind === "stale") line.textContent = tf("backupStale", { folder: stato.folder });
   else if (stato.error) line.textContent = tf("backupError", { folder: stato.folder, error: stato.error });
   else if (stato.lastWrite) {
     const when = new Date(stato.lastWrite);
@@ -1892,6 +1895,27 @@ async function _boot() {
   if (new URLSearchParams(location.search).get("demo") === "1") return _demo();
   setLang(resolveLang());
 
+  // The guard first, the update check second, and only then anything that can hang. See
+  // `biz/boot.js`: on 1 December 2026 a question about the backup folder that Chrome never answered
+  // kept this app on an empty frame, and the update check — which then stood at the end of this
+  // function — never ran, so not even the fix could arrive by itself.
+  const guard = bootGuard({
+    panel: el("bootStuck"),
+    texts: {
+      title: t("bootStuckTitle"),
+      body: ({ step, version }) => tf("bootStuckBody", { step, version: version || "?" }),
+      exportLabel: t("bootStuckExport"),
+      exportDone: t("bootStuckExportDone"),
+      exportFailed: t("bootStuckExportFailed"),
+      reloadLabel: t("bootStuckReload"),
+    },
+    step: (key) => t(`bootStep_${key}`),
+    version: () => el("appVersion").textContent.trim(),
+    rescue: () => download(db, { app: "survey-scope", schema: DB_VERSION, stores: [RESULTS] }),
+  });
+  _setupUpdate();
+
+  guard.step("data");
   // **Il deposito prima del contenuto**, e l'ordine è la correzione: `load()` senza chiave prende
   // il primo dei nostri, quindi aprendo l'app si finiva sempre lì anche dopo aver scelto un altro
   // questionario. Adesso i pacchi si adottano prima, e la chiave dell'ultima scelta arriva da
@@ -1899,7 +1923,10 @@ async function _boot() {
   db = await store.open(DB, DB_VERSION, STORES);
   if (db) store.persist();
   await _adoptPacks();
-  await _setupBackup();
+  // Atteso, ma con un tempo massimo: una cartella che non risponde lascia passare l'app, e la sua
+  // riga lo dirà quando risponderà.
+  await guard.optional("backup", () => _setupBackup());
+  guard.step("screen");
 
   try {
     let scelto = null;
@@ -1908,6 +1935,8 @@ async function _boot() {
     } catch (ignored) { /* una finestra privata non ricorda, e non è un errore */ }
     await load(scelto);
   } catch (ignored) {
+    // The failure has its own screen: the guard stops here, or its panel would cover it.
+    guard.done();
     return _fail("errorLoad");
   }
 
@@ -1921,6 +1950,7 @@ async function _boot() {
   _applyText();
   await _renderPick();
   _show("start");
+  guard.done();
 
   setupInstall(el("install"), el("installHint"), {
     storageKey: "gg.survey-scope.install",
@@ -1935,7 +1965,16 @@ async function _boot() {
   // see. A missing key would otherwise surface as an empty label, in one language, elsewhere.
   const missing = missingKeys();
   if (missing.length) console.warn("i18n:", missing.join(", "));
+}
 
+/**
+ * The update check, started by the second line of the boot.
+ *
+ * It used to be the last thing `_boot` did, and a start that never finished never asked whether a
+ * fixed version existed. Now the worker is registered and the badge drawn before anything that can
+ * hang.
+ */
+function _setupUpdate() {
   // The library registers the worker, watches for a newer version and shows the line at the foot
   // when one is waiting; offline is a bonus, never a need, so a failure here is a `null`.
   update.setup({

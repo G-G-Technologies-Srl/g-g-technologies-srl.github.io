@@ -35,7 +35,7 @@
 //
 //     node app/plan-scope/test/folders.mjs
 
-import { available as folderAvailable, queryPermission } from "biz/folder.js";
+import { available as folderAvailable, queryPermission, requestPermission } from "biz/folder.js";
 import * as db from "./db.js";
 import { PROJECT_FILE } from "./vault.js";
 
@@ -55,6 +55,7 @@ const OLD_HANDLE_KEY = "folderHandle";  // the one shared folder of 2.x, before 
 
 let known = [];                         // [{ id, name, handle, kind, addedAt }], the chosen ones
 let localOf = () => null;               // the archive's handle, when there is one
+const stale = new Set();                // the ids the browser stopped answering about
 
 // -----------------------------------------------------------------------------------------------------------------
 //  p r i v a t e
@@ -182,15 +183,24 @@ export function name(id) {
   return handle ? handle.name : "";
 }
 
-/** "granted", "prompt" or "none" — what the browser says about that folder right now. */
+/**
+ * "granted", "prompt" or "none" — what the browser says about that folder right now — or "stale"
+ * after a click the browser never answered: that folder has to be chosen again.
+ */
 export async function permission(id, ask = false) {
   const handle = _handleOf(id);
   if (!handle) return "none";
   const options = { mode: "readwrite" };
   // Through `biz/folder.js`, which gives up on a browser that never answers: see the note there.
   let outcome = await queryPermission(handle, options);
-  if (outcome === "prompt" && ask) outcome = await handle.requestPermission(options);
+  if (outcome === "prompt" && ask) outcome = await requestPermission(handle, options);
+  if (outcome === "stale") stale.add(id);
   return outcome;
+}
+
+/** Whether the browser stopped answering about that folder: «Riprendi» cannot work, a new pick can. */
+export function isStale(id) {
+  return stale.has(id);
 }
 
 /** «Riprendi la cartella», one folder at a time: the browser wants a click for each. */

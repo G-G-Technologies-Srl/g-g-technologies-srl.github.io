@@ -34,6 +34,17 @@ export { MAX_LINES };
 /** The notes, newest first. Two to four lines per version, in the words of the screens. */
 export const NEWS = [
   {
+    version: "0.81.0",
+    it: [
+      "Se il browser non risponde sulla cartella di backup, l'applicazione si apre comunque e la riga della cartella spiega come ricollegarla.",
+      "Se l'avvio non si completa, la schermata lo dice e permette di esportare tutti i dati.",
+    ],
+    en: [
+      "If the browser does not answer about the backup folder, the app opens all the same and the folder's line explains how to link it again.",
+      "If the start does not complete, the screen says so and lets you export all the data.",
+    ],
+  },
+  {
     version: "0.80.0",
     it: [
       "Scadenzario › Adempimenti: IVA, imposta di bollo sulle fatture elettroniche, ritenute d'acconto e "

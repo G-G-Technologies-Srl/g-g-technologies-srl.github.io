@@ -46,6 +46,7 @@ import * as update from "gg/update.js";
 import { announce } from "gg/news.js";
 import { NEWS, SEEN_KEY as NEWS_KEY } from "./news.js";
 import * as remind from "biz/remind.js";
+import { bootGuard } from "biz/boot.js";
 import { t, tf, num, lang, otherLang, setLang, resolveLang, missingKeys } from "./i18n.js";
 import { el, node, button, fill, applyText, snack, hideSnack, shortDate, longDate, bytes, ask, tagHue, count } from "./ui.js";
 
@@ -1262,8 +1263,10 @@ async function _paintFolders() {
     const acts = node("span", "acts");
     if (one.state !== "granted") {
       acts.append(button("small", t("folderResumeOne"), async () => {
-        await sync.resumeFolder(one.id);
+        const resumed = await sync.resumeFolder(one.id);
         await _paintPlaces();
+        // Un clic a cui il browser non ha risposto: ripetere «Riprendi» non servirebbe a niente.
+        if (!resumed && folders.isStale(one.id)) snack(tf("folderStale", { folder: one.name }));
       }));
     }
     if (!one.local) acts.append(button("ghost small", t("folderForget"), () => _forgetFolder(one)));
@@ -1394,6 +1397,7 @@ function _backupWords(state) {
   if (state.kind === "unavailable") return t("backupUnavailable");
   if (state.kind === "none") return t("backupNone");
   if (state.kind === "prompt") return tf("backupPrompt", { folder: state.folder });
+  if (state.kind === "stale") return tf("backupStale", { folder: state.folder });
   if (state.kind === "held") return tf("backupHeld", { folder: state.folder });
   if (state.error) return tf("backupError", { folder: state.folder, error: state.error });
   if (!state.lastWrite) return tf("backupNever", { folder: state.folder });
@@ -3771,6 +3775,26 @@ async function _boot() {
     return;
   }
 
+  // The guard first, the update check second, and only then anything that can hang. See
+  // `biz/boot.js`: on 1 December 2026 a question about the backup folder that Chrome never answered
+  // kept this app on an empty frame, and the update check — which then stood at the end of this
+  // function — never ran, so not even the fix could arrive by itself.
+  const guard = bootGuard({
+    panel: el("bootStuck"),
+    texts: {
+      title: t("bootStuckTitle"),
+      body: ({ step, version }) => tf("bootStuckBody", { step, version: version || "?" }),
+      exportLabel: t("bootStuckExport"),
+      exportDone: t("bootStuckExportDone"),
+      exportFailed: t("bootStuckExportFailed"),
+      reloadLabel: t("bootStuckReload"),
+    },
+    step: (key) => t(`bootStep_${key}`),
+    version: () => el("appVersion").textContent.trim(),
+    rescue: () => io.download(db.handle(), { app: db.DB, schema: db.SCHEMA, stores: db.DOCUMENT_STORES }),
+  });
+  _setupUpdate(guard.settled);
+
   _connect();
 
   // The model writes through this port and never learns what a store is called.
@@ -3788,6 +3812,7 @@ async function _boot() {
     drop: (kind, id) => db.drop(_storeOf(kind), id),
   });
 
+  guard.step("data");
   await db.open();
   db.onState(_saveState);
   el("noStore").hidden = db.available();
@@ -3851,6 +3876,7 @@ async function _boot() {
     }
   }
 
+  guard.step("screen");
   _wire();
   _applyLanguage();
   // La copia locale si sveglia per prima — e adesso è vero anche nell'ordine, non solo nel
@@ -3861,17 +3887,21 @@ async function _boot() {
   // lo prendeva per un fatto e offriva «Scegli la cartella…», cioè invitava a sostituire una
   // cartella che c'era. Un dato non ancora letto non è un dato assente, e la differenza si paga
   // quando l'interfaccia invita a rimediare a un vuoto che non esiste.
-  if (!demoMode) await backup.setup({ status: () => { _paintBackup(); } });
+  // Atteso, ma con un tempo massimo: una cartella che non risponde lascia passare l'app, e la sua
+  // riga lo dirà quando risponderà.
+  if (!demoMode) await guard.optional("backup", () => backup.setup({ status: () => { _paintBackup(); } }));
+  guard.step("screen");
   _restoreFromUrl();
   booted = true;
+  guard.done();
   _badge();
   // E si ridisegna qui: su un browser che una cartella non la consegna, lo scrittore non ha niente
   // da riferire e non riferisce niente — il pulsante resterebbe acceso su una cosa che non c'è.
-  await _paintBackup();
+  await guard.optional("backup", () => _paintBackup());
 
   // The shared folders wake up last: they need the model loaded, the screens wired, and they may
   // change what is on screen — which `pulled` repaints.
-  await sync.setup({
+  await guard.optional("folders", () => sync.setup({
     // La cartella dell'archivio è anche il primo posto in cui si può condividere.
     localFolder: () => backup.folderHandle(),
     columns: () => _startingColumns(),
@@ -3911,14 +3941,14 @@ async function _boot() {
       snack(tf("folderGone", { name: project.name || t("projectUntitled") }));
     },
     status: (error) => _paintFolder(error),
-  });
+  }));
 
   // E adesso che si sono svegliate, la schermata che le mostra va ridisegnata — se è quella
   // aperta. Le cartelle condivise si svegliano per ultime **per scelta**, quindi qui la cura non è
   // anticiparle come per la copia locale: è ridipingere quando arrivano. Si vedeva col nome, che
   // restava un campo vuoto su un indirizzo `?v=folderScreen` mentre il nome c'era: il primo
   // disegno chiedeva a un modulo che non aveva ancora letto niente.
-  if (view === "folderScreen") await _paintPlaces();
+  if (view === "folderScreen") await guard.optional("folders", () => _paintPlaces());
 
   // The awards that depend on the calendar rather than on a tick — ten days, thirty — can only
   // become true here, at the start of a day.
@@ -3941,6 +3971,16 @@ async function _boot() {
   const missing = missingKeys();
   if (missing.length) console.warn("i18n:", missing.join(", "));
 
+}
+
+/**
+ * The update check, started by the second line of the boot.
+ *
+ * It used to be the last thing `_boot` did, and a boot that never finished never asked whether a
+ * fixed version existed. Now the worker is registered and the badge drawn before anything that can
+ * hang; what needs the screen — the news, the reminders on opening — waits for `settled`.
+ */
+function _setupUpdate(settled) {
   // The library registers the worker, watches for a newer version and shows the line at the foot
   // when one is waiting; offline is a bonus, never a need, so a failure here is a `null`.
   // Il registro serve ai promemoria — `periodicSync` si registra su quello — quindi si tiene.
@@ -3958,12 +3998,13 @@ async function _boot() {
 
       upToDate: (v) => t("versionUpToDate").replace("{version}", v),
     },
-    onVersion: _whatsNew,
+    // Le novità e i promemoria all'apertura parlano alla schermata, quindi aspettano che ci sia.
+    onVersion: (...args) => settled.then(() => _whatsNew(...args)),
   }).then((registration) => {
     worker = registration;
     // Il riepilogo dopo il registro, così la riga sullo stato sa già se questo browser sveglia
     // l'app da solo; e mai nel dimostrativo, dove le scadenze sono inventate.
-    if (!demoMode) _remindOnOpen().then(() => _remindWatch(null));
+    if (!demoMode) settled.then(() => _remindOnOpen()).then(() => _remindWatch(null));
   });
 }
 
