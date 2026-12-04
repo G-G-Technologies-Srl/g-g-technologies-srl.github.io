@@ -60,6 +60,7 @@ Contatti / Contact: info@ggtechnologies.sm
 ## Articoli (italiano)
 
 - [Insights: tecnologia, norme e software](https://ggtechnologies.sm/insights/index.md): Analisi tecniche su wearable medicali, robotica, intelligenza artificiale e software gestionale, dalla norma al codice, con fonti verificabili.
+- [Cambiare account di Claude con una scorciatoia](https://ggtechnologies.sm/insights/cambiare-account-claude/index.md): Come cambiare account di Claude con una scorciatoia: una giornata con un profilo per ogni lavoro, esempi d'uso e i limiti del piano per profilo.
 - [Più account di Claude sullo stesso computer, con i costi](https://ggtechnologies.sm/insights/piu-account-claude/index.md): Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.
 - [Mac lento: come scoprire che cosa lo rallenta](https://ggtechnologies.sm/insights/titanium-monitor-mac/index.md): Che cosa rallenta un Mac lento: processore, memoria, swap, disco quasi pieno. Come leggerlo, e liberare spazio con Titanium Monitor, gratuito.
 - [App nel browser: dove stanno i dati e come proteggerli](https://ggtechnologies.sm/insights/app-nel-browser-dati/index.md): Dove conservano i dati le app nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella.
@@ -122,6 +123,7 @@ Contatti / Contact: info@ggtechnologies.sm
 ## Articles (English)
 
 - [Insights: technology, regulation and software](https://ggtechnologies.sm/en/insights/index.md): Technical analysis on medical wearables, robotics, artificial intelligence and management software, from regulation to code, with verifiable sources.
+- [Switching Claude accounts with a shortcut](https://ggtechnologies.sm/en/insights/switching-claude-accounts/index.md): Switching Claude accounts with a shortcut: a working day with one profile for each job, examples of use and the plan limits for each profile.
 - [Multiple Claude accounts on one computer, with costs](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/index.md): How to use several Claude Desktop accounts on one computer, with examples for lawyers, developers and managers, and the Claude Code cost estimate.
 - [Slow Mac: how to find out what is slowing it down](https://ggtechnologies.sm/en/insights/titanium-monitor-mac/index.md): What causes a slow Mac: processor, memory, swap, a nearly full disk. How to read it, and free space with Titanium Monitor, a free system monitor.
 - [Browser apps: where the data lives and how to protect it](https://ggtechnologies.sm/en/insights/browser-apps-data/index.md): Where browser apps keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder.

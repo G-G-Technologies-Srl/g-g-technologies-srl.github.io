@@ -13,21 +13,31 @@ translation: https://ggtechnologies.sm/en/insights/index.md
 
 Scriviamo di quello che progettiamo e realizziamo: sensori, robot, intelligenza artificiale, software gestionale. Ogni articolo chiude con le cose da fare.
 
-11 articoli pubblicati; l'ultimo è del 27 novembre 2026. Le fonti di ogni articolo sono elencate e verificabili in fondo alla pagina.
+12 articoli pubblicati; l'ultimo è del 4 dicembre 2026. Le fonti di ogni articolo sono elencate e verificabili in fondo alla pagina.
 
 ## In apertura
 
-Software · 27 novembre 2026
+Software · 4 dicembre 2026
 
-### [Più account di Claude](https://ggtechnologies.sm/insights/piu-account-claude/)
+### [Cambiare account di Claude](https://ggtechnologies.sm/insights/cambiare-account-claude/)
 
-Perché tenere separati gli account di Claude, con esempi per avvocati, sviluppatori, segreterie, manager e titolari, e come leggere la stima dei costi.
+Il cambio di account costa attenzione, riservatezza e ordine. Una giornata con un profilo per ogni attività mostra come recuperarli, e da dove cominciare.
 
 Gian Angelo Geminiani · 9 minuti di lettura
 
 Software · IA
 
 ## Pubblicati di recente
+
+Software · 27 novembre 2026
+
+### [Più account di Claude](https://ggtechnologies.sm/insights/piu-account-claude/)
+
+Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.
+
+9 minuti di lettura
+
+Software · IA
 
 Software · 26 novembre 2026
 
@@ -49,19 +59,21 @@ Dove conservano i dati le app nel browser, che cosa può cancellarli, che cosa c
 
 Automazione
 
-Fatturazione · 6 ottobre 2026
-
-### [La fattura elettronica fra aziende sammarinesi](https://ggtechnologies.sm/insights/fattura-elettronica-san-marino/)
-
-Dal 2027 la fatturazione elettronica interna è obbligatoria a San Marino sopra i 100.000 € di ricavi: chi, come, entro quando, e cosa preparare.
-
-11 minuti di lettura
-
-Automazione
-
 *Archivio*
 
 ## Tutti gli articoli, mese per mese
+
+### Ottobre 2026
+
+1 articolo
+
+Fatturazione · 6 ottobre 2026
+
+#### [La fattura elettronica fra aziende sammarinesi](https://ggtechnologies.sm/insights/fattura-elettronica-san-marino/)
+
+Dal 2027 la fatturazione elettronica interna è obbligatoria a San Marino sopra i 100.000 € di ricavi: chi, come, entro quando, e cosa preparare.
+
+11 minuti di lettura · Automazione
 
 ### Settembre 2026
 

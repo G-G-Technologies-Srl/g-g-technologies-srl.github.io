@@ -168,7 +168,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/chi-siamo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/chi-siamo/"/>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -177,7 +177,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/chi-siamo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/chi-siamo/"/>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -348,7 +348,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/insights/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -357,7 +357,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/insights/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -772,6 +772,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/multiple-claude-accounts/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/piu-account-claude/"/>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/insights/cambiare-account-claude/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/insights/cambiare-account-claude/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/switching-claude-accounts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/cambiare-account-claude/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/en/insights/switching-claude-accounts/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/insights/cambiare-account-claude/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/insights/switching-claude-accounts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/insights/cambiare-account-claude/"/>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

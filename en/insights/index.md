@@ -13,21 +13,31 @@ translation: https://ggtechnologies.sm/insights/index.md
 
 We write about what we design and build: sensors, robots, artificial intelligence, management software. Each article ends with what to do.
 
-11 articles published; the latest is dated 27 November 2026. The sources for each article are listed and verifiable at the foot of its page.
+12 articles published; the latest is dated 4 December 2026. The sources for each article are listed and verifiable at the foot of its page.
 
 ## Lead article
 
-Software · 27 November 2026
+Software · 4 December 2026
 
-### [Multiple Claude accounts](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/)
+### [Switching Claude accounts](https://ggtechnologies.sm/en/insights/switching-claude-accounts/)
 
-Why keep Claude accounts separate, with examples for lawyers, developers, assistants, managers and owners, and how to read the cost estimate.
+Switching accounts costs attention, confidentiality and order. A day with one profile for each activity shows how to win them back, and where to start.
 
 Gian Angelo Geminiani · 9 minute read
 
 Software · AI
 
 ## Recently published
+
+Software · 27 November 2026
+
+### [Multiple Claude accounts](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/)
+
+How to use several Claude Desktop accounts on one computer, with examples for lawyers, developers and managers, and the Claude Code cost estimate.
+
+9 minute read
+
+Software · AI
 
 Software · 26 November 2026
 
@@ -49,19 +59,21 @@ Where browser apps keep their data, what can delete it, what installing them cha
 
 Automation
 
-Invoicing · 6 October 2026
-
-### [E-invoicing between San Marino businesses](https://ggtechnologies.sm/en/insights/san-marino-e-invoicing/)
-
-From 2027 domestic e-invoicing is mandatory in San Marino above €100,000 in revenue: who, how, by when, and what to prepare.
-
-12 minute read
-
-Automation
-
 *Archive*
 
 ## All articles, month by month
+
+### October 2026
+
+1 article
+
+Invoicing · 6 October 2026
+
+#### [E-invoicing between San Marino businesses](https://ggtechnologies.sm/en/insights/san-marino-e-invoicing/)
+
+From 2027 domestic e-invoicing is mandatory in San Marino above €100,000 in revenue: who, how, by when, and what to prepare.
+
+12 minute read · Automation
 
 ### September 2026
 
