@@ -7,11 +7,9 @@ canonical: https://ggtechnologies.sm/prodotti/
 translation: https://ggtechnologies.sm/en/products/index.md
 ---
 
-# Applicazioni che funzionano sul vostro computer.
+# Software per studi professionali e aziende, con i dati sul vostro computer.
 
 *Prodotti*
-
-I prodotti sono raggruppati secondo l'uso: Podz.AI per l'intelligenza artificiale, le app gratuite per gestire l'attività e le utility Titanium per il computer.
 
 *Intelligenza artificiale*
 
@@ -28,11 +26,34 @@ A licenza · Windows · macOS · Linux
 - [Scheda di Podz.AI](https://ggtechnologies.sm/podz-ai/)
 - [Scaricate Podz.AI](https://ggtechnologies.sm/digisense-releases/download.html)
 
+*Utility per il computer*
+
+## Titanium, la suite di applicazioni desktop di G&G.
+
+*Suite Titanium*
+
+### Titanium Monitor
+
+Titanium Monitor si apre dalla barra dei menu di macOS e mostra l'uso di processore, GPU (il processore grafico), memoria, rete e disco. Indica che cosa rallenta il Mac e libera lo spazio occupato da cache e file residui spostandoli nel Cestino, da cui si possono ancora recuperare. È gratuita, anche nelle versioni future.
+
+Gratuita · macOS
+
+- [Scheda di Titanium Monitor ↗](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/)
+
+*Suite Titanium*
+
+### Titanium Profiles
+
+Titanium Profiles consente di tenere aperti, uno accanto all'altro, più account di Claude Desktop sullo stesso computer, per esempio quello aziendale e quello personale. Ogni profilo ha il proprio accesso, la propria cartella di dati e, a scelta, una cartella di Claude Code separata, con impostazioni, cronologia e skill proprie. Per ciascun profilo l'app mostra quanta parte dei limiti del piano è già stata usata, nella finestra di 5 ore e nella settimana, e stima il costo di Claude Code ai prezzi di listino delle API di Anthropic. I server MCP, cioè le estensioni che collegano Claude ad altri programmi, e le skill si copiano da un profilo all'altro dopo un'anteprima. È uno strumento non ufficiale e non affiliato ad Anthropic.
+
+Gratuita · macOS · Windows
+
+- [Scheda di Titanium Profiles ↗](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/)
+- [Pagina dei download di Titanium ↗](https://ggtechnologies.sm/gg-releases/it/)
+
 *Strumenti per l'attività*
 
 ## App gratuite per progetti, fatture, questionari e file CSV.
-
-Le app si aprono nel browser e si possono installare come le altre applicazioni del computer. Dopo il primo caricamento funzionano anche senza connessione, e i dati restano sul computer di chi le usa.
 
 *App nel browser*
 
@@ -74,33 +95,6 @@ Gratuita · Nel browser · Codice pubblico
 
 - [Scheda di Plan Scope](https://ggtechnologies.sm/app/plan-scope/)
 
-La pagina delle app elenca tutte le app gratuite, compresi i giochi.
+Le app si possono installare come le altre applicazioni del computer e, dopo il primo caricamento, funzionano anche senza connessione. La pagina delle app le elenca tutte, compresi i giochi.
 
 [Tutte le app gratuite →](https://ggtechnologies.sm/app/) [Come si installano le app →](https://ggtechnologies.sm/app/installare/)
-
-*Utility per il computer*
-
-## Titanium, la suite di applicazioni desktop di G&G.
-
-Ogni applicazione ha una scheda sul sito dei download, con la descrizione, il file per il vostro sistema operativo e le note di ogni versione. La pagina dei download elenca l'ultima versione di tutte le app della suite.
-
-*Suite Titanium*
-
-### Titanium Monitor
-
-Titanium Monitor si apre dalla barra dei menu di macOS e mostra l'uso di processore, GPU (il processore grafico), memoria, rete e disco. Indica che cosa rallenta il Mac e libera lo spazio occupato da cache e file residui spostandoli nel Cestino, da cui si possono ancora recuperare. È gratuita, anche nelle versioni future.
-
-Gratuita · macOS
-
-- [Scheda di Titanium Monitor ↗](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/)
-
-*Suite Titanium*
-
-### Titanium Profiles
-
-Titanium Profiles consente di tenere aperti, uno accanto all'altro, più account di Claude Desktop sullo stesso computer, per esempio quello aziendale e quello personale. Ogni profilo ha il proprio accesso, la propria cartella di dati e, a scelta, una cartella di Claude Code separata, con impostazioni, cronologia e skill proprie. Per ciascun profilo l'app mostra quanta parte dei limiti del piano è già stata usata, nella finestra di 5 ore e nella settimana, e stima il costo di Claude Code ai prezzi di listino delle API di Anthropic. I server MCP, cioè le estensioni che collegano Claude ad altri programmi, e le skill si copiano da un profilo all'altro dopo un'anteprima. È uno strumento non ufficiale e non affiliato ad Anthropic.
-
-Gratuita · macOS · Windows
-
-- [Scheda di Titanium Profiles ↗](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/)
-- [Pagina dei download di Titanium ↗](https://ggtechnologies.sm/gg-releases/it/)

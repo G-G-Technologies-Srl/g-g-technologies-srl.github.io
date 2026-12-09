@@ -1386,7 +1386,7 @@ section.tinted {
    they say it themselves: the filter would mark cards as hidden and leave them on screen, and the
    bar would show up for visitors without JavaScript. */
 .insight-card[hidden], .filters[hidden], .mag-cover[hidden], .mag-row[hidden],
-[data-filter-group][hidden] { display: none; }
+.product-card[hidden], [data-filter-group][hidden] { display: none; }
 
 /* Tags and filter: the same pill again, quieter. A tag is a label, not a call to action. */
 .tag, .filter-btn {
@@ -1671,6 +1671,14 @@ h2.mag-label {
   display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 32px;
 }
 .products-more p { color: var(--muted); margin: 0; flex-basis: 100%; }
+/* The products hub has no intro: the filter bar opens the page and the groups follow it. A group
+   after a visible one gets the room of a section break; the first visible one stays close to the
+   bar, whichever group the filter left on screen. */
+.product-group { margin-top: 48px; }
+/* The hero of the hub ends on the h1, with no lead under it: its bottom padding plus a full section
+   padding would leave a hole between the title and the filter bar. */
+.products-top { padding-top: 16px; }
+.product-group:not([hidden]) ~ .product-group { margin-top: 96px; }
 
 /* The closing band sits on the page background, like the homepage contact section, with a hairline
    to separate it from the related pages above. */

@@ -45,7 +45,7 @@
       document.documentElement.classList.add('js');
     })();
   </script>
-  <link rel="stylesheet" href="../assets/site.css?v=029.96e730dc">
+  <link rel="stylesheet" href="../assets/site.css?v=031.eb1439d2">
   <script type="application/ld+json">
 [
   {
@@ -185,20 +185,26 @@
         <div>
           <nav class="breadcrumb" aria-label="Percorso"><ol><li><a href="/">Home</a></li><li aria-current="page">Prodotti</li></ol></nav>
           <div class="kicker">Prodotti</div>
-          <h1>Applicazioni che funzionano <span class="grad-text">sul vostro computer</span>.</h1>
-          <p class="hero-sub">I prodotti sono raggruppati secondo l'uso: Podz.AI per l'intelligenza artificiale, le app gratuite per gestire l'attività e le utility Titanium per il computer.</p>
+          <h1>Software per studi professionali e aziende, <span class="grad-text">con i dati sul vostro computer</span>.</h1>
         </div>
       </div>
     </section>
-
-    <section>
+    <section class="products-top">
       <div class="container">
-        <div class="reveal">
-          <div class="kicker">Intelligenza artificiale</div>
-          <h2>Una postazione di lavoro con agenti AI, sul vostro computer.</h2>
+        <div class="filters" data-filters hidden>
+          <span class="filter-label">Filtra per prodotto</span>
+          <button class="filter-btn" type="button" data-tag="" aria-pressed="true">Tutti</button>
+          <button class="filter-btn" type="button" data-tag="podz">Podz.AI</button><button class="filter-btn" type="button" data-tag="titanium">Suite Titanium</button><button class="filter-btn" type="button" data-tag="web">App web gratuite</button>
         </div>
+        <p class="filter-empty" data-filter-empty hidden>Nessun prodotto in questo gruppo, per ora.</p>
+
+        <div class="product-group" data-filter-group>
+          <div class="reveal">
+            <div class="kicker">Intelligenza artificiale</div>
+            <h2>Una postazione di lavoro con agenti AI, sul vostro computer.</h2>
+          </div>
         <div class="product-list">
-          <div class="product-card featured reveal">
+          <div class="product-card featured reveal" data-tags="podz">
             <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-podz-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
             <div class="kicker">Sul framework DigiSense®</div>
             <h3>Podz.AI</h3>
@@ -210,79 +216,14 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="tinted">
-      <div class="container">
-        <div class="reveal">
-          <div class="kicker">Strumenti per l'attività</div>
-          <h2>App gratuite per progetti, fatture, questionari e file CSV.</h2>
         </div>
-        <div class="about-text solo reveal">
-          <p>Le app si aprono nel browser e si possono installare come le altre applicazioni del computer. Dopo il primo caricamento funzionano anche senza connessione, e i dati restano sul computer di chi le usa.</p>
-        </div>
+        <div class="product-group" data-filter-group>
+          <div class="reveal">
+            <div class="kicker">Utility per il computer</div>
+            <h2>Titanium, la suite di applicazioni desktop di G&amp;G.</h2>
+          </div>
         <div class="product-list">
-          <div class="product-card reveal">
-            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-survey-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
-            <div class="kicker">App nel browser</div>
-            <h3>Survey Scope</h3>
-            <p>Reparti e uffici compilano questionari di autovalutazione; l'app raccoglie i risultati in un elenco.</p>
-            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
-            <div class="product-actions">
-              <a class="btn btn-ghost" href="/app/survey-scope/">Scheda di Survey Scope</a>
-            </div>
-          </div>
-          <div class="product-card reveal">
-            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-invoice-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
-            <div class="kicker">App nel browser</div>
-            <h3>Invoice Scope</h3>
-            <p>Prepara le fatture elettroniche in XML, registra acquisti e pagamenti e tiene lo scadenzario.</p>
-            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
-            <div class="product-actions">
-              <a class="btn btn-ghost" href="/app/invoice-scope/">Scheda di Invoice Scope</a>
-            </div>
-          </div>
-          <div class="product-card reveal">
-            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-csv-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
-            <div class="kicker">App nel browser</div>
-            <h3>CSV Scope</h3>
-            <p>Apre un file CSV, lo mostra in tabella e traccia in un grafico le colonne con valori numerici.</p>
-            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Open source</span></span>
-            <div class="product-actions">
-              <a class="btn btn-ghost" href="/app/csv-scope/">Scheda di CSV Scope</a>
-            </div>
-          </div>
-          <div class="product-card reveal">
-            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-plan-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
-            <div class="kicker">App nel browser</div>
-            <h3>Plan Scope</h3>
-            <p>Tiene in un unico spazio progetti, pagine scritte, attività e scadenze, sul vostro computer.</p>
-            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
-            <div class="product-actions">
-              <a class="btn btn-ghost" href="/app/plan-scope/">Scheda di Plan Scope</a>
-            </div>
-          </div>
-        </div>
-        <div class="products-more reveal">
-          <p>La pagina delle app elenca tutte le app gratuite, compresi i giochi.</p>
-          <a class="card-link" href="/app/">Tutte le app gratuite &rarr;</a>
-          <a class="card-link" href="/app/installare/">Come si installano le app &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="reveal">
-          <div class="kicker">Utility per il computer</div>
-          <h2>Titanium, la suite di applicazioni desktop di G&amp;G.</h2>
-        </div>
-        <div class="about-text solo reveal">
-          <p>Ogni applicazione ha una scheda sul sito dei download, con la descrizione, il file per il vostro sistema operativo e le note di ogni versione. La pagina dei download elenca l'ultima versione di tutte le app della suite.</p>
-        </div>
-        <div class="product-list">
-          <div class="product-card reveal">
+          <div class="product-card reveal" data-tags="titanium">
             <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-titanium-monitor-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
             <div class="kicker">Suite Titanium</div>
             <h3>Titanium Monitor</h3>
@@ -292,7 +233,7 @@
               <a class="btn btn-primary" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/" target="_blank" rel="noopener" aria-label="Scheda di Titanium Monitor, sul sito dei download">Scheda di Titanium Monitor &#8599;</a>
             </div>
           </div>
-          <div class="product-card reveal">
+          <div class="product-card reveal" data-tags="titanium">
             <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-titanium-profiles-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
             <div class="kicker">Suite Titanium</div>
             <h3>Titanium Profiles</h3>
@@ -303,8 +244,62 @@
             </div>
           </div>
         </div>
-        <div class="products-more reveal">
-          <a class="btn btn-ghost" href="https://ggtechnologies.sm/gg-releases/it/" target="_blank" rel="noopener">Pagina dei download di Titanium &#8599;</a>
+          <div class="products-more reveal">
+            <a class="btn btn-ghost" href="https://ggtechnologies.sm/gg-releases/it/" target="_blank" rel="noopener">Pagina dei download di Titanium &#8599;</a>
+          </div>
+        </div>
+        <div class="product-group" data-filter-group>
+          <div class="reveal">
+            <div class="kicker">Strumenti per l'attività</div>
+            <h2>App gratuite per progetti, fatture, questionari e file CSV.</h2>
+          </div>
+        <div class="product-list">
+          <div class="product-card reveal" data-tags="web">
+            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-survey-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+            <div class="kicker">App nel browser</div>
+            <h3>Survey Scope</h3>
+            <p>Reparti e uffici compilano questionari di autovalutazione; l'app raccoglie i risultati in un elenco.</p>
+            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
+            <div class="product-actions">
+              <a class="btn btn-ghost" href="/app/survey-scope/">Scheda di Survey Scope</a>
+            </div>
+          </div>
+          <div class="product-card reveal" data-tags="web">
+            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-invoice-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+            <div class="kicker">App nel browser</div>
+            <h3>Invoice Scope</h3>
+            <p>Prepara le fatture elettroniche in XML, registra acquisti e pagamenti e tiene lo scadenzario.</p>
+            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
+            <div class="product-actions">
+              <a class="btn btn-ghost" href="/app/invoice-scope/">Scheda di Invoice Scope</a>
+            </div>
+          </div>
+          <div class="product-card reveal" data-tags="web">
+            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-csv-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+            <div class="kicker">App nel browser</div>
+            <h3>CSV Scope</h3>
+            <p>Apre un file CSV, lo mostra in tabella e traccia in un grafico le colonne con valori numerici.</p>
+            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Open source</span></span>
+            <div class="product-actions">
+              <a class="btn btn-ghost" href="/app/csv-scope/">Scheda di CSV Scope</a>
+            </div>
+          </div>
+          <div class="product-card reveal" data-tags="web">
+            <span class="product-thumb" aria-hidden="true"><img src="/assets/thumb-plan-scope-it.webp" alt="" width="800" height="500" loading="lazy" decoding="async"></span>
+            <div class="kicker">App nel browser</div>
+            <h3>Plan Scope</h3>
+            <p>Tiene in un unico spazio progetti, pagine scritte, attività e scadenze, sul vostro computer.</p>
+            <span class="tag-row"><span class="tag">Gratuita</span><span class="tag">Nel browser</span><span class="tag">Codice pubblico</span></span>
+            <div class="product-actions">
+              <a class="btn btn-ghost" href="/app/plan-scope/">Scheda di Plan Scope</a>
+            </div>
+          </div>
+        </div>
+          <div class="products-more reveal">
+            <p>Le app si possono installare come le altre applicazioni del computer e, dopo il primo caricamento, funzionano anche senza connessione. La pagina delle app le elenca tutte, compresi i giochi.</p>
+            <a class="card-link" href="/app/">Tutte le app gratuite &rarr;</a>
+            <a class="card-link" href="/app/installare/">Come si installano le app &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
@@ -374,6 +369,6 @@
     </div>
   </footer>
 
-  <script src="../assets/site.js?v=002.b0884c15" defer></script>
+  <script src="../assets/site.js?v=003.4fb3f4d2" defer></script>
 </body>
 </html>
