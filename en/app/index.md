@@ -21,7 +21,7 @@ Every one of them installs as an application on a computer, a phone and a tablet
 
 ### [Survey Scope](https://ggtechnologies.sm/en/app/survey-scope/)
 
-Questionnaires to hand to departments, offices or members, and one list to collect the files in.
+Departments and offices fill in self-assessment questionnaires; the app gathers the results in one list.
 
 Business
 
@@ -29,7 +29,7 @@ Business
 
 ### [Invoice Scope](https://ggtechnologies.sm/en/app/invoice-scope/)
 
-Prepares invoices and writes the XML file to be sent, on your own computer.
+Prepares e-invoices in XML, records purchases and payments and keeps track of due dates.
 
 Business
 
@@ -37,7 +37,7 @@ Business
 
 ### [CSV Scope](https://ggtechnologies.sm/en/app/csv-scope/)
 
-Opens a CSV, shows it as a table and plots the numeric columns, on your own computer.
+Opens a CSV file, shows it as a table and plots the columns that hold numbers on a chart.
 
 Data
 
@@ -45,7 +45,7 @@ Data
 
 ### [Plan Scope](https://ggtechnologies.sm/en/app/plan-scope/)
 
-Projects, documents and deadlines in one place. They stay on your computer.
+Keeps projects, written pages, tasks and deadlines in one place, on your own computer.
 
 Business
 

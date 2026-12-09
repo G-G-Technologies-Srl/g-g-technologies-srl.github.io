@@ -7,21 +7,21 @@ canonical: https://ggtechnologies.sm/prodotti/
 translation: https://ggtechnologies.sm/en/products/index.md
 ---
 
-# Prodotti che lavorano sui vostri computer.
+# Applicazioni che funzionano sul vostro computer.
 
 *Prodotti*
 
-Un'applicazione di intelligenza artificiale, le utility della suite Titanium e le app gratuite che si aprono nel browser. I prodotti sono raggruppati secondo l'uso.
+I prodotti sono raggruppati secondo l'uso: Podz.AI per l'intelligenza artificiale, le app gratuite per gestire l'attività e le utility Titanium per il computer.
 
 *Intelligenza artificiale*
 
-## Una workstation AI personale, per chi lavora con dati riservati.
+## Una postazione di lavoro con agenti AI, sul vostro computer.
 
 *Sul framework DigiSense®*
 
 ### Podz.AI
 
-Podz.AI si installa sul computer e lavora sui documenti direttamente sulla macchina. Il cloud si usa solo quando lo si sceglie. Al primo avvio si attiva una prova gratuita di 30 giorni.
+Podz.AI installa sul vostro computer un gruppo di agenti AI che cercano informazioni, scrivono documenti e analizzano dati, anche con flussi di lavoro che procedono senza presidio. Il motore AI, in gergo il modello, può essere locale o di un fornitore cloud, a vostra scelta. Verso il cloud, la protezione dei dati riconosce e maschera i dati personali prima dell'invio. Al primo avvio si attiva una prova gratuita di 30 giorni.
 
 A licenza · Windows · macOS · Linux
 
@@ -30,15 +30,15 @@ A licenza · Windows · macOS · Linux
 
 *Strumenti per l'attività*
 
-## App gratuite per progetti, fatture, questionari e dati.
+## App gratuite per progetti, fatture, questionari e file CSV.
 
-Le app si aprono nel browser, si installano come applicazioni e funzionano anche senza connessione. I dati restano sul computer di chi le usa.
+Le app si aprono nel browser e si possono installare come le altre applicazioni del computer. Dopo il primo caricamento funzionano anche senza connessione, e i dati restano sul computer di chi le usa.
 
 *App nel browser*
 
 ### Survey Scope
 
-Questionari da distribuire a reparti, uffici o associati, e un elenco in cui raccogliere i file.
+Reparti e uffici compilano questionari di autovalutazione; l'app raccoglie i risultati in un elenco.
 
 Gratuita · Nel browser · Codice pubblico
 
@@ -48,7 +48,7 @@ Gratuita · Nel browser · Codice pubblico
 
 ### Invoice Scope
 
-Prepara le fatture e scrive il file XML da trasmettere, sul vostro computer.
+Prepara le fatture elettroniche in XML, registra acquisti e pagamenti e tiene lo scadenzario.
 
 Gratuita · Nel browser · Codice pubblico
 
@@ -58,7 +58,7 @@ Gratuita · Nel browser · Codice pubblico
 
 ### CSV Scope
 
-Apre un CSV, lo mostra in tabella e ne disegna i canali numerici, sul vostro computer.
+Apre un file CSV, lo mostra in tabella e traccia in un grafico le colonne con valori numerici.
 
 Gratuita · Nel browser · Open source
 
@@ -68,7 +68,7 @@ Gratuita · Nel browser · Open source
 
 ### Plan Scope
 
-Progetti, documenti e scadenze in un posto solo. Restano sul vostro computer.
+Tiene in un unico spazio progetti, pagine scritte, attività e scadenze, sul vostro computer.
 
 Gratuita · Nel browser · Codice pubblico
 
@@ -82,13 +82,13 @@ La pagina delle app elenca tutte le app gratuite, compresi i giochi.
 
 ## Titanium, la suite di applicazioni desktop di G&G.
 
-Ogni applicazione ha una pagina propria, che propone il file adatto al sistema in uso e riporta le note di ogni versione. La pagina dei download elenca l'ultima versione di ogni app della suite.
+Ogni applicazione ha una scheda sul sito dei download, con la descrizione, il file per il vostro sistema operativo e le note di ogni versione. La pagina dei download elenca l'ultima versione di tutte le app della suite.
 
 *Suite Titanium*
 
 ### Titanium Monitor
 
-Titanium Monitor è un'utility per la barra dei menu di macOS. Mostra come vengono usati processore, GPU (il processore grafico), memoria, rete e disco, indica che cosa appesantisce il Mac e libera lo spazio occupato da cache e file residui, sempre passando dal Cestino. È gratuita, anche nelle versioni future.
+Titanium Monitor si apre dalla barra dei menu di macOS e mostra l'uso di processore, GPU (il processore grafico), memoria, rete e disco. Indica che cosa rallenta il Mac e libera lo spazio occupato da cache e file residui spostandoli nel Cestino, da cui si possono ancora recuperare. È gratuita, anche nelle versioni future.
 
 Gratuita · macOS
 
@@ -98,7 +98,7 @@ Gratuita · macOS
 
 ### Titanium Profiles
 
-Titanium Profiles tiene aperti affiancati più account di Claude Desktop sullo stesso computer, ognuno con il proprio accesso e la propria cartella di dati: per esempio quello aziendale e quello personale. Ogni profilo può avere anche una cartella di Claude Code propria, con impostazioni, cronologia e skill separate. Per ogni profilo l'app mostra quanto è stato usato dei limiti di 5 ore e settimanale del piano e stima il costo di Claude Code ai prezzi di listino delle API di Anthropic. I server MCP e le skill si copiano da un profilo all'altro dopo un'anteprima. È uno strumento non ufficiale e non affiliato ad Anthropic.
+Titanium Profiles consente di tenere aperti, uno accanto all'altro, più account di Claude Desktop sullo stesso computer, per esempio quello aziendale e quello personale. Ogni profilo ha il proprio accesso, la propria cartella di dati e, a scelta, una cartella di Claude Code separata, con impostazioni, cronologia e skill proprie. Per ciascun profilo l'app mostra quanta parte dei limiti del piano è già stata usata, nella finestra di 5 ore e nella settimana, e stima il costo di Claude Code ai prezzi di listino delle API di Anthropic. I server MCP, cioè le estensioni che collegano Claude ad altri programmi, e le skill si copiano da un profilo all'altro dopo un'anteprima. È uno strumento non ufficiale e non affiliato ad Anthropic.
 
 Gratuita · macOS · Windows
 

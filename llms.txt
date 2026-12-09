@@ -25,7 +25,7 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Servizi e progetti (italiano)
 
-- [Servizi: wearable medicali, robotica e AI](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies: wearable medicali, robotica e automazione industriale, intelligenza artificiale on-premise e agenti AI, da San Marino.
+- [Servizi: wearable medicali, robotica e AI](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies, con sede a San Marino: wearable medicali, robotica e automazione industriale, intelligenza artificiale on-premise e agenti AI.
 - [Robot per l'assistenza agli anziani in casa](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/index.md): Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale che gira a bordo.
 - [AI on-premise: modelli sui vostri server](https://ggtechnologies.sm/servizi/ai-on-premise/index.md): AI on-premise e LLM self-hosted: i modelli girano sui vostri server e i documenti non lasciano l'infrastruttura. Progettazione europea, da San Marino.
 - [AI per la sicurezza: il perimetro di un agente](https://ggtechnologies.sm/servizi/ai-sicurezza/index.md): Sicurezza degli agenti AI: un perimetro di azioni definito, accessi ridotti al necessario e approvazione umana. Revisione degli strumenti AI già in uso.
@@ -88,7 +88,7 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Services and projects (English)
 
-- [Services: medical wearables, robotics and AI](https://ggtechnologies.sm/en/services/index.md): G&G Technologies services: medical wearables, industrial robotics and automation, on-premise artificial intelligence and AI agents, from San Marino.
+- [Services: medical wearables, robotics and AI](https://ggtechnologies.sm/en/services/index.md): The services of G&G Technologies, based in San Marino: medical wearables, industrial robotics and automation, on-premise artificial intelligence and AI agents.
 - [Robot for elderly care at home](https://ggtechnologies.sm/en/projects/home-care-robot/index.md): A prototype robot that helps elderly and frail people at home: voice, camera and sensors, with the artificial intelligence running on board.
 - [AI security: the scope of an agent](https://ggtechnologies.sm/en/services/ai-security/index.md): AI agent security: a defined scope of action, access limited to what is needed and human approval. A review of the AI tools already in use.
 - [AI for software development](https://ggtechnologies.sm/en/services/ai-software-development/index.md): Software development with AI agents inside your own process: models and infrastructure of your choosing, costs estimated first, human review.

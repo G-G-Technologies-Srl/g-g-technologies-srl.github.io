@@ -21,7 +21,7 @@ Tutte si installano come applicazioni sul computer, sul telefono e sul tablet. [
 
 ### [Survey Scope](https://ggtechnologies.sm/app/survey-scope/)
 
-Questionari da distribuire a reparti, uffici o associati, e un elenco in cui raccogliere i file.
+Reparti e uffici compilano questionari di autovalutazione; l'app raccoglie i risultati in un elenco.
 
 Gestionale
 
@@ -29,7 +29,7 @@ Gestionale
 
 ### [Invoice Scope](https://ggtechnologies.sm/app/invoice-scope/)
 
-Prepara le fatture e scrive il file XML da trasmettere, sul vostro computer.
+Prepara le fatture elettroniche in XML, registra acquisti e pagamenti e tiene lo scadenzario.
 
 Gestionale
 
@@ -37,7 +37,7 @@ Gestionale
 
 ### [CSV Scope](https://ggtechnologies.sm/app/csv-scope/)
 
-Apre un CSV, lo mostra in tabella e ne disegna i canali numerici, sul vostro computer.
+Apre un file CSV, lo mostra in tabella e traccia in un grafico le colonne con valori numerici.
 
 Dati
 
@@ -45,7 +45,7 @@ Dati
 
 ### [Plan Scope](https://ggtechnologies.sm/app/plan-scope/)
 
-Progetti, documenti e scadenze in un posto solo. Restano sul vostro computer.
+Tiene in un unico spazio progetti, pagine scritte, attività e scadenze, sul vostro computer.
 
 Gestionale
 

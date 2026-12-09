@@ -206,12 +206,12 @@ Se avete un processo da organizzare e questa app non basta, descriveteci il caso
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
-Cosa c'è sotto, e perché il vostro progetto non parte da zero.
+Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.

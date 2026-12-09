@@ -147,15 +147,15 @@ What really separates an indicator from a measurement, why even a cuff monitor i
 
 ### [DigiSense®](https://ggtechnologies.sm/en/digisense/)
 
-What sits underneath, and why your project does not start from scratch.
+Every project we build with AI, sensors and robots rests on this registered framework.
 
 ### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
 
-Board, firmware and remote-monitoring platform, in a single project.
+We design the circuit board, the firmware and the remote-monitoring platform as a single project.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ## Would you like to follow it, or host a trial?
 

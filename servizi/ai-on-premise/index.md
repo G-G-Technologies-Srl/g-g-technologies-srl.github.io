@@ -151,15 +151,15 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
-Il prodotto già pronto: si installa, legge i file sul computer, 30 giorni di prova.
+Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
 
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
-Cosa c'è sotto, e perché il vostro progetto non parte da zero.
+Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.
 
 ## Avete dati che non possono uscire e un lavoro che l'AI potrebbe fare?
 

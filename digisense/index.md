@@ -129,15 +129,15 @@ Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa camb
 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
-Il prodotto già pronto: si installa, legge i file sul computer, 30 giorni di prova.
+Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ### [Wearable medicali](https://ggtechnologies.sm/servizi/wearable-medicale/)
 
-Scheda, firmware e piattaforma di telemonitoraggio, in un progetto solo.
+Progettiamo la scheda elettronica, il firmware e la piattaforma di telemonitoraggio in un unico progetto.
 
 ## Avete un progetto che tocca sensori, dati o automazione?
 

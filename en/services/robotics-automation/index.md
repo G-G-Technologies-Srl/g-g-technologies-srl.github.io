@@ -173,15 +173,15 @@ Ecodesign, the right to repair and the battery regulation stack up: what changes
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
 
-Board, firmware and remote-monitoring platform, in a single project.
+We design the circuit board, the firmware and the remote-monitoring platform as a single project.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ## Is there a process costing you more than it should?
 

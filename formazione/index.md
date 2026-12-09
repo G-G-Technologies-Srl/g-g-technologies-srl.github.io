@@ -220,11 +220,11 @@ Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [Chi siamo](https://ggtechnologies.sm/chi-siamo/)
 

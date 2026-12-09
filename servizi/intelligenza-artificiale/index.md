@@ -163,15 +163,15 @@ Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
-Il prodotto già pronto: si installa, legge i file sul computer, 30 giorni di prova.
+Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
 
 ### [Robotica & Automazione](https://ggtechnologies.sm/servizi/robotica-automazione/)
 
-Bordo macchina, integrazione con i gestionali, misura di fermi e scarti.
+Automatizziamo il lavoro a bordo macchina, lo colleghiamo ai gestionali e misuriamo fermi e scarti.
 
 ## C'è un compito che vorreste delegare all'AI?
 

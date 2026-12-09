@@ -131,11 +131,11 @@ Schede cliente, corrispondenza, fatture, scadenze e pratiche ricorrenti.
 
 ### [Formazione](https://ggtechnologies.sm/formazione/)
 
-Corsi pratici di quattro ore sull'intelligenza artificiale, per imprese e professionisti.
+Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ## Desiderate iscrivervi a questo corso?
 

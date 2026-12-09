@@ -216,11 +216,11 @@ Criteri d'uso, trattamento dei dati e un assistente configurato. Il corso di bas
 
 ### [Formazione](https://ggtechnologies.sm/formazione/)
 
-Corsi pratici di quattro ore sull'intelligenza artificiale, per imprese e professionisti.
+Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ## Il vostro sito online, in due incontri.
 

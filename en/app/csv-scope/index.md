@@ -128,12 +128,12 @@ If you have a stream of measurements to read or process and this app is not enou
 
 ### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
 
-Board, firmware and remote-monitoring platform, in a single project.
+We design the circuit board, the firmware and the remote-monitoring platform as a single project.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ### [DigiSense®](https://ggtechnologies.sm/en/digisense/)
 
-What sits underneath, and why your project does not start from scratch.
+Every project we build with AI, sensors and robots rests on this registered framework.

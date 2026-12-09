@@ -163,15 +163,15 @@ Why a plant manual goes wrong in a single line, and how to assemble one that hol
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ### [Podz.AI](https://ggtechnologies.sm/en/podz-ai/)
 
-The product, ready to install: it reads your files, 30 days to try it.
+It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.
 
 ### [Robotics & Automation](https://ggtechnologies.sm/en/services/robotics-automation/)
 
-Automation at the machine, integration with your systems, downtime measured.
+We automate work at the machine, connect it to your business software and measure downtime and scrap.
 
 ## Is there a task you would like to delegate to AI?
 

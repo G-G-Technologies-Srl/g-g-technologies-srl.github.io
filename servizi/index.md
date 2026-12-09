@@ -1,64 +1,64 @@
 ---
 title: "Servizi: wearable medicali, robotica e AI — G&G Technologies"
-description: "I servizi di G&G Technologies: wearable medicali, robotica e automazione industriale, intelligenza artificiale on-premise e agenti AI, da San Marino."
+description: "I servizi di G&G Technologies, con sede a San Marino: wearable medicali, robotica e automazione industriale, intelligenza artificiale on-premise e agenti AI."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/servizi/
 translation: https://ggtechnologies.sm/en/services/index.md
 ---
 
-# Elettronica, robotica e intelligenza artificiale, sotto lo stesso tetto.
+# Elettronica, robotica e intelligenza artificiale, con un solo interlocutore.
 
 *Servizi*
 
-Progettiamo e realizziamo dispositivi indossabili, automazione industriale e sistemi di intelligenza artificiale. Ogni servizio poggia sul framework DigiSense®, quindi un progetto parte da una base esistente.
+Progettiamo e realizziamo dispositivi indossabili, impianti di automazione e sistemi di intelligenza artificiale. Ogni progetto si costruisce sul framework DigiSense®, che ne fornisce i componenti di base.
 
 *I servizi*
 
-## Dal sensore al modello, con una responsabilità sola.
+## Servizi che si possono combinare sullo stesso progetto.
 
-Il lavoro parte dal processo: dove si perde tempo, dove si sbaglia, dove un dato esiste già ma nessuno lo legge. La tecnologia si sceglie dopo.
+Il lavoro comincia dall'analisi del processo: dove si perde tempo, dove nascono gli errori, quali dati vengono già raccolti ma restano inutilizzati. La tecnologia si sceglie dopo, in base a quello che emerge.
 
-Wearable medicali e telemonitoraggio, robotica e automazione industriale, consulenza e sviluppo AI, AI on-premise, sicurezza degli agenti e sviluppo del software con l'AI sono sei modi di applicare le stesse competenze. Sullo stesso progetto possono lavorare insieme.
+I servizi si basano sulle stesse competenze di elettronica, firmware e software. Un sistema di telemonitoraggio, per esempio, può comprendere il dispositivo indossabile, la piattaforma che riceve i dati e l'intelligenza artificiale che li analizza nella vostra sede.
 
-La sede è a San Marino. I servizi coprono San Marino, l'Italia e il resto d'Europa.
+La sede è a San Marino. Lavoriamo con clienti a San Marino, in Italia e nel resto d'Europa.
 
 ### [Wearable medicali](https://ggtechnologies.sm/servizi/wearable-medicale/)
 
-Scheda, firmware e piattaforma di telemonitoraggio, in un progetto solo.
+Progettiamo la scheda elettronica, il firmware e la piattaforma di telemonitoraggio in un unico progetto.
 
 ### [Robotica & Automazione](https://ggtechnologies.sm/servizi/robotica-automazione/)
 
-Bordo macchina, integrazione con i gestionali, misura di fermi e scarti.
+Automatizziamo il lavoro a bordo macchina, lo colleghiamo ai gestionali e misuriamo fermi e scarti.
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [AI per la sicurezza](https://ggtechnologies.sm/servizi/ai-sicurezza/)
 
-Agenti con un perimetro di azioni definito, e la revisione di quelli già in uso.
+Definiamo che cosa può fare ogni agente AI e verifichiamo quelli già in uso.
 
 ### [AI per lo sviluppo del software](https://ggtechnologies.sm/servizi/ai-sviluppo-software/)
 
-Agenti che scrivono codice dentro il vostro processo, con i costi stimati prima.
+Inseriamo gli agenti di programmazione nel processo del vostro team e ne stimiamo i costi in anticipo.
 
 *Prodotti e formazione*
 
-## Il framework, il prodotto e i corsi.
+## Il framework DigiSense®, Podz.AI e i corsi di formazione.
 
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
-Cosa c'è sotto, e perché il vostro progetto non parte da zero.
+Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.
 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
-Il prodotto già pronto: si installa, legge i file sul computer, 30 giorni di prova.
+Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
 
 ### [Formazione](https://ggtechnologies.sm/formazione/)
 
-Corsi pratici di quattro ore sull'intelligenza artificiale, per imprese e professionisti.
+Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.

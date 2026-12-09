@@ -128,12 +128,12 @@ Se avete un flusso di misure da leggere o da elaborare e questa app non basta, d
 
 ### [Wearable medicali](https://ggtechnologies.sm/servizi/wearable-medicale/)
 
-Scheda, firmware e piattaforma di telemonitoraggio, in un progetto solo.
+Progettiamo la scheda elettronica, il firmware e la piattaforma di telemonitoraggio in un unico progetto.
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
-Cosa c'è sotto, e perché il vostro progetto non parte da zero.
+Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.

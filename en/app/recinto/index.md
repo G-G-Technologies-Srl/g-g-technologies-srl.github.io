@@ -103,12 +103,12 @@ If you have a case where the data stays on the machine of whoever uses it, descr
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ### [DigiSense®](https://ggtechnologies.sm/en/digisense/)
 
-What sits underneath, and why your project does not start from scratch.
+Every project we build with AI, sensors and robots rests on this registered framework.

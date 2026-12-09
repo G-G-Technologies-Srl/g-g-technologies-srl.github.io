@@ -175,15 +175,15 @@ Before buying hardware for a pilot: what a retired smartphone already measures, 
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ### [Robotics & Automation](https://ggtechnologies.sm/en/services/robotics-automation/)
 
-Automation at the machine, integration with your systems, downtime measured.
+We automate work at the machine, connect it to your business software and measure downtime and scrap.
 
 ## Do you have a device to design, or one that should work better?
 

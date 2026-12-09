@@ -155,12 +155,12 @@ Se avete un caso in cui i dati non devono uscire dalla macchina di chi li usa, d
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ### [Robotica & Automazione](https://ggtechnologies.sm/servizi/robotica-automazione/)
 
-Bordo macchina, integrazione con i gestionali, misura di fermi e scarti.
+Automatizziamo il lavoro a bordo macchina, lo colleghiamo ai gestionali e misuriamo fermi e scarti.
 
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
-Cosa c'è sotto, e perché il vostro progetto non parte da zero.
+Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.

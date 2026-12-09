@@ -220,11 +220,11 @@ Why project estimates are almost always optimistic, what research has measured, 
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
-How to choose between fully local, hybrid and cloud, starting from your data.
+The choice between a local, hybrid or cloud installation starts from your data.
 
 ### [About](https://ggtechnologies.sm/en/about/)
 

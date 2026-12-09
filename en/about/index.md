@@ -193,15 +193,15 @@ Because our work sits under confidentiality agreements and we keep them: a firm 
 
 ### [DigiSense®](https://ggtechnologies.sm/en/digisense/)
 
-What sits underneath, and why your project does not start from scratch.
+Every project we build with AI, sensors and robots rests on this registered framework.
 
 ### [Podz.AI](https://ggtechnologies.sm/en/podz-ai/)
 
-The product, ready to install: it reads your files, 30 days to try it.
+It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ## Would you like to find out whether we are the right people?
 

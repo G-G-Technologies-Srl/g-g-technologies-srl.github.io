@@ -131,11 +131,11 @@ Customer records, correspondence, invoices, deadlines and recurring tasks.
 
 ### [Training](https://ggtechnologies.sm/en/training/)
 
-Practical four-hour courses on artificial intelligence, for companies and professionals.
+We run practical four-hour courses on artificial intelligence for companies and professionals.
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ## Would you like to enrol on this course?
 

@@ -129,15 +129,15 @@ Ecodesign, the right to repair and the battery regulation stack up: what changes
 
 ### [Podz.AI](https://ggtechnologies.sm/en/podz-ai/)
 
-The product, ready to install: it reads your files, 30 days to try it.
+It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.
 
 ### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
 
-Agents that read documents and query your systems, with the measure agreed first.
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
 ### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
 
-Board, firmware and remote-monitoring platform, in a single project.
+We design the circuit board, the firmware and the remote-monitoring platform as a single project.
 
 ## Do you have a project that touches sensors, data or automation?
 

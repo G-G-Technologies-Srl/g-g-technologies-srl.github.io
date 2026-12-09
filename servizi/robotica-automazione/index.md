@@ -173,15 +173,15 @@ Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa camb
 
 ### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
 
-Agenti che leggono documenti e interrogano i sistemi aziendali, con la misura decisa prima.
+Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ### [Wearable medicali](https://ggtechnologies.sm/servizi/wearable-medicale/)
 
-Scheda, firmware e piattaforma di telemonitoraggio, in un progetto solo.
+Progettiamo la scheda elettronica, il firmware e la piattaforma di telemonitoraggio in un unico progetto.
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
-Come si sceglie fra tutto in locale, ibrido e cloud, a partire dai vostri dati.
+La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
 ## C'è un processo che vi costa più di quanto dovrebbe?
 
