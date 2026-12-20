@@ -1679,6 +1679,9 @@ h2.mag-label {
    padding would leave a hole between the title and the filter bar. */
 .products-top { padding-top: 16px; }
 .product-group:not([hidden]) ~ .product-group { margin-top: 96px; }
+/* The Titanium apps announced as coming sit under the released ones, with a kicker of their own. */
+.products-coming { margin-top: 48px; }
+.products-coming + .product-list { margin-top: 20px; }
 
 /* The closing band sits on the page background, like the homepage contact section, with a hairline
    to separate it from the related pages above. */

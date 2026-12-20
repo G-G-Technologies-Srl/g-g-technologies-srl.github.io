@@ -1,17 +1,17 @@
 ---
-title: "Software, robotica e AI su misura — G&G Technologies, San Marino"
-description: "Progettiamo wearable medicali, robotica industriale e intelligenza artificiale on-premise. A San Marino dal 1997, sul nostro framework DigiSense®."
+title: "Intelligenza artificiale, GDPR e AI Act — G&G Technologies"
+description: "Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/
 translation: https://ggtechnologies.sm/en/index.md
 ---
 
-# Facevamo machine learning prima che si chiamasse AI.
+# Usare l'AI tenendo i dati sotto il vostro controllo.
 
-*Wearable medicali, robotica e AI · San Marino*
+*AI, privacy e norme europee · San Marino*
 
-Progettiamo e realizziamo la tecnologia che entra nei vostri processi: elettronica, firmware, robot e modelli, sulla stessa base. Quella base è il nostro framework **DigiSense®**, e il principio è fermo — l'AI legge, propone, prepara. A validare è sempre una persona.
+Progettiamo e realizziamo strumenti per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR e dell'AI Act. Il motore AI può essere locale, europeo o di un fornitore come Anthropic e OpenAI, con i dati personali mascherati prima dell'invio. A validare è sempre una persona.
 
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 - [Scoprite Podz.AI](https://ggtechnologies.sm/#podz)
@@ -24,41 +24,41 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Cosa facciamo*
 
-## Tre competenze che di solito stanno in tre aziende diverse.
+## L'intelligenza artificiale nel rispetto delle norme europee.
 
-Elettronica, robotica e intelligenza artificiale sotto lo stesso tetto: dall'idea al prodotto, con una responsabilità sola.
+Gli strumenti e il metodo sono gli stessi per PMI, studi legali e commerciali, medici, professionisti e pubbliche amministrazioni: cambiano i dati da proteggere.
 
-### Wearable medicali
+### AI e privacy
 
-Dispositivi indossabili e sensori ambientali per pazienti, anziani e atleti: dall'elettronica custom alla piattaforma dati.
+Strumenti e metodo per usare l'AI sui dati personali nel rispetto del GDPR e dell'AI Act, con le scadenze aggiornate al Digital Omnibus.
 
-- Elettronica custom e firmware
-- Piattaforme di telemonitoraggio
-- Elaborazione dei segnali fisiologici
+- Dati personali trattati in locale
+- Dati mascherati prima del cloud
+- Formazione e documentazione
 
-[Wearable medicali, nel dettaglio →](https://ggtechnologies.sm/servizi/wearable-medicale/)
+[AI e GDPR, nel dettaglio →](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/)
 
-### Robotica & Automazione
+### IA sovrana ed europea
 
-Abbiamo automatizzato fabbriche dall'interno, non come fornitori, affidando ai robot il lavoro manuale. Dall'analisi alla messa in linea.
+Il motore AI si sceglie compito per compito: locale, di un fornitore europeo o extra-UE con i dati mascherati, Claude e ChatGPT compresi.
 
-- Automazione bordo macchina
-- Integrazione con sistemi embedded
-- Dove il processo perde tempo
+- Modelli eseguiti in sede
+- Fornitori con sede nell'UE
+- Claude e ChatGPT con dati mascherati
 
-[Robotica e automazione, nel dettaglio →](https://ggtechnologies.sm/servizi/robotica-automazione/)
+[IA sovrana, nel dettaglio →](https://ggtechnologies.sm/servizi/ia-sovrana/)
 
-### Intelligenza Artificiale
+### Progettazione su misura
 
-AI applicata al lavoro reale: agenti e modelli linguistici integrati nei sistemi già in uso. La decisione resta a chi ne risponde.
+Agenti AI sui vostri documenti e gestionali, dispositivi indossabili medicali e automazione industriale, sulla stessa base tecnologica.
 
 - Agenti costruiti su un compito preciso
-- La persona che valida
-- Analisi e trasformazione dati
+- Wearable medicali e telemonitoraggio
+- Robotica e automazione industriale
 
-[Intelligenza artificiale, nel dettaglio →](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
+[Tutti i servizi →](https://ggtechnologies.sm/servizi/)
 
-Le tre competenze stanno insieme in un oggetto solo: il robot che stiamo costruendo ha l'elettronica, il movimento e il modello a bordo, sulla stessa base. [Come è fatto →](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/)
+La progettazione su misura comprende anche l'hardware: il robot che stiamo costruendo ha l'elettronica, il movimento e il modello a bordo, sulla stessa base. [Come è fatto →](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/)
 
 Settori in cui abbiamo lavorato: sanità, sport, manifattura, rete vendita.
 
@@ -100,32 +100,32 @@ Sette corsi a programma definito, di quattro ore in due incontri: dall'uso profe
 
 *Il prodotto principale*
 
-## Podz.AI — L'AI sul vostro computer. I dati restano dove sono.
+## Podz.AI — Agenti AI sui vostri documenti, con i dati personali protetti.
 
 Progettato in Europa · sul framework DigiSense®
 
-### La workstation AI personale per chi lavora con dati riservati.
+### La postazione di lavoro con intelligenza artificiale, per studi e aziende.
 
-Un'unica applicazione, installata sul vostro computer, che lavora sui vostri documenti direttamente sulla macchina. Il cloud è una scelta, non il default: modelli locali privati e specialisti — legale, ricerca web, screening CV — che si installano con un clic.
+Agenti AI che cercano informazioni, scrivono documenti e analizzano dati sul vostro computer, con il motore scelto da voi: locale, europeo o di un fornitore cloud come Anthropic e OpenAI. Verso il cloud, la protezione dei dati sostituisce i dati personali con segnaposto prima dell'invio.
 
 - [Scaricate Podz.AI](https://ggtechnologies.sm/digisense-releases/download.html)
 - [Il sito di Podz.AI ↗](https://ggtechnologies.sm/digisense-releases/)
 
 Prova gratuita di 30 giorni al primo avvio · Windows, macOS e Linux
 
-#### Local-first e privacy
+#### I dati sul vostro computer
 
 Conversazioni e documenti restano sulla vostra macchina, in un database cifrato.
 
-#### Anonimizzazione integrata
+#### Protezione dei dati
 
-Se un lavoro passa dal cloud, i dati personali possono essere mascherati prima dell'invio.
+Verso il cloud, i dati personali vengono sostituiti con segnaposto prima dell'invio.
 
 #### Specialisti con un clic
 
-Assistente Legale, Ricercatore Web, Screening CV: competenze pronte, come le app.
+Assistente Legale, Ricercatore Web, Assistente Office: competenze pronte, come le app.
 
-[Tutti i prodotti di G&G, con le utility Titanium e le app gratuite →](https://ggtechnologies.sm/prodotti/)
+[Tutti i prodotti di G&G, con la suite Titanium e le app gratuite →](https://ggtechnologies.sm/prodotti/)
 
 *Progetto in sviluppo*
 

@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## Il rischio non è il modello. È quello che può toccare.
+## Il rischio di un agente dipende da ciò che può raggiungere.
 
 Un modello linguistico non distingue i dati che legge dalle istruzioni che riceve: sono lo stesso testo. Un documento, un messaggio di posta o una pagina web possono quindi contenere una richiesta che l'agente esegue come se arrivasse da voi. Si chiama iniezione di istruzioni — in inglese *prompt injection* — ed è la ragione per cui un agente si progetta a partire dai suoi poteri.
 
@@ -41,23 +41,27 @@ GDPR e AI Act per il trattamento e per gli obblighi sui sistemi ad alto rischio;
 
 Chi userà gli strumenti impara a riconoscere una richiesta che non va eseguita: [uso professionale dell'AI](https://ggtechnologies.sm/formazione/uso-professionale-ai/).
 
+#### Prodotti
+
+Titanium Fences, in arrivo, controlla le connessioni delle applicazioni AI sul Mac e registra ogni decisione.
+
 #### Sviluppo
 
 Software progettato e sviluppato interamente in Europa.
 
 *La prova · un identificatore pubblico*
 
-### La domanda difficile ce la siamo fatta in pubblico.
+### Un caso reale, analizzato in un articolo pubblico.
 
 Nel 2025 una vulnerabilità di un assistente AI collegato ai documenti aziendali ha ricevuto un identificatore pubblico, **CVE-2025-32711**: una richiesta nascosta dentro un documento otteneva dall'assistente dati che l'autore del documento non avrebbe mai potuto leggere.
 
 Ne abbiamo scritto per esteso, con la data, le valutazioni di gravità e le fonti in fondo alla pagina. È un caso che si controlla da fuori, senza passare da noi. [Leggete l'articolo](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/).
 
-Prova una cosa sola, ed è quella che conta prima di firmare: il ragionamento su dove passa il confine di un agente è stato fatto, ed è scritto.
+L'articolo dimostra che il ragionamento su dove passa il confine di un agente è stato fatto ed è scritto: potete verificarlo prima di affidarci un progetto.
 
 *Cosa costruiamo*
 
-## Quattro decisioni che delimitano quello che un agente può fare.
+## Le decisioni che delimitano quello che un agente può fare.
 
 Se i dati non possono uscire dall'azienda, il capitolo è un altro: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
 
@@ -83,7 +87,7 @@ Dove gira il modello è una decisione di progetto, e cambia chi risponde dei dat
 
 - Modelli sui vostri server quando i dati restano dentro
 - Mascheramento dei dati personali nelle architetture ibride
-- [L'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
+- [Come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
 ### La revisione di quello che è già in uso
 
@@ -95,7 +99,7 @@ Assistenti e automazioni collegati alla posta, ai file o al gestionale, riletti 
 
 *Come lavoriamo*
 
-## Prima il perimetro, poi il modello. Mai il contrario.
+## Si definisce prima il perimetro, e il modello si sceglie dopo.
 
 01
 
@@ -107,19 +111,19 @@ Quali operazioni l'agente compie da solo, e quali restano a una persona.
 
 ### Assegnare gli accessi
 
-Credenziali dedicate e permessi minimi per ogni sistema che l'agente tocca.
+Ogni sistema che l'agente usa gli assegna credenziali dedicate e i permessi minimi necessari.
 
 03
 
-### Provare gli abusi
+### Provare i tentativi di abuso
 
-Documenti e messaggi costruiti apposta per far deviare l'agente, prima della messa in esercizio.
+Prima della messa in esercizio, l'agente si prova con documenti e messaggi costruiti apposta per farlo deviare.
 
 04
 
 ### Tenere la traccia
 
-Registro delle azioni, revisione periodica e revoca rapida quando cambia qualcosa.
+Ogni azione resta in un registro, che si rivede periodicamente, e gli accessi si revocano subito quando cambia qualcosa.
 
 *FAQ*
 
@@ -137,7 +141,7 @@ Sì, ed è una decisione di architettura più che una configurazione: quali cart
 
 Sì. La revisione elenca, per ogni strumento, quali dati raggiunge, quali azioni compie da solo e dove manca l'approvazione di una persona. Quello che ne esce è un elenco di correzioni in ordine di gravità, con il lavoro che ciascuna richiede.
 
-### Un modello in locale basta a mettere in sicurezza un agente?
+### Un modello in locale è sufficiente a mettere in sicurezza un agente?
 
 No, e le due cose rispondono a domande diverse. Il modello in locale decide dove vengono elaborati i dati; il perimetro decide che cosa l'agente può fare. Un agente che gira sui vostri server può comunque scrivere nei vostri sistemi.
 
@@ -159,17 +163,17 @@ Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, G
 
 ## Per approfondire
 
-### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
+### [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/)
 
-Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
+Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.
+
+### [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/)
+
+Piani, contratti, luogo del trattamento e dati inviati: come si usano Claude e ChatGPT nel rispetto delle norme europee.
 
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
 La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
-
-### [Formazione](https://ggtechnologies.sm/formazione/)
-
-Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.
 
 ## Avete un agente AI collegato ai vostri sistemi?
 

@@ -7,11 +7,11 @@ canonical: https://ggtechnologies.sm/servizi/intelligenza-artificiale/
 translation: https://ggtechnologies.sm/en/services/artificial-intelligence/index.md
 ---
 
-# AI applicata al lavoro reale, non alle demo.
+# Consulenza e sviluppo di agenti AI per il lavoro quotidiano.
 
-*Intelligenza Artificiale*
+*Intelligenza artificiale*
 
-Agenti che leggono i documenti e interrogano i sistemi dell'azienda. L'AI fa il lavoro pesante, la decisione resta a chi ne risponde.
+Progettiamo agenti che leggono i documenti e interrogano i sistemi dell'azienda, nel rispetto di GDPR e AI Act. La decisione resta a chi ne risponde.
 
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 
@@ -23,11 +23,13 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## Le demo funzionano sempre. I progetti si fermano dopo.
+## Un progetto AI si misura sui dati reali dell'azienda.
 
-Il modello della demo lavora su dati puliti. Quelli reali sono incompleti, scritti male e sparsi in cinque sistemi diversi: è lì che il progetto si ferma.
+Una dimostrazione lavora su dati preparati per l'occasione. I dati reali sono incompleti, eterogenei e distribuiti su più sistemi, ed è su questi che un progetto deve funzionare.
 
-Per questo la consulenza parte dal processo: dove si perde tempo, dove si sbaglia, dove un dato esiste già ma nessuno lo legge. Poi costruiamo agenti che fanno un compito preciso, integriamo modelli linguistici (LLM) nei sistemi esistenti e — quando i dati sono riservati — li teniamo dentro l'azienda.
+Per questo la consulenza parte dal processo: dove si perde tempo, dove nascono gli errori, quali dati esistono già senza essere usati. Poi costruiamo agenti dedicati a un compito preciso e integriamo i modelli linguistici (LLM) nei sistemi in uso.
+
+Quando i dati sono personali o riservati, li trattiamo in sede o li mascheriamo prima del cloud, e documentiamo le scelte come chiedono il GDPR e l'AI Act. I dettagli sono nelle pagine su [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/) e sull'[IA sovrana](https://ggtechnologies.sm/servizi/ia-sovrana/).
 
 #### DigiSense®
 
@@ -35,7 +37,7 @@ Il [framework registrato](https://ggtechnologies.sm/digisense/) su cui costruiam
 
 #### Podz.AI
 
-Il nostro prodotto: [si scarica e si prova trenta giorni](https://ggtechnologies.sm/podz-ai/). Il modo più rapido di vedere come lavoriamo.
+Il nostro prodotto: [si scarica e si prova trenta giorni](https://ggtechnologies.sm/podz-ai/). È il modo più rapido per vedere come lavoriamo.
 
 #### Software europeo
 
@@ -43,19 +45,19 @@ Progettato e sviluppato in Europa: quello che conta è la giurisdizione a cui ri
 
 *La prova · il ragionamento, per scritto*
 
-### Su un agente, la domanda difficile ce la siamo già fatta.
+### Il rischio principale di un agente, analizzato in un articolo pubblico.
 
 Un agente AI non distingue i dati che legge dalle istruzioni che riceve: per lui sono lo stesso testo. Per questo collegare un assistente alla posta o al gestionale è una decisione di architettura, non una configurazione.
 
 Ne abbiamo scritto per esteso, appoggiandoci a una vulnerabilità con un identificatore pubblico — **CVE-2025-32711** — che chiunque può andare a leggere per conto suo, con la sua data e le sue valutazioni di gravità. È un caso documentato, e l'articolo elenca le fonti in fondo alla pagina.
 
-Prova una cosa sola, ed è quella che conta prima di firmare: il ragionamento è stato fatto, ed è pubblico. Potete controllarlo da soli, invece di fidarvi. [L'articolo è qui](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/).
+L'articolo dimostra che il ragionamento è stato fatto ed è pubblico: potete verificarlo da soli prima di affidarci un progetto. [L'articolo è qui](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/).
 
 E chi lo firma si controlla allo stesso modo: ha completato il programma europeo [EITCA/AI](https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&t=gp35PH6xztHR9qRw) in intelligenza artificiale e cura un manuale pubblico e gratuito su un assistente AI, [*Claude: la guida completa*](https://angelogeminiani.github.io/claude-la-guida-completa/).
 
 *Cosa costruiamo*
 
-## Quattro modi in cui l'AI entra in azienda partendo da quello che c'è già.
+## Come l'AI entra in azienda partendo dai sistemi che esistono già.
 
 Se i documenti non possono uscire dall'azienda, il capitolo è un altro: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
 
@@ -63,13 +65,13 @@ Se i documenti non possono uscire dall'azienda, il capitolo è un altro: [come f
 
 Assistenti costruiti su un compito preciso, con accesso ai dati e agli strumenti dell'azienda.
 
-- Un compito definito, non un chatbot generico
+- Un compito definito e misurabile
 - Accesso controllato ai dati aziendali
 - Ogni risposta cita i documenti da cui viene
 
 ### La persona che valida
 
-L'AI legge, propone, prepara. Chi ne risponde controlla e firma: lo progettiamo così dall'inizio, non lo aggiungiamo alla fine.
+L'AI legge, propone e prepara. Chi ne risponde controlla e firma, e il sistema è progettato così fin dall'inizio.
 
 - Ogni proposta arriva con le fonti da controllare
 - Chi decide vede su cosa sta decidendo
@@ -85,7 +87,7 @@ Estrazione e lettura di dati che non stanno in una tabella: documenti, registri 
 
 ### Integrazione nei processi esistenti
 
-L'AI si innesta sui gestionali e sui flussi già in uso, e quelli restano come sono.
+L'AI si collega ai gestionali e ai flussi di lavoro già in uso, che restano come sono.
 
 - Integrazione con ERP e gestionali in uso
 - Automazione dei passaggi ripetitivi
@@ -93,7 +95,7 @@ L'AI si innesta sui gestionali e sui flussi già in uso, e quelli restano come s
 
 *Come lavoriamo*
 
-## Prima capiamo il processo, poi scegliamo la tecnologia. Mai il contrario.
+## Si parte dal processo, e la tecnologia si sceglie dopo.
 
 01
 
@@ -103,21 +105,21 @@ Qual è il compito da delegare, e come lo si fa oggi a mano.
 
 02
 
-### Decidere dove gira
+### Decidere dove lavora il modello
 
-Quale modello, dove gira, quali dati vede. La scelta cambia molto se i dati sono riservati.
+Quale modello usare, dove viene eseguito e quali dati vede. La scelta cambia molto se i dati sono personali o riservati.
 
 03
 
 ### Costruire e provare
 
-Sviluppo, integrazione nei sistemi in uso e prova con chi userà lo strumento.
+Lo strumento si sviluppa, si integra nei sistemi in uso e si prova con chi lo userà.
 
 04
 
 ### Misurare
 
-Misura del risultato, correzioni ed evoluzione nel tempo.
+Si misura il risultato sull'indicatore concordato, si correggono gli scostamenti e lo strumento evolve nel tempo.
 
 *FAQ*
 
@@ -129,11 +131,15 @@ No, ed è raro che lo siano. Rendere leggibili i dati che oggi stanno in documen
 
 ### I miei documenti finiscono in un modello di terze parti?
 
-Solo se lo decidete voi. Realizziamo architetture in cui i modelli girano sul vostro server e i documenti restano lì. Quando serve la potenza del cloud, i dati personali possono essere mascherati prima dell'invio.
+Solo se lo decidete voi. Realizziamo architetture in cui i modelli vengono eseguiti sui vostri server e i documenti restano lì. Quando serve un modello in cloud, come Claude o i modelli di OpenAI, i dati personali vengono sostituiti con segnaposto prima dell'invio. Le alternative sono descritte nella pagina sull'[IA sovrana](https://ggtechnologies.sm/servizi/ia-sovrana/).
 
 ### Che differenza c'è fra un agente AI e un chatbot?
 
 Il chatbot risponde. L'agente esegue un compito: legge un documento, interroga un sistema, produce un risultato verificabile. La differenza pratica è che di un agente si può misurare l'esito.
+
+### Un agente AI rientra nell'AI Act?
+
+Dipende dall'uso. Per la maggior parte degli agenti aziendali valgono l'obbligo di alfabetizzazione e, nei casi previsti, quelli di trasparenza. Se l'agente interviene in ambiti come la selezione del personale o la valutazione del credito, dal 2 dicembre 2027 si applicano gli obblighi per i sistemi ad alto rischio. La classificazione si fa all'inizio del progetto.
 
 ### Che prove posso controllare prima di parlare con voi?
 
@@ -161,6 +167,10 @@ Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un
 
 ## Per approfondire
 
+### [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/)
+
+Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.
+
 ### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
 
 La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
@@ -168,10 +178,6 @@ La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
 Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
-
-### [Robotica & Automazione](https://ggtechnologies.sm/servizi/robotica-automazione/)
-
-Automatizziamo il lavoro a bordo macchina, lo colleghiamo ai gestionali e misuriamo fermi e scarti.
 
 ## C'è un compito che vorreste delegare all'AI?
 

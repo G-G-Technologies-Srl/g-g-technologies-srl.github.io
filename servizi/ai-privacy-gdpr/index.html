@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI e privacy: l'IA nel rispetto del GDPR — G&amp;G Technologies</title>
+  <meta name="description" content="Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.">
+  <meta name="author" content="G&amp;G Technologies Srl">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1220">
+  <link rel="canonical" href="https://ggtechnologies.sm/servizi/ai-privacy-gdpr/">
+  <link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/servizi/ai-privacy-gdpr/">
+  <link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/services/ai-privacy-gdpr/">
+  <link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/servizi/ai-privacy-gdpr/">
+  <link rel="alternate" type="text/markdown" href="https://ggtechnologies.sm/servizi/ai-privacy-gdpr/index.md">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="G&amp;G Technologies">
+  <meta property="og:title" content="AI e privacy: l'IA nel rispetto del GDPR — G&amp;G Technologies">
+  <meta property="og:description" content="Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.">
+  <meta property="og:url" content="https://ggtechnologies.sm/servizi/ai-privacy-gdpr/">
+  <meta property="og:image" content="https://ggtechnologies.sm/assets/og-gdpr-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI e privacy: l'IA nel rispetto del GDPR — G&amp;G Technologies">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI e privacy: l'IA nel rispetto del GDPR — G&amp;G Technologies">
+  <meta name="twitter:description" content="Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.">
+  <meta name="twitter:image" content="https://ggtechnologies.sm/assets/og-gdpr-it.jpg">
+  <meta name="twitter:image:alt" content="AI e privacy: l'IA nel rispetto del GDPR — G&amp;G Technologies">
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <!-- Pre-paint bootstrap: resolve the theme before first render -->
+  <script>
+    (function () {
+      var theme = '';
+      try { theme = localStorage.getItem('gg-theme') || ''; } catch (ignored) { /* unavailable */ }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/site.css?v=032.f56d6ffa">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ggtechnologies.sm/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Servizi",
+        "item": "https://ggtechnologies.sm/servizi/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI e GDPR",
+        "item": "https://ggtechnologies.sm/servizi/ai-privacy-gdpr/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI e GDPR",
+    "serviceType": "Tools and consulting for using AI in line with the GDPR",
+    "url": "https://ggtechnologies.sm/servizi/ai-privacy-gdpr/",
+    "description": "Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.",
+    "inLanguage": "it",
+    "provider": {
+      "@id": "https://ggtechnologies.sm/#organization"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "San Marino"
+      },
+      {
+        "@type": "Country",
+        "name": "Italy"
+      },
+      {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "it",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso usare un assistente AI con i dati personali dei miei clienti?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì, se il trattamento ha una base giuridica, il fornitore ha firmato un accordo come responsabile del trattamento e i dati che escono dall'Unione europea sono coperti da una garanzia valida. Con un modello locale il trasferimento non avviene; con i dati mascherati prima dell'invio, il fornitore riceve il testo senza gli identificativi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "L'anonimizzazione è sufficiente per la conformità al GDPR?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, e nessuno può dirlo al posto vostro: la valutazione spetta al titolare del trattamento. Il mascheramento riduce i dati che escono e rende verificabile il loro percorso, ed è uno degli elementi di quella valutazione. Per questo documentiamo quali campi vengono sostituiti e come controllarlo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Il Digital Omnibus cambia qualcosa per me oggi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Per il GDPR, non ancora: la parte del Digital Omnibus che lo modificherebbe è una proposta in discussione fra Consiglio e Parlamento europeo. La parte sull'intelligenza artificiale, invece, è legge dal 27 luglio 2026 (Regolamento UE 2026/1744) e ha spostato al 2 dicembre 2027 gli obblighi per i sistemi ad alto rischio dell'Allegato III. L'obbligo di alfabetizzazione e quelli di trasparenza restano in vigore."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Devo informare i clienti se uso l'AI nel mio lavoro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se esercitate una professione intellettuale, sì. L'articolo 13 della legge 132/2025 chiede di comunicare al cliente, con linguaggio chiaro, semplice ed esaustivo, quali sistemi di intelligenza artificiale usate. Gli ordini professionali raccomandano di farlo per iscritto, nella lettera d'incarico."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Che cosa devo poter dimostrare in caso di controllo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quali strumenti si usano, su quali dati, con quale base giuridica e con quali misure di sicurezza. Per questo gli strumenti che proponiamo lasciano traccia delle decisioni: Podz.AI mostra in ogni conversazione che cosa è stato protetto, e Titanium Fences registrerà ogni connessione consentita o bloccata."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs></svg>
+  <a class="skip-link" href="#main">Contenuto principale</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigazione principale">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><linearGradient id="ggMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eecab"/><stop offset="1" stop-color="#10b981"/></linearGradient><mask id="ggWire"><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#fff" stroke-width="13"/><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#000" stroke-width="10"/></mask></defs><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">G&amp;G Technologies</span>
+          <span class="brand-payoff">Accendiamo il futuro</span>
+        </span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/servizi/">Servizi</a>
+        <a href="/prodotti/">Prodotti</a>
+        <a href="/formazione/">Formazione</a>
+        <a href="/insights/">Insights</a>
+        <a href="/chi-siamo/">Chi siamo</a>
+        <a href="/#contact">Contatti</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tema chiaro/scuro · Light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 14.5A8.3 8.3 0 0 1 9.5 3.8a8.3 8.3 0 1 0 10.7 10.7Z"/>
+          </svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="current">IT</span>
+          <a href="https://ggtechnologies.sm/en/services/ai-privacy-gdpr/" hreflang="en" lang="en">EN</a>
+        </div>
+        <a class="btn btn-primary nav-cta" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div>
+          <nav class="breadcrumb" aria-label="Percorso"><ol><li><a href="/">Home</a></li><li><a href="/servizi/">Servizi</a></li><li aria-current="page">AI e GDPR</li></ol></nav>
+          <div class="kicker">AI e privacy</div>
+          <h1>L'intelligenza artificiale sui dati personali, <span class="grad-text">nel rispetto del GDPR</span>.</h1>
+          <p class="hero-sub">I dati personali restano sul computer o vengono mascherati prima del cloud, e ogni passaggio resta documentato per il titolare del trattamento.</p>
+          <div class="hero-ctas"><a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a></div>
+          <p class="hero-note">Oppure scriveteci: <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></p>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="num">1997</div>
+              <div class="label">il primo progetto</div>
+            </div>
+            <div class="stat">
+              <div class="num">18</div>
+              <div class="label">anni nella manifattura</div>
+            </div>
+            <div class="stat">
+              <div class="num">900</div>
+              <div class="label">operatori nello studio</div>
+            </div>
+          </div>
+        </div>
+
+      <div class="hero-visual">
+        <div class="orbit-ring ring-1" aria-hidden="true"></div>
+        <div class="orbit-ring ring-2" aria-hidden="true"></div>
+        <a class="orbit-core" href="/" aria-label="Vai alla home">
+          <span><strong>G&amp;G</strong><br><small>Technologies</small></span>
+        </a>
+        <a class="orbit-chip chip-1" href="/servizi/ai-act/"><span class="dot" aria-hidden="true"></span>AI Act e Digital Omnibus</a>
+        <a class="orbit-chip chip-2" href="/servizi/claude-chatgpt-gdpr/"><span class="dot" aria-hidden="true"></span>Claude e ChatGPT in azienda</a>
+        <a class="orbit-chip chip-3" href="/podz-ai/"><span class="dot" aria-hidden="true"></span>Podz.AI</a>
+        <a class="orbit-chip chip-4" href="/formazione/"><span class="dot" aria-hidden="true"></span>Formazione</a>
+      </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Il punto di partenza</div>
+          <h2>Usare l'AI richiede di sapere <span class="grad-text">dove vanno i dati personali</span>.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Incollare in un assistente AI un contratto, una cartella clinica o il curriculum di un candidato è un trattamento di dati personali. Il GDPR chiede quindi una base giuridica, un accordo con il fornitore che agisce come responsabile del trattamento, misure di sicurezza adeguate e, se i dati escono dall'Unione europea, una garanzia valida per il trasferimento (articoli 6, 28, 32 e 44-49).</p><p>Il Digital Omnibus, la proposta europea che modificherebbe il GDPR, non è ancora legge: a dicembre 2026 il Consiglio ha adottato la propria posizione e il Parlamento europeo non ha ancora votato. Il GDPR si applica quindi nel testo in vigore, compreso l'obbligo di notificare una violazione dei dati entro 72 ore.</p><p>Il nostro lavoro consiste nel rendere semplici queste risposte. Gli strumenti che progettiamo tengono i dati sul computer di chi lavora, oppure li sostituiscono con segnaposto prima che raggiungano un modello remoto, e registrano che cosa è successo. La valutazione di conformità resta al titolare del trattamento, cioè a chi decide perché e come i dati vengono usati: noi forniamo gli elementi per farla e per dimostrarla.</p>
+          </div>
+        <div class="about-facts page-facts reveal">
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Norme di riferimento</h4>
+              <p>GDPR (Regolamento UE 2016/679), AI Act (Regolamento UE 2024/1689, modificato dal Regolamento UE 2026/1744) e legge italiana 132/2025.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Prodotti</h4>
+              <p>Podz.AI; della suite Titanium, Titanium Profiles e, in arrivo, Titanium Fences.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Responsabilità</h4>
+              <p>La valutazione di conformità spetta al titolare del trattamento. Noi forniamo gli strumenti e la documentazione tecnica.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Aggiornamento</h4>
+              <p>Stato delle norme verificato il 19 dicembre 2026.</p>
+            </div>
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Gli strumenti</div>
+          <h2>Lo strumento si sceglie in base a dove lavora il modello e a chi lo usa.</h2>
+        </div>
+
+        <div class="cards-3 cards-4">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5h7M14 8.5h7M3 15.5h4M11 15.5h10"/><rect x="9.5" y="6" width="3.5" height="5" rx="1"/><rect x="6.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
+            <h3>Podz.AI, la postazione di lavoro con AI</h3>
+            <p>Gli agenti AI lavorano sul computer dello studio o dell'azienda. Verso il cloud, la protezione dei dati riconosce i dati personali e li sostituisce con segnaposto prima dell'invio.</p>
+            <ul><li>Motore AI locale o di un fornitore cloud, a scelta</li><li>Dati personali sostituiti prima dell'invio al cloud</li><li>Conversazioni conservate in un database cifrato</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8.3-7.5 9.5-4.4-1.2-7.5-5.1-7.5-9.5V6Z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg></div>
+            <h3>Titanium Fences, in arrivo</h3>
+            <p>Controlla le connessioni delle applicazioni AI sul Mac. Consente solo le destinazioni autorizzate e sostituisce i dati sensibili con segnaposto prima che arrivino a un modello remoto.</p>
+            <ul><li>Destinazioni autorizzate per ogni applicazione</li><li>Registro delle decisioni che rende visibile ogni modifica</li><li>Modalità di prova che mostra che cosa verrebbe bloccato</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M9.5 9l1.8 1.8 3.2-3.4"/><path d="M8.6 13.6 7 21l5-2.5 5 2.5-1.6-7.4"/></svg></div>
+            <h3>Titanium Profiles</h3>
+            <p>Tiene il lavoro per i clienti nell'account aziendale di Claude Desktop, separato da quello personale, con accesso, dati e cronologia distinti per ciascun profilo.</p>
+            <ul><li>Un profilo per ogni contesto di lavoro</li><li>Impostazioni e cronologia separate per profilo</li><li>Consumi e log consultabili per profilo</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
+            <h3>Analisi e documentazione</h3>
+            <p>Censiamo gli strumenti AI in uso, classifichiamo i dati e prepariamo la documentazione tecnica che il titolare del trattamento deve poter esibire.</p>
+            <ul><li>Censimento degli strumenti e degli account</li><li>Voci aggiornate del registro dei trattamenti</li><li>Elementi tecnici per la valutazione d'impatto (DPIA)</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Come lavoriamo</div>
+          <h2>Il lavoro parte dai dati personali in gioco, e lo strumento si sceglie dopo.</h2>
+        </div>
+        <div class="pillars">
+          <div class="pillar reveal">
+            <div class="n">01</div>
+            <h3>Censire gli strumenti</h3>
+            <p>Quali assistenti AI si usano già, con quale account e su quali documenti. Le risposte sono il primo elemento del registro dei trattamenti.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">02</div>
+            <h3>Classificare i dati</h3>
+            <p>Quali dati personali entrano in gioco, quali appartengono a categorie particolari, come i dati sanitari, e quali possono uscire dall'azienda.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">03</div>
+            <h3>Scegliere l'architettura</h3>
+            <p>In base alla classificazione si sceglie fra un modello locale, un fornitore europeo o un fornitore extra-UE con i dati mascherati, e la scelta si mette per iscritto.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">04</div>
+            <h3>Installare e documentare</h3>
+            <p>Si installano gli strumenti, si formano le persone che li useranno, come chiede l'articolo 4 dell'AI Act, e si prepara la documentazione per il titolare del trattamento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">FAQ</div>
+          <h2>Domande frequenti</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Posso usare un assistente AI con i dati personali dei miei clienti?</summary>
+            <p>Sì, se il trattamento ha una base giuridica, il fornitore ha firmato un accordo come responsabile del trattamento e i dati che escono dall'Unione europea sono coperti da una garanzia valida. Con un modello locale il trasferimento non avviene; con i dati mascherati prima dell'invio, il fornitore riceve il testo senza gli identificativi.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>L'anonimizzazione è sufficiente per la conformità al GDPR?</summary>
+            <p>No, e nessuno può dirlo al posto vostro: la valutazione spetta al titolare del trattamento. Il mascheramento riduce i dati che escono e rende verificabile il loro percorso, ed è uno degli elementi di quella valutazione. Per questo documentiamo quali campi vengono sostituiti e come controllarlo.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Il Digital Omnibus cambia qualcosa per me oggi?</summary>
+            <p>Per il GDPR, non ancora: la parte del Digital Omnibus che lo modificherebbe è una proposta in discussione fra Consiglio e Parlamento europeo. La parte sull'intelligenza artificiale, invece, è legge dal 27 luglio 2026 (Regolamento UE 2026/1744) e ha spostato al 2 dicembre 2027 gli obblighi per i sistemi ad alto rischio dell'Allegato III. L'obbligo di alfabetizzazione e quelli di trasparenza restano in vigore.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Devo informare i clienti se uso l'AI nel mio lavoro?</summary>
+            <p>Se esercitate una professione intellettuale, sì. L'articolo 13 della legge 132/2025 chiede di comunicare al cliente, con linguaggio chiaro, semplice ed esaustivo, quali sistemi di intelligenza artificiale usate. Gli ordini professionali raccomandano di farlo per iscritto, nella lettera d'incarico.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Che cosa devo poter dimostrare in caso di controllo?</summary>
+            <p>Quali strumenti si usano, su quali dati, con quale base giuridica e con quali misure di sicurezza. Per questo gli strumenti che proponiamo lasciano traccia delle decisioni: Podz.AI mostra in ogni conversazione che cosa è stato protetto, e Titanium Fences registrerà ogni connessione consentita o bloccata.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Insights</div>
+          <h2>Analisi tecniche sullo stesso tema.</h2>
+        </div>
+        <div class="related-grid">
+          <a class="related-card reveal" href="/insights/ai-act-dati-clienti/">
+            <h3>AI Act e dati dei clienti</h3>
+            <p>Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.</p>
+          </a>
+          <a class="related-card reveal" href="/insights/agenti-autonomi-perimetro/">
+            <h3>Prima di dare le chiavi a un agente AI</h3>
+            <p>Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.</p>
+          </a>
+          <a class="related-card reveal" href="/insights/piu-account-claude/">
+            <h3>Più account di Claude</h3>
+            <p>Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <h2>Per approfondire</h2>
+        </div>
+        <div class="related-grid">
+          <a class="related-card reveal" href="/servizi/ai-act/">
+            <h3>AI Act e Digital Omnibus</h3>
+            <p>Quali obblighi dell'AI Act valgono già dopo il Digital Omnibus, e come si documenta l'uso dell'AI.</p>
+          </a>
+          <a class="related-card reveal" href="/servizi/claude-chatgpt-gdpr/">
+            <h3>Claude e ChatGPT in azienda</h3>
+            <p>Piani, contratti, luogo del trattamento e dati inviati: come si usano Claude e ChatGPT nel rispetto delle norme europee.</p>
+          </a>
+          <a class="related-card reveal" href="/podz-ai/">
+            <h3>Podz.AI</h3>
+            <p>Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>Volete sapere quali dati personali escono oggi dalla vostra organizzazione?</h2>
+        <p class="section-intro">Descriveteci gli strumenti AI in uso e il tipo di dati che trattate. Da lì si capisce quale architettura serve e che cosa va documentato.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Intelligenza%20artificiale%20e%20GDPR">Scriveteci</a>
+          <a class="btn btn-ghost" href="tel:+3780549900824">Chiamateci</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="brand">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+            G&amp;G Technologies
+          </a>
+          <p>Progettiamo strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee, e tecnologia su misura: wearable medicali e robotica. Sul nostro framework DigiSense® nasce Podz.AI.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servizi</h4>
+          <ul>
+            <li><a href="/servizi/">Tutti i servizi</a></li>
+            <li><a href="/servizi/ai-privacy-gdpr/">AI e GDPR</a></li>
+            <li><a href="/servizi/ai-act/">AI Act e Digital Omnibus</a></li>
+            <li><a href="/servizi/claude-chatgpt-gdpr/">Claude e ChatGPT in azienda</a></li>
+            <li><a href="/servizi/ia-sovrana/">IA sovrana ed europea</a></li>
+            <li><a href="/servizi/wearable-medicale/">Wearable medicali</a></li>
+            <li><a href="/servizi/robotica-automazione/">Robotica &amp; Automazione</a></li>
+            <li><a href="/servizi/intelligenza-artificiale/">Intelligenza Artificiale</a></li>
+            <li><a href="/servizi/ai-on-premise/">AI on-premise</a></li>
+            <li><a href="/servizi/ai-sicurezza/">AI per la sicurezza</a></li>
+            <li><a href="/servizi/ai-sviluppo-software/">AI per lo sviluppo del software</a></li>
+            <li><a href="/formazione/">Formazione</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Prodotti</h4>
+          <ul>
+            <li><a href="/prodotti/">Tutti i prodotti</a></li>
+            <li><a href="/podz-ai/">Podz.AI</a></li>
+            <li><a href="/app/">App gratuite</a></li>
+            <li><a href="/app/installare/">Installare le app</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/" target="_blank" rel="noopener">Sito ufficiale Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/download.html" target="_blank" rel="noopener">Scaricate Podz.AI</a></li>
+            <li><a href="https://github.com/G-G-Technologies-Srl/digisense-releases/releases" target="_blank" rel="noopener">Release Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/gg-releases/it/" target="_blank" rel="noopener">Download di Titanium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ricerca</h4>
+          <ul>
+            <li><a href="/digisense/">DigiSense®</a></li>
+            <li><a href="/progetti/robot-assistenza-domiciliare/">Robot per l&#x27;assistenza domiciliare</a></li>
+            <li><a href="/insights/">Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="/chi-siamo/">Chi siamo</a></li>
+            <li><a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></li>
+            <li><a href="tel:+3780549900824">+378 0549 900824</a></li>
+            <li><a href="https://www.linkedin.com/company/gg-technologies-srl" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="/privacy/">Informativa privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> G&amp;G Technologies Srl · Via Marino Moretti 23, 47899 Serravalle (RSM) · C.O.E./VAT SM29141</span>
+        <span>DigiSense® è un marchio registrato. Questo sito non usa cookie né tracker.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/site.js?v=003.4fb3f4d2" defer></script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 # G&G Technologies
 
-> Progettiamo wearable medicali, robotica industriale e intelligenza artificiale on-premise. A San Marino dal 1997, sul nostro framework DigiSense®.
+> Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997.
 >
-> We design medical wearables, industrial robotics and on-premise AI. Based in San Marino since 1997, on our own DigiSense® framework.
+> Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. In San Marino since 1997.
 
 Il sito è in italiano e in inglese, con un URL per lingua. Ogni pagina è disponibile anche in Markdown, all'indirizzo della pagina seguito da `index.md`.
 
@@ -12,24 +12,28 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Azienda (italiano)
 
-- [Software, robotica e AI su misura](https://ggtechnologies.sm/index.md): Progettiamo wearable medicali, robotica industriale e intelligenza artificiale on-premise. A San Marino dal 1997, sul nostro framework DigiSense®.
+- [Intelligenza artificiale, GDPR e AI Act](https://ggtechnologies.sm/index.md): Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997.
 - [Chi siamo](https://ggtechnologies.sm/chi-siamo/index.md): Chi c'è dietro G&G Technologies: cosa facciamo, il percorso, la rete di collaboratori e partner, e le prove che si controllano da fuori.
 - [Informativa privacy e cookie](https://ggtechnologies.sm/privacy/index.md): Come G&G Technologies tratta i dati personali di visitatori, clienti e partecipanti ai corsi. Il sito non usa cookie né strumenti di tracciamento.
 
 ## Prodotti (italiano)
 
 - [DigiSense® — il framework di G&G Technologies](https://ggtechnologies.sm/digisense/index.md): DigiSense® è il framework registrato di G&G Technologies: la base tecnologica di ogni nostra implementazione con AI, sensori e robot.
-- [Podz.AI: l'AI che resta sul vostro computer](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI è la workstation AI personale sviluppata da G&G Technologies: l'AI lavora sul computer di chi ha dati riservati. Costruita sul framework DigiSense®.
+- [Podz.AI: l'AI che resta sul vostro computer](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio.
 - [Prodotti: Podz.AI, Titanium e app gratuite](https://ggtechnologies.sm/prodotti/index.md): I prodotti di G&G Technologies: Podz.AI per l'intelligenza artificiale sul vostro computer, le utility della suite Titanium e le app gratuite nel browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium è la suite di app desktop di G&G Technologies: la pagina dei download elenca l'ultima versione di ogni app ed è anche il canale di aggiornamento delle app.
 
 ## Servizi e progetti (italiano)
 
-- [Servizi: wearable medicali, robotica e AI](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies, con sede a San Marino: wearable medicali, robotica e automazione industriale, intelligenza artificiale on-premise e agenti AI.
+- [Servizi: AI conforme a GDPR e AI Act](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies, con sede a San Marino: AI nel rispetto di GDPR e AI Act, IA sovrana, Claude e ChatGPT in azienda, wearable medicali e robotica.
 - [Robot per l'assistenza agli anziani in casa](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/index.md): Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale che gira a bordo.
+- [Adeguamento all'AI Act e Digital Omnibus](https://ggtechnologies.sm/servizi/ai-act/index.md): L'adeguamento all'AI Act dopo il Digital Omnibus: scadenze in vigore, formazione del personale, trasparenza e strumenti per documentare l'uso dell'AI.
 - [AI on-premise: modelli sui vostri server](https://ggtechnologies.sm/servizi/ai-on-premise/index.md): AI on-premise e LLM self-hosted: i modelli girano sui vostri server e i documenti non lasciano l'infrastruttura. Progettazione europea, da San Marino.
+- [AI e privacy: l'IA nel rispetto del GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/index.md): Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.
 - [AI per la sicurezza: il perimetro di un agente](https://ggtechnologies.sm/servizi/ai-sicurezza/index.md): Sicurezza degli agenti AI: un perimetro di azioni definito, accessi ridotti al necessario e approvazione umana. Revisione degli strumenti AI già in uso.
 - [AI per lo sviluppo del software](https://ggtechnologies.sm/servizi/ai-sviluppo-software/index.md): Sviluppo del software con agenti AI dentro il vostro processo: modelli e infrastruttura scelti da voi, costi stimati prima, revisione umana.
+- [Claude e ChatGPT nel rispetto del GDPR](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/index.md): Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.
+- [IA sovrana: modelli locali e fornitori europei](https://ggtechnologies.sm/servizi/ia-sovrana/index.md): IA sovrana ed europea: modelli eseguiti sui vostri computer o presso fornitori europei, scelti per giurisdizione, contratto e luogo del trattamento.
 - [Consulenza AI per aziende: agenti e processi](https://ggtechnologies.sm/servizi/intelligenza-artificiale/index.md): Consulenza e sviluppo AI per aziende: agenti e LLM integrati nei processi, ricerca semantica (RAG) sui documenti e integrazione con ERP e gestionali.
 - [Robotica e automazione industriale](https://ggtechnologies.sm/servizi/robotica-automazione/index.md): Robotica e automazione industriale: celle robotizzate, integrazione con i gestionali in uso e misura di fermi e scarti, dal bordo macchina alla linea.
 - [Wearable medicali e telemonitoraggio](https://ggtechnologies.sm/servizi/wearable-medicale/index.md): Wearable medicali e telemonitoraggio: progettiamo a San Marino dispositivi indossabili per pazienti e anziani, con elettronica, firmware e piattaforma dati.
@@ -75,27 +79,31 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Company (English)
 
-- [Medical wearable, robotics and AI development](https://ggtechnologies.sm/en/index.md): We design medical wearables, industrial robotics and on-premise AI. Based in San Marino since 1997, on our own DigiSense® framework.
+- [Artificial intelligence, GDPR and AI Act](https://ggtechnologies.sm/en/index.md): Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. In San Marino since 1997.
 - [About us](https://ggtechnologies.sm/en/about/index.md): Who is behind G&G Technologies: what we do, the track record, the network of collaborators and partners, and the proof you can check from outside.
 - [Privacy notice and cookies](https://ggtechnologies.sm/en/privacy/index.md): How G&G Technologies processes the personal data of visitors, clients and course participants. The website uses no cookies and no tracking tools.
 
 ## Products (English)
 
 - [DigiSense® — the G&G Technologies framework](https://ggtechnologies.sm/en/digisense/index.md): DigiSense® is the registered G&G Technologies framework: the technology base under every implementation we build with AI, sensors and robots.
-- [Podz.AI: the AI that stays on your computer](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI is the personal AI workstation by G&G Technologies: AI that works on the computer of people with confidential data. Built on the DigiSense® framework.
+- [Podz.AI: the AI that stays on your computer](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI, the AI workstation by G&G Technologies: AI agents on your own computer, a local or cloud engine and personal data protected before it is sent.
 - [Products: Podz.AI, Titanium and free apps](https://ggtechnologies.sm/en/products/index.md): G&G Technologies products: Podz.AI for artificial intelligence on your own computer, the utilities of the Titanium suite and free apps in the browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium is the G&G Technologies desktop app suite: the download page lists the latest version of each app and is also the update channel for the apps.
 
 ## Services and projects (English)
 
-- [Services: medical wearables, robotics and AI](https://ggtechnologies.sm/en/services/index.md): The services of G&G Technologies, based in San Marino: medical wearables, industrial robotics and automation, on-premise artificial intelligence and AI agents.
+- [Services: AI under the GDPR and the AI Act](https://ggtechnologies.sm/en/services/index.md): G&G Technologies services, from San Marino: AI in line with the GDPR and the AI Act, sovereign AI, Claude and ChatGPT at work, wearables and robotics.
 - [Robot for elderly care at home](https://ggtechnologies.sm/en/projects/home-care-robot/index.md): A prototype robot that helps elderly and frail people at home: voice, camera and sensors, with the artificial intelligence running on board.
+- [AI Act compliance after the Digital Omnibus](https://ggtechnologies.sm/en/services/ai-act/index.md): AI Act compliance after the Digital Omnibus: the deadlines in force, staff training, transparency and the tools for documenting the use of AI.
+- [AI privacy: AI in line with the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/index.md): Tools for using AI in line with the GDPR: personal data processed locally or masked before the cloud, and every choice documented for the data controller.
 - [AI security: the scope of an agent](https://ggtechnologies.sm/en/services/ai-security/index.md): AI agent security: a defined scope of action, access limited to what is needed and human approval. A review of the AI tools already in use.
 - [AI for software development](https://ggtechnologies.sm/en/services/ai-software-development/index.md): Software development with AI agents inside your own process: models and infrastructure of your choosing, costs estimated first, human review.
 - [AI consulting and custom AI development](https://ggtechnologies.sm/en/services/artificial-intelligence/index.md): AI consulting and development for companies: agents and LLMs integrated into your processes, RAG over your documents and integration with your ERP.
+- [Claude and ChatGPT in line with the GDPR](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/index.md): Using Claude and ChatGPT at work in line with the GDPR and the AI Act: business plans, EU data residency, masked data and separate accounts.
 - [Medical wearables and remote monitoring](https://ggtechnologies.sm/en/services/medical-wearables/index.md): Medical wearables for remote vital-signs monitoring, designed in San Marino: custom electronics, firmware and remote patient monitoring platforms.
 - [On-premise AI: self-hosted LLM on your servers](https://ggtechnologies.sm/en/services/on-premise-ai/index.md): On-premise AI and self-hosted LLMs: models run on your own servers and documents never leave your infrastructure. Built in Europe, from San Marino.
 - [Industrial robotics and automation](https://ggtechnologies.sm/en/services/robotics-automation/index.md): Industrial robotics and automation: robotic cells, integration with the systems you already run, and measurement of downtime and scrap, from machine to line.
+- [Sovereign AI: local models and EU providers](https://ggtechnologies.sm/en/services/sovereign-ai/index.md): Sovereign and European AI: models run on your own computers or by European providers, chosen by jurisdiction, contract and place of processing.
 
 ## Training (English)
 

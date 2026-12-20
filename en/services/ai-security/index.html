@@ -46,7 +46,7 @@
       document.documentElement.classList.add('js');
     })();
   </script>
-  <link rel="stylesheet" href="../../../assets/site.css?v=031.eb1439d2">
+  <link rel="stylesheet" href="../../../assets/site.css?v=032.f56d6ffa">
   <script type="application/ld+json">
 [
   {
@@ -130,7 +130,7 @@
       },
       {
         "@type": "Question",
-        "name": "Is a local model enough to make an agent safe?",
+        "name": "Is a local model sufficient to make an agent safe?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "No, and the two answer different questions. A local model decides where the data is processed; the boundary decides what the agent may do. An agent running on your own servers can still write into your systems."
@@ -230,9 +230,10 @@
         <a class="orbit-core" href="/" aria-label="Go to the home page">
           <span><strong>G&amp;G</strong><br><small>Technologies</small></span>
         </a>
-        <a class="orbit-chip chip-1" href="/en/services/artificial-intelligence/"><span class="dot" aria-hidden="true"></span>Artificial Intelligence</a>
-        <a class="orbit-chip chip-2" href="/en/services/on-premise-ai/"><span class="dot" aria-hidden="true"></span>On-premise AI</a>
-        <a class="orbit-chip chip-3" href="/en/training/"><span class="dot" aria-hidden="true"></span>Training</a>
+        <a class="orbit-chip chip-1" href="/en/services/ai-privacy-gdpr/"><span class="dot" aria-hidden="true"></span>AI and the GDPR</a>
+        <a class="orbit-chip chip-2" href="/en/services/claude-chatgpt-gdpr/"><span class="dot" aria-hidden="true"></span>Claude and ChatGPT at work</a>
+        <a class="orbit-chip chip-3" href="/en/services/on-premise-ai/"><span class="dot" aria-hidden="true"></span>On-premise AI</a>
+        <a class="orbit-chip chip-4" href="/en/training/"><span class="dot" aria-hidden="true"></span>Training</a>
       </div>
       </div>
     </section>
@@ -240,7 +241,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">The starting point</div>
-          <h2>The risk is not the model. <span class="grad-text">It is what the model can reach</span>.</h2>
+          <h2>The risk of an agent depends <span class="grad-text">on what it can reach</span>.</h2>
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
@@ -271,6 +272,13 @@
           <div class="fact">
             <span class="f-dot" aria-hidden="true"></span>
             <div>
+              <h4>Products</h4>
+              <p>Titanium Fences, coming soon, controls the connections of AI applications on the Mac and records every decision.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
               <h4>Development</h4>
               <p>Software designed and developed entirely in Europe.</p>
             </div>
@@ -279,8 +287,8 @@
         </div>
         <aside class="research case reveal">
           <div class="kicker">The proof · a public identifier</div>
-          <h3>We asked the hard question <span class="grad-text">in the open</span>.</h3>
-          <p>In 2025 a vulnerability in an AI assistant connected to company documents was given a public identifier, <strong>CVE-2025-32711</strong>: a request hidden inside a document got the assistant to hand over data the author of that document could never have read.</p><p>We wrote it up at length, with the date, the severity scores and the sources at the foot of the page. It is a case anyone can check without coming through us. <a href="/en/insights/autonomous-agents-boundaries/">Read the article</a>.</p><p>It proves one thing, and it is the thing that matters before signing: the reasoning about where an agent's boundary falls has been done, and it is written down.</p>
+          <h3>A real case, <span class="grad-text">analysed in a public article</span>.</h3>
+          <p>In 2025 a vulnerability in an AI assistant connected to company documents was given a public identifier, <strong>CVE-2025-32711</strong>: a request hidden inside a document got the assistant to hand over data the author of that document could never have read.</p><p>We wrote it up at length, with the date, the severity scores and the sources at the foot of the page. It is a case anyone can check without coming through us. <a href="/en/insights/autonomous-agents-boundaries/">Read the article</a>.</p><p>The article shows that the reasoning about where an agent's boundary falls has been done and written down: you can check it before entrusting us with a project.</p>
         </aside>
       </div>
     </section>
@@ -288,7 +296,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">What we build</div>
-          <h2>Four decisions that bound what an agent is able to do.</h2>
+          <h2>The decisions that bound what an agent is able to do.</h2>
           <p class="section-intro">If the data cannot leave the company, that is another chapter: <a href="/en/services/on-premise-ai/">how on-premise AI works</a>. For the people who will use the tools there are the <a href="/en/training/">training courses</a>.</p>
         </div>
 
@@ -309,7 +317,7 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
             <h3>Where the processing happens</h3>
             <p>Where the model runs is a design decision, and it changes who answers for the data the agent reads.</p>
-            <ul><li>Models on your own servers when the data stays in</li><li>Personal data masked in hybrid architectures</li><li><a href="/en/services/on-premise-ai/">On-premise AI</a></li></ul>
+            <ul><li>Models on your own servers when the data stays in</li><li>Personal data masked in hybrid architectures</li><li><a href="/en/services/on-premise-ai/">How on-premise AI works</a></li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M9.5 9l1.8 1.8 3.2-3.4"/><path d="M8.6 13.6 7 21l5-2.5 5 2.5-1.6-7.4"/></svg></div>
@@ -324,7 +332,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">How we work</div>
-          <h2>The boundary first, the model second. Never the other way round.</h2>
+          <h2>The boundary is defined first, and the model is chosen afterwards.</h2>
         </div>
         <div class="pillars">
           <div class="pillar reveal">
@@ -335,17 +343,17 @@
           <div class="pillar reveal">
             <div class="n">02</div>
             <h3>Grant the access</h3>
-            <p>Dedicated credentials and minimum permissions for every system the agent touches.</p>
+            <p>Each system the agent uses gives it dedicated credentials and the minimum permissions it needs.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">03</div>
-            <h3>Try the abuses</h3>
-            <p>Documents and messages built to push the agent off course, before it goes live.</p>
+            <h3>Test attempted abuse</h3>
+            <p>Before going live, the agent is tested with documents and messages built on purpose to throw it off course.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">04</div>
             <h3>Keep the record</h3>
-            <p>A log of the actions, a periodic review and quick revocation when something changes.</p>
+            <p>Every action stays in a log that is reviewed periodically, and access is revoked at once when something changes.</p>
           </div>
         </div>
       </div>
@@ -370,7 +378,7 @@
             <p>Yes. The review lists, for each tool, which data it reaches, which actions it takes on its own and where a person's approval is missing. What comes out is a list of fixes, most serious first, with the work each one takes.</p>
           </details>
           <details class="faq-item reveal">
-            <summary>Is a local model enough to make an agent safe?</summary>
+            <summary>Is a local model sufficient to make an agent safe?</summary>
             <p>No, and the two answer different questions. A local model decides where the data is processed; the boundary decides what the agent may do. An agent running on your own servers can still write into your systems.</p>
           </details>
           <details class="faq-item reveal">
@@ -404,17 +412,17 @@
           <h2>Where to go next</h2>
         </div>
         <div class="related-grid">
-          <a class="related-card reveal" href="/en/services/artificial-intelligence/">
-            <h3>Artificial Intelligence</h3>
-            <p>AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.</p>
+          <a class="related-card reveal" href="/en/services/ai-privacy-gdpr/">
+            <h3>AI and the GDPR</h3>
+            <p>Tools and a method for using artificial intelligence on personal data in line with the GDPR.</p>
+          </a>
+          <a class="related-card reveal" href="/en/services/claude-chatgpt-gdpr/">
+            <h3>Claude and ChatGPT at work</h3>
+            <p>Plans, contracts, place of processing and the data sent: how to use Claude and ChatGPT in line with European rules.</p>
           </a>
           <a class="related-card reveal" href="/en/services/on-premise-ai/">
             <h3>On-premise AI</h3>
             <p>The choice between a local, hybrid or cloud installation starts from your data.</p>
-          </a>
-          <a class="related-card reveal" href="/en/training/">
-            <h3>Training</h3>
-            <p>We run practical four-hour courses on artificial intelligence for companies and professionals.</p>
           </a>
         </div>
       </div>
@@ -439,13 +447,17 @@
             <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
             G&amp;G Technologies
           </a>
-          <p>We design and build technology: medical wearables, robotics and artificial intelligence. Podz.AI is built on our DigiSense® framework.</p>
+          <p>We design tools for using artificial intelligence in line with European rules, and custom technology: medical wearables and robotics. Podz.AI is built on our DigiSense® framework.</p>
         </div>
 
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
             <li><a href="/en/services/">All services</a></li>
+            <li><a href="/en/services/ai-privacy-gdpr/">AI and the GDPR</a></li>
+            <li><a href="/en/services/ai-act/">AI Act and Digital Omnibus</a></li>
+            <li><a href="/en/services/claude-chatgpt-gdpr/">Claude and ChatGPT at work</a></li>
+            <li><a href="/en/services/sovereign-ai/">Sovereign and European AI</a></li>
             <li><a href="/en/services/medical-wearables/">Medical wearables</a></li>
             <li><a href="/en/services/robotics-automation/">Robotics &amp; Automation</a></li>
             <li><a href="/en/services/artificial-intelligence/">Artificial Intelligence</a></li>

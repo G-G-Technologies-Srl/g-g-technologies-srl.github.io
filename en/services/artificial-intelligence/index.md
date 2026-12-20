@@ -7,11 +7,11 @@ canonical: https://ggtechnologies.sm/en/services/artificial-intelligence/
 translation: https://ggtechnologies.sm/servizi/intelligenza-artificiale/index.md
 ---
 
-# AI applied to real work, not to demos.
+# AI agent consulting and development for everyday work.
 
 *Artificial Intelligence*
 
-Agents that read your documents and query your systems. AI does the heavy lifting, the decision stays with whoever answers for it.
+We design agents that read your documents and query your systems, in line with the GDPR and the AI Act. The decision stays with whoever answers for it.
 
 - [Talk to us](mailto:info@ggtechnologies.sm?subject=Information%20request)
 
@@ -23,11 +23,13 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Where we start*
 
-## Demos always work. Projects stall afterwards.
+## An AI project is tested on your real data.
 
-The model in the demo works on clean data. Yours is incomplete, badly written and scattered across five different systems: that is where the project stalls.
+A demonstration runs on data prepared for the occasion. Real data is incomplete, uneven and spread across several systems, and that is the data a project has to work on.
 
-So consulting starts from the process: where time is lost, where mistakes happen, where a piece of data already exists but nobody reads it. Then we build agents that do one defined job, integrate language models (LLMs) into the systems you already run and — when the data is confidential — keep it inside the company.
+This is why consulting starts from the process: where time is lost, where errors arise, which data already exists without being used. Then we build agents devoted to one defined task and integrate language models (LLMs) into the systems you already run.
+
+When the data is personal or confidential, we process it on your premises or mask it before the cloud, and we document the choices as the GDPR and the AI Act require. The details are on the pages on [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/) and on [sovereign AI](https://ggtechnologies.sm/en/services/sovereign-ai/).
 
 #### DigiSense®
 
@@ -35,7 +37,7 @@ The [registered framework](https://ggtechnologies.sm/en/digisense/) we build eve
 
 #### Podz.AI
 
-Our own product: [download it and try it for thirty days](https://ggtechnologies.sm/en/podz-ai/). The quickest way to see how we work.
+Our own product: [download it and try it for thirty days](https://ggtechnologies.sm/en/podz-ai/). It is the quickest way to see how we work.
 
 #### European software
 
@@ -43,19 +45,19 @@ Designed and developed in Europe: what matters is the jurisdiction your data ans
 
 *The proof · the reasoning, written down*
 
-### On agents, the hard question we have already asked ourselves.
+### The main risk of an agent, analysed in a public article.
 
 An AI agent cannot tell the data it reads from the instructions it receives: to it they are the same text. That is what makes connecting an assistant to the mailbox or the business system an architecture decision rather than a setting.
 
 We have written it up at length, resting the argument on a vulnerability with a public identifier — **CVE-2025-32711** — that anybody can go and read for themselves, with its date and its severity ratings. It is a documented case, and the article lists its sources at the foot of the page.
 
-It proves one thing only, and it is the thing that matters before you sign: the reasoning has been done, and it is public. You can check it yourself instead of taking our word for it. [Read the article](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/).
+The article shows that the reasoning has been done and is public: you can check it yourself before entrusting us with a project. [Read the article](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/).
 
 And the author can be checked the same way: he completed the European [EITCA/AI](https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&t=gp35PH6xztHR9qRw) programme in artificial intelligence and maintains a free public manual on an AI assistant, [*Claude: la guida completa*](https://angelogeminiani.github.io/claude-la-guida-completa/), in Italian.
 
 *What we build*
 
-## Four ways AI enters a company starting from what is already there.
+## How AI enters a company, starting from the systems already in place.
 
 If documents cannot leave the company, that is a separate story: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are our [training courses](https://ggtechnologies.sm/en/training/).
 
@@ -63,13 +65,13 @@ If documents cannot leave the company, that is a separate story: [how on-premise
 
 Assistants built around one precise task, with access to company data and tools.
 
-- One defined task, not a generic chatbot
+- One defined, measurable task
 - Controlled access to company data
 - Verifiable answers, with sources
 
 ### The person who validates
 
-AI reads, proposes, prepares. Whoever answers for the decision checks it and signs it off: we design it that way from the start, we do not bolt it on at the end.
+AI reads, proposes and prepares. Whoever answers for the decision checks and signs it off, and the system is designed that way from the start.
 
 - Every proposal comes with the sources to check
 - The person deciding sees what they are deciding on
@@ -85,15 +87,15 @@ Extraction and reading of data that does not sit in a table: documents, logs, ar
 
 ### Integration into existing processes
 
-AI plugs into the ERP and the flows you already run, and they stay as they are.
+AI connects to the ERP and the workflows you already run, which stay as they are.
 
-- Plugs into your ERP and the systems you already run
+- Connects to your ERP and the systems you already run
 - Automating repetitive steps
 - The data stays where it is
 
 *How we work*
 
-## First we understand the process, then we choose the technology.
+## We start from the process, and the technology is chosen afterwards.
 
 01
 
@@ -103,21 +105,21 @@ Which task you would like to delegate, and how it is done by hand today.
 
 02
 
-### Decide where it runs
+### Decide where the model runs
 
-Which model, where it runs, what data it sees. The choice changes a lot when data is confidential.
+Which model to use, where it runs and which data it sees. The choice changes a great deal when the data is personal or confidential.
 
 03
 
 ### Build and test
 
-Development, integration into systems in use, and testing with the people who will use it.
+The tool is developed, integrated into the systems in use and tested with the people who will use it.
 
 04
 
 ### Measure
 
-Measuring against the indicator agreed at the start, then correcting.
+The result is measured against the indicator agreed at the start, deviations are corrected and the tool evolves over time.
 
 *FAQ*
 
@@ -129,11 +131,15 @@ No — it almost never is. Cleaning it up is part of the job: the data sits in d
 
 ### Do my documents end up in a third-party model?
 
-Only if you choose to. We build architectures where models run on your own server and the documents stay there. When cloud power is needed, personal data can be masked before it is sent.
+Only if you choose to. We build architectures in which the models run on your own servers and the documents stay there. When a cloud model is needed, such as Claude or OpenAI's models, personal data is replaced with placeholders before it is sent. The alternatives are described on the page on [sovereign AI](https://ggtechnologies.sm/en/services/sovereign-ai/).
 
 ### What is the difference between an AI agent and a chatbot?
 
 A chatbot answers. An agent performs a task: it reads a document, queries a system, produces a verifiable result. The practical difference is that an agent's outcome can be measured.
+
+### Does an AI agent fall under the AI Act?
+
+It depends on the use. For most business agents, the AI literacy duty and, where they apply, the transparency obligations are what count. If the agent works in areas such as recruitment or credit scoring, the obligations for high-risk systems apply from 2 December 2027. The classification is made at the start of the project.
 
 ### What proof can I check before talking to you?
 
@@ -161,6 +167,10 @@ Why a plant manual goes wrong in a single line, and how to assemble one that hol
 
 ## Where to go next
 
+### [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/)
+
+Tools and a method for using artificial intelligence on personal data in line with the GDPR.
+
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
 The choice between a local, hybrid or cloud installation starts from your data.
@@ -168,10 +178,6 @@ The choice between a local, hybrid or cloud installation starts from your data.
 ### [Podz.AI](https://ggtechnologies.sm/en/podz-ai/)
 
 It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.
-
-### [Robotics & Automation](https://ggtechnologies.sm/en/services/robotics-automation/)
-
-We automate work at the machine, connect it to your business software and measure downtime and scrap.
 
 ## Is there a task you would like to delegate to AI?
 

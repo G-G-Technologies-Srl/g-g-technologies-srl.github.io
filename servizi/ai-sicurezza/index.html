@@ -46,7 +46,7 @@
       document.documentElement.classList.add('js');
     })();
   </script>
-  <link rel="stylesheet" href="../../assets/site.css?v=031.eb1439d2">
+  <link rel="stylesheet" href="../../assets/site.css?v=032.f56d6ffa">
   <script type="application/ld+json">
 [
   {
@@ -130,7 +130,7 @@
       },
       {
         "@type": "Question",
-        "name": "Un modello in locale basta a mettere in sicurezza un agente?",
+        "name": "Un modello in locale è sufficiente a mettere in sicurezza un agente?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "No, e le due cose rispondono a domande diverse. Il modello in locale decide dove vengono elaborati i dati; il perimetro decide che cosa l'agente può fare. Un agente che gira sui vostri server può comunque scrivere nei vostri sistemi."
@@ -230,9 +230,10 @@
         <a class="orbit-core" href="/" aria-label="Vai alla home">
           <span><strong>G&amp;G</strong><br><small>Technologies</small></span>
         </a>
-        <a class="orbit-chip chip-1" href="/servizi/intelligenza-artificiale/"><span class="dot" aria-hidden="true"></span>Intelligenza Artificiale</a>
-        <a class="orbit-chip chip-2" href="/servizi/ai-on-premise/"><span class="dot" aria-hidden="true"></span>AI on-premise</a>
-        <a class="orbit-chip chip-3" href="/formazione/"><span class="dot" aria-hidden="true"></span>Formazione</a>
+        <a class="orbit-chip chip-1" href="/servizi/ai-privacy-gdpr/"><span class="dot" aria-hidden="true"></span>AI e GDPR</a>
+        <a class="orbit-chip chip-2" href="/servizi/claude-chatgpt-gdpr/"><span class="dot" aria-hidden="true"></span>Claude e ChatGPT in azienda</a>
+        <a class="orbit-chip chip-3" href="/servizi/ai-on-premise/"><span class="dot" aria-hidden="true"></span>AI on-premise</a>
+        <a class="orbit-chip chip-4" href="/formazione/"><span class="dot" aria-hidden="true"></span>Formazione</a>
       </div>
       </div>
     </section>
@@ -240,7 +241,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">Il punto di partenza</div>
-          <h2>Il rischio non è il modello. <span class="grad-text">È quello che può toccare</span>.</h2>
+          <h2>Il rischio di un agente dipende <span class="grad-text">da ciò che può raggiungere</span>.</h2>
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
@@ -271,6 +272,13 @@
           <div class="fact">
             <span class="f-dot" aria-hidden="true"></span>
             <div>
+              <h4>Prodotti</h4>
+              <p>Titanium Fences, in arrivo, controlla le connessioni delle applicazioni AI sul Mac e registra ogni decisione.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
               <h4>Sviluppo</h4>
               <p>Software progettato e sviluppato interamente in Europa.</p>
             </div>
@@ -279,8 +287,8 @@
         </div>
         <aside class="research case reveal">
           <div class="kicker">La prova · un identificatore pubblico</div>
-          <h3>La domanda difficile <span class="grad-text">ce la siamo fatta in pubblico</span>.</h3>
-          <p>Nel 2025 una vulnerabilità di un assistente AI collegato ai documenti aziendali ha ricevuto un identificatore pubblico, <strong>CVE-2025-32711</strong>: una richiesta nascosta dentro un documento otteneva dall'assistente dati che l'autore del documento non avrebbe mai potuto leggere.</p><p>Ne abbiamo scritto per esteso, con la data, le valutazioni di gravità e le fonti in fondo alla pagina. È un caso che si controlla da fuori, senza passare da noi. <a href="/insights/agenti-autonomi-perimetro/">Leggete l'articolo</a>.</p><p>Prova una cosa sola, ed è quella che conta prima di firmare: il ragionamento su dove passa il confine di un agente è stato fatto, ed è scritto.</p>
+          <h3>Un caso reale, <span class="grad-text">analizzato in un articolo pubblico</span>.</h3>
+          <p>Nel 2025 una vulnerabilità di un assistente AI collegato ai documenti aziendali ha ricevuto un identificatore pubblico, <strong>CVE-2025-32711</strong>: una richiesta nascosta dentro un documento otteneva dall'assistente dati che l'autore del documento non avrebbe mai potuto leggere.</p><p>Ne abbiamo scritto per esteso, con la data, le valutazioni di gravità e le fonti in fondo alla pagina. È un caso che si controlla da fuori, senza passare da noi. <a href="/insights/agenti-autonomi-perimetro/">Leggete l'articolo</a>.</p><p>L'articolo dimostra che il ragionamento su dove passa il confine di un agente è stato fatto ed è scritto: potete verificarlo prima di affidarci un progetto.</p>
         </aside>
       </div>
     </section>
@@ -288,7 +296,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">Cosa costruiamo</div>
-          <h2>Quattro decisioni che delimitano quello che un agente può fare.</h2>
+          <h2>Le decisioni che delimitano quello che un agente può fare.</h2>
           <p class="section-intro">Se i dati non possono uscire dall'azienda, il capitolo è un altro: <a href="/servizi/ai-on-premise/">come funziona l'AI on-premise</a>. Per chi userà gli strumenti ci sono i <a href="/formazione/">corsi di formazione</a>.</p>
         </div>
 
@@ -309,7 +317,7 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
             <h3>Il luogo dell'elaborazione</h3>
             <p>Dove gira il modello è una decisione di progetto, e cambia chi risponde dei dati che l'agente legge.</p>
-            <ul><li>Modelli sui vostri server quando i dati restano dentro</li><li>Mascheramento dei dati personali nelle architetture ibride</li><li><a href="/servizi/ai-on-premise/">L'AI on-premise</a></li></ul>
+            <ul><li>Modelli sui vostri server quando i dati restano dentro</li><li>Mascheramento dei dati personali nelle architetture ibride</li><li><a href="/servizi/ai-on-premise/">Come funziona l'AI on-premise</a></li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M9.5 9l1.8 1.8 3.2-3.4"/><path d="M8.6 13.6 7 21l5-2.5 5 2.5-1.6-7.4"/></svg></div>
@@ -324,7 +332,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">Come lavoriamo</div>
-          <h2>Prima il perimetro, poi il modello. Mai il contrario.</h2>
+          <h2>Si definisce prima il perimetro, e il modello si sceglie dopo.</h2>
         </div>
         <div class="pillars">
           <div class="pillar reveal">
@@ -335,17 +343,17 @@
           <div class="pillar reveal">
             <div class="n">02</div>
             <h3>Assegnare gli accessi</h3>
-            <p>Credenziali dedicate e permessi minimi per ogni sistema che l'agente tocca.</p>
+            <p>Ogni sistema che l'agente usa gli assegna credenziali dedicate e i permessi minimi necessari.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">03</div>
-            <h3>Provare gli abusi</h3>
-            <p>Documenti e messaggi costruiti apposta per far deviare l'agente, prima della messa in esercizio.</p>
+            <h3>Provare i tentativi di abuso</h3>
+            <p>Prima della messa in esercizio, l'agente si prova con documenti e messaggi costruiti apposta per farlo deviare.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">04</div>
             <h3>Tenere la traccia</h3>
-            <p>Registro delle azioni, revisione periodica e revoca rapida quando cambia qualcosa.</p>
+            <p>Ogni azione resta in un registro, che si rivede periodicamente, e gli accessi si revocano subito quando cambia qualcosa.</p>
           </div>
         </div>
       </div>
@@ -370,7 +378,7 @@
             <p>Sì. La revisione elenca, per ogni strumento, quali dati raggiunge, quali azioni compie da solo e dove manca l'approvazione di una persona. Quello che ne esce è un elenco di correzioni in ordine di gravità, con il lavoro che ciascuna richiede.</p>
           </details>
           <details class="faq-item reveal">
-            <summary>Un modello in locale basta a mettere in sicurezza un agente?</summary>
+            <summary>Un modello in locale è sufficiente a mettere in sicurezza un agente?</summary>
             <p>No, e le due cose rispondono a domande diverse. Il modello in locale decide dove vengono elaborati i dati; il perimetro decide che cosa l'agente può fare. Un agente che gira sui vostri server può comunque scrivere nei vostri sistemi.</p>
           </details>
           <details class="faq-item reveal">
@@ -404,17 +412,17 @@
           <h2>Per approfondire</h2>
         </div>
         <div class="related-grid">
-          <a class="related-card reveal" href="/servizi/intelligenza-artificiale/">
-            <h3>Intelligenza Artificiale</h3>
-            <p>Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.</p>
+          <a class="related-card reveal" href="/servizi/ai-privacy-gdpr/">
+            <h3>AI e GDPR</h3>
+            <p>Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.</p>
+          </a>
+          <a class="related-card reveal" href="/servizi/claude-chatgpt-gdpr/">
+            <h3>Claude e ChatGPT in azienda</h3>
+            <p>Piani, contratti, luogo del trattamento e dati inviati: come si usano Claude e ChatGPT nel rispetto delle norme europee.</p>
           </a>
           <a class="related-card reveal" href="/servizi/ai-on-premise/">
             <h3>AI on-premise</h3>
             <p>La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.</p>
-          </a>
-          <a class="related-card reveal" href="/formazione/">
-            <h3>Formazione</h3>
-            <p>Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.</p>
           </a>
         </div>
       </div>
@@ -439,13 +447,17 @@
             <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
             G&amp;G Technologies
           </a>
-          <p>Progettiamo e realizziamo tecnologia: wearable medicali, robotica e intelligenza artificiale. Sul nostro framework DigiSense® nasce Podz.AI.</p>
+          <p>Progettiamo strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee, e tecnologia su misura: wearable medicali e robotica. Sul nostro framework DigiSense® nasce Podz.AI.</p>
         </div>
 
         <div class="footer-col">
           <h4>Servizi</h4>
           <ul>
             <li><a href="/servizi/">Tutti i servizi</a></li>
+            <li><a href="/servizi/ai-privacy-gdpr/">AI e GDPR</a></li>
+            <li><a href="/servizi/ai-act/">AI Act e Digital Omnibus</a></li>
+            <li><a href="/servizi/claude-chatgpt-gdpr/">Claude e ChatGPT in azienda</a></li>
+            <li><a href="/servizi/ia-sovrana/">IA sovrana ed europea</a></li>
             <li><a href="/servizi/wearable-medicale/">Wearable medicali</a></li>
             <li><a href="/servizi/robotica-automazione/">Robotica &amp; Automazione</a></li>
             <li><a href="/servizi/intelligenza-artificiale/">Intelligenza Artificiale</a></li>

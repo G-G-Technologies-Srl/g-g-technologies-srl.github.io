@@ -19,16 +19,16 @@ translation: https://ggtechnologies.sm/prodotti/index.md
 
 ### Podz.AI
 
-Podz.AI installs a team of AI agents on your computer that research, write documents and analyse data, including through workflows that run unattended. The AI engine, the model in technical terms, can be local or come from a cloud provider, as you choose. Towards the cloud, data protection recognises and masks personal data before it is sent. A 30-day free trial starts on first launch.
+Podz.AI installs a team of AI agents on your computer that research, write documents and analyse data, including through workflows that run unattended. The AI engine, the model in technical terms, can be local, European or come from a cloud provider such as Anthropic or OpenAI. Towards the cloud, data protection recognises and masks personal data before it is sent. A 30-day free trial starts on first launch.
 
 Licensed · Windows · macOS · Linux
 
 - [Podz.AI details](https://ggtechnologies.sm/en/podz-ai/)
 - [Download Podz.AI](https://ggtechnologies.sm/digisense-releases/download.html)
 
-*Utilities for the computer*
+*Titanium suite*
 
-## Titanium, the G&G suite of desktop applications.
+## Titanium, the desktop suite for using AI with your data under control.
 
 *Titanium suite*
 
@@ -49,6 +49,28 @@ Titanium Profiles lets you keep several Claude Desktop accounts open side by sid
 Free · macOS · Windows
 
 - [Titanium Profiles details ↗](https://ggtechnologies.sm/gg-releases/titanium-profiles/)
+
+*Coming to the Titanium suite*
+
+*Titanium suite*
+
+### Titanium Fences
+
+Titanium Fences controls the connections of AI applications on the Mac: it allows only authorised destinations, blocks the others and records every decision. Before a document or a chat reaches a remote model, it replaces sensitive and confidential data with placeholders. An observation mode shows what would be blocked before a rule is applied.
+
+Coming soon · Licensed · macOS
+
+- [Titanium Fences details ↗](https://ggtechnologies.sm/gg-releases/titanium-fences/)
+
+*Titanium suite*
+
+### Titanium AI
+
+Titanium AI runs language models locally on Macs with Apple silicon. It is built around unified memory, so that the Mac can run larger models and longer conversations, and it offers an OpenAI-compatible API: existing tools connect to it as they are.
+
+Coming soon · Licensed · macOS
+
+- [Titanium AI details ↗](https://ggtechnologies.sm/gg-releases/titanium-ai/)
 - [Titanium download page ↗](https://ggtechnologies.sm/gg-releases/)
 
 *Business tools*

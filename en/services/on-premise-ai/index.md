@@ -11,7 +11,7 @@ translation: https://ggtechnologies.sm/servizi/ai-on-premise/index.md
 
 *On-premise AI*
 
-Models that run on your machine or on your server. The documents stay where they already are, and the person deciding stays the person who decided before.
+Models that run on your own computer or server. The documents stay within your infrastructure, and decisions stay with the people who answer for them.
 
 - [Talk to us](mailto:info@ggtechnologies.sm?subject=Information%20request)
 
@@ -27,7 +27,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Many companies stop short of AI for one reason: the data they would need to use it on is exactly the data that cannot leave. Medical records, contracts, designs, customer and supplier data.
 
-The fix is less exotic than it sounds: the model runs inside your own infrastructure and the documents never leave it. It is the principle Podz.AI is built on, and the same one we apply in tailored projects.
+The answer is a model that runs inside your own infrastructure, which the documents do not leave. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.
 
 #### Based in
 
@@ -37,13 +37,13 @@ Via Marino Moretti 23, 47899 Serravalle, Republic of San Marino.
 
 Software designed and developed entirely in Europe.
 
-#### Product
+#### Products
 
-Podz.AI, the personal AI workstation, built on the DigiSense® framework.
+Podz.AI, the AI workstation; Titanium AI, coming soon, for running models locally on Macs with Apple silicon.
 
 *The proof · Podz.AI*
 
-### This page describes a method. You can download it.
+### The method described on this page is a program you can try.
 
 Everything written above — the model running inside your own infrastructure, the documents that never leave it, personal data masked when the cloud is needed — is already inside a program you can install today.
 
@@ -53,7 +53,7 @@ The [release history](https://github.com/G-G-Technologies-Srl/digisense-releases
 
 *How it works in practice*
 
-## Three configurations, depending on where the data must stay and how much power is needed.
+## The configuration depends on where the data must stay and how much power is needed.
 
 ### Fully local
 
@@ -63,7 +63,7 @@ Models and data on the same machine or server. Processing works with the network
 - Open, self-hosted models, keys kept in-house
 - The limit is the GPU you have available
 
-### Hybrid with anonymisation
+### Hybrid architecture with anonymisation
 
 The processing stays on-premise. When cloud power is needed, personal data is masked before it is sent and restored in the answer.
 
@@ -99,13 +99,13 @@ Where the model runs, what it sees and what it must never see. This is where the
 
 ### Install on-premise
 
-Installation inside your own infrastructure, integration and testing with the people who will use it.
+The system is installed in your infrastructure, integrated with the systems in use and tested with the people who will use it.
 
 04
 
 ### Maintain
 
-Maintenance, model updates and evolution over time.
+The system is maintained, the models are updated and the architecture evolves with your needs.
 
 *FAQ*
 
@@ -117,7 +117,7 @@ Yes. The model runs on your own servers, on site or in a data centre you choose,
 
 ### What machine does it take to run AI on-premise?
 
-It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple Silicon or a PC with a dedicated GPU. For continuous business use, a server with a GPU. Exact sizing we do together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.
+It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.
 
 ### Is local AI less capable than cloud AI?
 
@@ -149,17 +149,17 @@ To an AI agent, the content it reads and the instructions it receives are the sa
 
 ## Where to go next
 
-### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
+### [Sovereign and European AI](https://ggtechnologies.sm/en/services/sovereign-ai/)
 
-AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
+Models run on your premises, European providers or non-EU providers with the data masked, chosen task by task.
+
+### [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/)
+
+Tools and a method for using artificial intelligence on personal data in line with the GDPR.
 
 ### [Podz.AI](https://ggtechnologies.sm/en/podz-ai/)
 
 It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.
-
-### [DigiSense®](https://ggtechnologies.sm/en/digisense/)
-
-Every project we build with AI, sensors and robots rests on this registered framework.
 
 ## Do you have data that cannot leave and work AI could do?
 

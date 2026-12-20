@@ -46,7 +46,7 @@
       document.documentElement.classList.add('js');
     })();
   </script>
-  <link rel="stylesheet" href="../../../assets/site.css?v=031.eb1439d2">
+  <link rel="stylesheet" href="../../../assets/site.css?v=032.f56d6ffa">
   <script type="application/ld+json">
 [
   {
@@ -117,7 +117,7 @@
         "name": "Do my documents end up in a third-party model?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only if you choose to. We build architectures where models run on your own server and the documents stay there. When cloud power is needed, personal data can be masked before it is sent."
+          "text": "Only if you choose to. We build architectures in which the models run on your own servers and the documents stay there. When a cloud model is needed, such as Claude or OpenAI's models, personal data is replaced with placeholders before it is sent. The alternatives are described on the page on sovereign AI."
         }
       },
       {
@@ -126,6 +126,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "A chatbot answers. An agent performs a task: it reads a document, queries a system, produces a verifiable result. The practical difference is that an agent's outcome can be measured."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does an AI agent fall under the AI Act?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the use. For most business agents, the AI literacy duty and, where they apply, the transparency obligations are what count. If the agent works in areas such as recruitment or credit scoring, the obligations for high-risk systems apply from 2 December 2027. The classification is made at the start of the project."
         }
       },
       {
@@ -204,8 +212,8 @@
         <div>
           <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/services/">Services</a></li><li aria-current="page">Artificial Intelligence</li></ol></nav>
           <div class="kicker">Artificial Intelligence</div>
-          <h1>AI applied to <span class="grad-text">real work</span>, not to demos.</h1>
-          <p class="hero-sub">Agents that read your documents and query your systems. AI does the heavy lifting, the decision stays with whoever answers for it.</p>
+          <h1>AI agent consulting and development <span class="grad-text">for everyday work</span>.</h1>
+          <p class="hero-sub">We design agents that read your documents and query your systems, in line with the GDPR and the AI Act. The decision stays with whoever answers for it.</p>
           <div class="hero-ctas"><a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Information%20request">Talk to us</a></div>
           <p class="hero-note">Or write to us: <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></p>
           <div class="hero-stats">
@@ -230,9 +238,9 @@
         <a class="orbit-core" href="/" aria-label="Go to the home page">
           <span><strong>G&amp;G</strong><br><small>Technologies</small></span>
         </a>
-        <a class="orbit-chip chip-1" href="/en/services/on-premise-ai/"><span class="dot" aria-hidden="true"></span>On-premise AI</a>
-        <a class="orbit-chip chip-2" href="/en/podz-ai/"><span class="dot" aria-hidden="true"></span>Podz.AI</a>
-        <a class="orbit-chip chip-3" href="/en/services/robotics-automation/"><span class="dot" aria-hidden="true"></span>Robotics &amp; Automation</a>
+        <a class="orbit-chip chip-1" href="/en/services/ai-privacy-gdpr/"><span class="dot" aria-hidden="true"></span>AI and the GDPR</a>
+        <a class="orbit-chip chip-2" href="/en/services/on-premise-ai/"><span class="dot" aria-hidden="true"></span>On-premise AI</a>
+        <a class="orbit-chip chip-3" href="/en/podz-ai/"><span class="dot" aria-hidden="true"></span>Podz.AI</a>
         <a class="orbit-chip chip-4" href="/en/training/"><span class="dot" aria-hidden="true"></span>Training</a>
       </div>
       </div>
@@ -241,11 +249,11 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">Where we start</div>
-          <h2>Demos always work. Projects <span class="grad-text">stall afterwards</span>.</h2>
+          <h2>An AI project is tested <span class="grad-text">on your real data</span>.</h2>
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
-            <p>The model in the demo works on clean data. Yours is incomplete, badly written and scattered across five different systems: that is where the project stalls.</p><p>So consulting starts from the process: where time is lost, where mistakes happen, where a piece of data already exists but nobody reads it. Then we build agents that do one defined job, integrate language models (LLMs) into the systems you already run and — when the data is confidential — keep it inside the company.</p>
+            <p>A demonstration runs on data prepared for the occasion. Real data is incomplete, uneven and spread across several systems, and that is the data a project has to work on.</p><p>This is why consulting starts from the process: where time is lost, where errors arise, which data already exists without being used. Then we build agents devoted to one defined task and integrate language models (LLMs) into the systems you already run.</p><p>When the data is personal or confidential, we process it on your premises or mask it before the cloud, and we document the choices as the GDPR and the AI Act require. The details are on the pages on <a href="/en/services/ai-privacy-gdpr/">AI and the GDPR</a> and on <a href="/en/services/sovereign-ai/">sovereign AI</a>.</p>
           </div>
         <div class="about-facts page-facts reveal">
           <div class="fact">
@@ -259,7 +267,7 @@
             <span class="f-dot" aria-hidden="true"></span>
             <div>
               <h4>Podz.AI</h4>
-              <p>Our own product: <a href="/en/podz-ai/">download it and try it for thirty days</a>. The quickest way to see how we work.</p>
+              <p>Our own product: <a href="/en/podz-ai/">download it and try it for thirty days</a>. It is the quickest way to see how we work.</p>
             </div>
           </div>
           <div class="fact">
@@ -273,8 +281,8 @@
         </div>
         <aside class="research case reveal">
           <div class="kicker">The proof · the reasoning, written down</div>
-          <h3>On agents, the hard question <span class="grad-text">we have already asked ourselves</span>.</h3>
-          <p>An AI agent cannot tell the data it reads from the instructions it receives: to it they are the same text. That is what makes connecting an assistant to the mailbox or the business system an architecture decision rather than a setting.</p><p>We have written it up at length, resting the argument on a vulnerability with a public identifier — <strong>CVE-2025-32711</strong> — that anybody can go and read for themselves, with its date and its severity ratings. It is a documented case, and the article lists its sources at the foot of the page.</p><p>It proves one thing only, and it is the thing that matters before you sign: the reasoning has been done, and it is public. You can check it yourself instead of taking our word for it. <a href="/en/insights/autonomous-agents-boundaries/">Read the article</a>.</p><p>And the author can be checked the same way: he completed the European <a href="https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&amp;t=gp35PH6xztHR9qRw" rel="noopener">EITCA/AI</a> programme in artificial intelligence and maintains a free public manual on an AI assistant, <a href="https://angelogeminiani.github.io/claude-la-guida-completa/" rel="noopener"><em>Claude: la guida completa</em></a>, in Italian.</p>
+          <h3>The main risk of an agent, <span class="grad-text">analysed in a public article</span>.</h3>
+          <p>An AI agent cannot tell the data it reads from the instructions it receives: to it they are the same text. That is what makes connecting an assistant to the mailbox or the business system an architecture decision rather than a setting.</p><p>We have written it up at length, resting the argument on a vulnerability with a public identifier — <strong>CVE-2025-32711</strong> — that anybody can go and read for themselves, with its date and its severity ratings. It is a documented case, and the article lists its sources at the foot of the page.</p><p>The article shows that the reasoning has been done and is public: you can check it yourself before entrusting us with a project. <a href="/en/insights/autonomous-agents-boundaries/">Read the article</a>.</p><p>And the author can be checked the same way: he completed the European <a href="https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&amp;t=gp35PH6xztHR9qRw" rel="noopener">EITCA/AI</a> programme in artificial intelligence and maintains a free public manual on an AI assistant, <a href="https://angelogeminiani.github.io/claude-la-guida-completa/" rel="noopener"><em>Claude: la guida completa</em></a>, in Italian.</p>
         </aside>
       </div>
     </section>
@@ -282,7 +290,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">What we build</div>
-          <h2>Four ways AI enters a company starting from what is already there.</h2>
+          <h2>How AI enters a company, starting from the systems already in place.</h2>
           <p class="section-intro">If documents cannot leave the company, that is a separate story: <a href="/en/services/on-premise-ai/">how on-premise AI works</a>. For the people who will use the tools there are our <a href="/en/training/">training courses</a>.</p>
         </div>
 
@@ -291,12 +299,12 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg></div>
             <h3>Agents built for one defined job</h3>
             <p>Assistants built around one precise task, with access to company data and tools.</p>
-            <ul><li>One defined task, not a generic chatbot</li><li>Controlled access to company data</li><li>Verifiable answers, with sources</li></ul>
+            <ul><li>One defined, measurable task</li><li>Controlled access to company data</li><li>Verifiable answers, with sources</li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8.3-7.5 9.5-4.4-1.2-7.5-5.1-7.5-9.5V6Z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg></div>
             <h3>The person who validates</h3>
-            <p>AI reads, proposes, prepares. Whoever answers for the decision checks it and signs it off: we design it that way from the start, we do not bolt it on at the end.</p>
+            <p>AI reads, proposes and prepares. Whoever answers for the decision checks and signs it off, and the system is designed that way from the start.</p>
             <ul><li>Every proposal comes with the sources to check</li><li>The person deciding sees what they are deciding on</li><li>One agreed indicator, set before we start and measured after</li></ul>
           </article>
           <article class="card reveal">
@@ -308,8 +316,8 @@
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-6 6 6 6 0 0 1-6-6Z"/><path d="M12 17v4"/></svg></div>
             <h3>Integration into existing processes</h3>
-            <p>AI plugs into the ERP and the flows you already run, and they stay as they are.</p>
-            <ul><li>Plugs into your ERP and the systems you already run</li><li>Automating repetitive steps</li><li>The data stays where it is</li></ul>
+            <p>AI connects to the ERP and the workflows you already run, which stay as they are.</p>
+            <ul><li>Connects to your ERP and the systems you already run</li><li>Automating repetitive steps</li><li>The data stays where it is</li></ul>
           </article>
         </div>
       </div>
@@ -318,7 +326,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">How we work</div>
-          <h2>First we understand the process, then we choose the technology.</h2>
+          <h2>We start from the process, and the technology is chosen afterwards.</h2>
         </div>
         <div class="pillars">
           <div class="pillar reveal">
@@ -328,18 +336,18 @@
           </div>
           <div class="pillar reveal">
             <div class="n">02</div>
-            <h3>Decide where it runs</h3>
-            <p>Which model, where it runs, what data it sees. The choice changes a lot when data is confidential.</p>
+            <h3>Decide where the model runs</h3>
+            <p>Which model to use, where it runs and which data it sees. The choice changes a great deal when the data is personal or confidential.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">03</div>
             <h3>Build and test</h3>
-            <p>Development, integration into systems in use, and testing with the people who will use it.</p>
+            <p>The tool is developed, integrated into the systems in use and tested with the people who will use it.</p>
           </div>
           <div class="pillar reveal">
             <div class="n">04</div>
             <h3>Measure</h3>
-            <p>Measuring against the indicator agreed at the start, then correcting.</p>
+            <p>The result is measured against the indicator agreed at the start, deviations are corrected and the tool evolves over time.</p>
           </div>
         </div>
       </div>
@@ -357,11 +365,15 @@
           </details>
           <details class="faq-item reveal">
             <summary>Do my documents end up in a third-party model?</summary>
-            <p>Only if you choose to. We build architectures where models run on your own server and the documents stay there. When cloud power is needed, personal data can be masked before it is sent.</p>
+            <p>Only if you choose to. We build architectures in which the models run on your own servers and the documents stay there. When a cloud model is needed, such as Claude or OpenAI's models, personal data is replaced with placeholders before it is sent. The alternatives are described on the page on <a href="/en/services/sovereign-ai/">sovereign AI</a>.</p>
           </details>
           <details class="faq-item reveal">
             <summary>What is the difference between an AI agent and a chatbot?</summary>
             <p>A chatbot answers. An agent performs a task: it reads a document, queries a system, produces a verifiable result. The practical difference is that an agent's outcome can be measured.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Does an AI agent fall under the AI Act?</summary>
+            <p>It depends on the use. For most business agents, the AI literacy duty and, where they apply, the transparency obligations are what count. If the agent works in areas such as recruitment or credit scoring, the obligations for high-risk systems apply from 2 December 2027. The classification is made at the start of the project.</p>
           </details>
           <details class="faq-item reveal">
             <summary>What proof can I check before talking to you?</summary>
@@ -402,6 +414,10 @@
           <h2>Where to go next</h2>
         </div>
         <div class="related-grid">
+          <a class="related-card reveal" href="/en/services/ai-privacy-gdpr/">
+            <h3>AI and the GDPR</h3>
+            <p>Tools and a method for using artificial intelligence on personal data in line with the GDPR.</p>
+          </a>
           <a class="related-card reveal" href="/en/services/on-premise-ai/">
             <h3>On-premise AI</h3>
             <p>The choice between a local, hybrid or cloud installation starts from your data.</p>
@@ -409,10 +425,6 @@
           <a class="related-card reveal" href="/en/podz-ai/">
             <h3>Podz.AI</h3>
             <p>It installs on your computer and puts AI agents to work on your documents. The free trial lasts 30 days.</p>
-          </a>
-          <a class="related-card reveal" href="/en/services/robotics-automation/">
-            <h3>Robotics &amp; Automation</h3>
-            <p>We automate work at the machine, connect it to your business software and measure downtime and scrap.</p>
           </a>
         </div>
       </div>
@@ -437,13 +449,17 @@
             <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
             G&amp;G Technologies
           </a>
-          <p>We design and build technology: medical wearables, robotics and artificial intelligence. Podz.AI is built on our DigiSense® framework.</p>
+          <p>We design tools for using artificial intelligence in line with European rules, and custom technology: medical wearables and robotics. Podz.AI is built on our DigiSense® framework.</p>
         </div>
 
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
             <li><a href="/en/services/">All services</a></li>
+            <li><a href="/en/services/ai-privacy-gdpr/">AI and the GDPR</a></li>
+            <li><a href="/en/services/ai-act/">AI Act and Digital Omnibus</a></li>
+            <li><a href="/en/services/claude-chatgpt-gdpr/">Claude and ChatGPT at work</a></li>
+            <li><a href="/en/services/sovereign-ai/">Sovereign and European AI</a></li>
             <li><a href="/en/services/medical-wearables/">Medical wearables</a></li>
             <li><a href="/en/services/robotics-automation/">Robotics &amp; Automation</a></li>
             <li><a href="/en/services/artificial-intelligence/">Artificial Intelligence</a></li>

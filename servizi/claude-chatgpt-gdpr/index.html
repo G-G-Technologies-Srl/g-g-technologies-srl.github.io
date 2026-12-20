@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude e ChatGPT nel rispetto del GDPR — G&amp;G Technologies</title>
+  <meta name="description" content="Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.">
+  <meta name="author" content="G&amp;G Technologies Srl">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1220">
+  <link rel="canonical" href="https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/">
+  <link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/">
+  <link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/">
+  <link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/">
+  <link rel="alternate" type="text/markdown" href="https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/index.md">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="G&amp;G Technologies">
+  <meta property="og:title" content="Claude e ChatGPT nel rispetto del GDPR — G&amp;G Technologies">
+  <meta property="og:description" content="Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.">
+  <meta property="og:url" content="https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/">
+  <meta property="og:image" content="https://ggtechnologies.sm/assets/og-claudegpt-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Claude e ChatGPT nel rispetto del GDPR — G&amp;G Technologies">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude e ChatGPT nel rispetto del GDPR — G&amp;G Technologies">
+  <meta name="twitter:description" content="Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.">
+  <meta name="twitter:image" content="https://ggtechnologies.sm/assets/og-claudegpt-it.jpg">
+  <meta name="twitter:image:alt" content="Claude e ChatGPT nel rispetto del GDPR — G&amp;G Technologies">
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <!-- Pre-paint bootstrap: resolve the theme before first render -->
+  <script>
+    (function () {
+      var theme = '';
+      try { theme = localStorage.getItem('gg-theme') || ''; } catch (ignored) { /* unavailable */ }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/site.css?v=032.f56d6ffa">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ggtechnologies.sm/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Servizi",
+        "item": "https://ggtechnologies.sm/servizi/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Claude e ChatGPT in azienda",
+        "item": "https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Claude e ChatGPT in azienda",
+    "serviceType": "Using Claude and ChatGPT in line with EU rules",
+    "url": "https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/",
+    "description": "Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.",
+    "inLanguage": "it",
+    "provider": {
+      "@id": "https://ggtechnologies.sm/#organization"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "San Marino"
+      },
+      {
+        "@type": "Country",
+        "name": "Italy"
+      },
+      {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "it",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso usare ChatGPT o Claude con un account personale per lavoro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Per i dati personali dei clienti, no. I piani personali seguono condizioni per i consumatori e non prevedono un accordo sul trattamento dei dati. Per il lavoro servono un piano aziendale o l'accesso tramite API, con l'accordo sottoscritto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ChatGPT può trattare i dati in Europa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì, sui piani idonei. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea. Per gli altri piani la disponibilità va verificata piano per piano."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Claude può trattare i dati in Europa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì, tramite Amazon Bedrock o Google Cloud, scegliendo una regione europea. Con un piano di Anthropic i dati sono conservati negli Stati Uniti, e il trasferimento si basa sugli strumenti previsti dal GDPR, come le clausole contrattuali tipo. In entrambi i casi la protezione dei dati di Podz.AI riduce quello che arriva al fornitore."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso usare i modelli di Claude e ChatGPT dentro Podz.AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì. I modelli di Anthropic e di OpenAI si collegano con la vostra chiave API: G&G non rivende il servizio, e il contratto resta fra voi e il fornitore."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Titanium Profiles è un prodotto di Anthropic?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. È uno strumento di G&G Technologies, non ufficiale e non affiliato ad Anthropic, che gestisce più account di Claude Desktop sullo stesso computer."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><linearGradient id="icoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs></svg>
+  <a class="skip-link" href="#main">Contenuto principale</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigazione principale">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><linearGradient id="ggMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eecab"/><stop offset="1" stop-color="#10b981"/></linearGradient><mask id="ggWire"><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#fff" stroke-width="13"/><path d="M50 14 A36 36 0 1 0 86 50 H66" fill="none" stroke="#000" stroke-width="10"/></mask></defs><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">G&amp;G Technologies</span>
+          <span class="brand-payoff">Accendiamo il futuro</span>
+        </span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/servizi/">Servizi</a>
+        <a href="/prodotti/">Prodotti</a>
+        <a href="/formazione/">Formazione</a>
+        <a href="/insights/">Insights</a>
+        <a href="/chi-siamo/">Chi siamo</a>
+        <a href="/#contact">Contatti</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tema chiaro/scuro · Light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 14.5A8.3 8.3 0 0 1 9.5 3.8a8.3 8.3 0 1 0 10.7 10.7Z"/>
+          </svg>
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <span class="current">IT</span>
+          <a href="https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/" hreflang="en" lang="en">EN</a>
+        </div>
+        <a class="btn btn-primary nav-cta" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div>
+          <nav class="breadcrumb" aria-label="Percorso"><ol><li><a href="/">Home</a></li><li><a href="/servizi/">Servizi</a></li><li aria-current="page">Claude e ChatGPT in azienda</li></ol></nav>
+          <div class="kicker">Claude e ChatGPT in azienda</div>
+          <h1>Claude e ChatGPT in azienda, <span class="grad-text">nel rispetto delle norme europee</span>.</h1>
+          <p class="hero-sub">La conformità dipende dal piano scelto, dal contratto con il fornitore, dal luogo del trattamento e dai dati che si inviano.</p>
+          <div class="hero-ctas"><a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni">Contattateci</a></div>
+          <p class="hero-note">Oppure scriveteci: <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></p>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="num">1997</div>
+              <div class="label">il primo progetto</div>
+            </div>
+            <div class="stat">
+              <div class="num">18</div>
+              <div class="label">anni nella manifattura</div>
+            </div>
+            <div class="stat">
+              <div class="num">900</div>
+              <div class="label">operatori nello studio</div>
+            </div>
+          </div>
+        </div>
+
+      <div class="hero-visual">
+        <div class="orbit-ring ring-1" aria-hidden="true"></div>
+        <div class="orbit-ring ring-2" aria-hidden="true"></div>
+        <a class="orbit-core" href="/" aria-label="Vai alla home">
+          <span><strong>G&amp;G</strong><br><small>Technologies</small></span>
+        </a>
+        <a class="orbit-chip chip-1" href="/servizi/ai-privacy-gdpr/"><span class="dot" aria-hidden="true"></span>AI e GDPR</a>
+        <a class="orbit-chip chip-2" href="/servizi/ia-sovrana/"><span class="dot" aria-hidden="true"></span>IA sovrana ed europea</a>
+        <a class="orbit-chip chip-3" href="/formazione/"><span class="dot" aria-hidden="true"></span>Formazione</a>
+      </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Il punto di partenza</div>
+          <h2>La conformità dipende dal modo d'uso <span class="grad-text">più che dal modello</span>.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Claude, di Anthropic, e ChatGPT, di OpenAI, offrono condizioni diverse a seconda del piano. I piani personali seguono condizioni per i consumatori. I piani aziendali e l'accesso tramite API prevedono invece un accordo sul trattamento dei dati (in inglese DPA), con cui il fornitore agisce come responsabile del trattamento ai sensi dell'articolo 28 del GDPR, e per impostazione predefinita non usano i dati dei clienti per addestrare i modelli.</p><p>Cambia anche il luogo del trattamento. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea, con l'elaborazione in Europa sui piani idonei. Anthropic conserva i dati negli Stati Uniti; l'elaborazione di Claude in una regione europea è disponibile tramite Amazon Bedrock e Google Cloud.</p><p>Su questa base progettiamo l'uso dei due strumenti: quale piano e quale account usare, quali dati si possono inviare, quali vanno sostituiti con segnaposto e come documentare le scelte. Le condizioni dei fornitori cambiano spesso, e le rileggiamo prima di ogni progetto.</p>
+          </div>
+        <div class="about-facts page-facts reveal">
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Condizioni dei fornitori</h4>
+              <p>Verificate il 19 dicembre 2026. Cambiano spesso e si rileggono prima di ogni progetto.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Prodotti</h4>
+              <p>Podz.AI; della suite Titanium, Titanium Profiles e, in arrivo, Titanium Fences.</p>
+            </div>
+          </div>
+          <div class="fact">
+            <span class="f-dot" aria-hidden="true"></span>
+            <div>
+              <h4>Marchi</h4>
+              <p>Claude è un marchio di Anthropic, ChatGPT di OpenAI. G&amp;G Technologies non è affiliata ai due fornitori.</p>
+            </div>
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Gli strumenti</div>
+          <h2>Gli strumenti che mettono in pratica queste scelte.</h2>
+        </div>
+
+        <div class="cards-3 cards-4">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5h7M14 8.5h7M3 15.5h4M11 15.5h10"/><rect x="9.5" y="6" width="3.5" height="5" rx="1"/><rect x="6.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
+            <h3>Podz.AI con la vostra chiave API</h3>
+            <p>Claude e i modelli GPT si usano con la vostra chiave, alle condizioni commerciali del fornitore. Prima dell'invio la protezione dei dati sostituisce i dati personali con segnaposto.</p>
+            <ul><li>Contratto diretto fra voi e il fornitore</li><li>Dati personali sostituiti prima dell'invio</li><li>Motore locale per i compiti più riservati</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M9.5 9l1.8 1.8 3.2-3.4"/><path d="M8.6 13.6 7 21l5-2.5 5 2.5-1.6-7.4"/></svg></div>
+            <h3>Titanium Profiles per Claude Desktop</h3>
+            <p>Separa l'account aziendale da quello personale sullo stesso computer, con accesso, dati e cronologia distinti per ciascun profilo.</p>
+            <ul><li>Lavoro dei clienti nell'account aziendale</li><li>Cartelle di Claude Code separate</li><li>Consumi e limiti consultabili per profilo</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8.3-7.5 9.5-4.4-1.2-7.5-5.1-7.5-9.5V6Z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg></div>
+            <h3>Titanium Fences, in arrivo</h3>
+            <p>Sul Mac consente alle applicazioni AI solo le destinazioni autorizzate e sostituisce i dati sensibili prima che arrivino a un modello remoto.</p>
+            <ul><li>Destinazioni autorizzate per applicazione</li><li>Dati sensibili sostituiti con segnaposto</li><li>Registro delle connessioni consentite e bloccate</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
+            <h3>Regole d'uso e formazione</h3>
+            <p>Una regola d'uso scritta stabilisce quali strumenti e quali dati sono ammessi; la formazione la rende applicabile, come chiede l'articolo 4 dell'AI Act.</p>
+            <ul><li>Elenco di strumenti, account e dati ammessi</li><li>Informativa ai clienti prevista dalla legge 132/2025</li><li>Corsi sull'uso professionale degli assistenti</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Come lavoriamo</div>
+          <h2>Il lavoro parte dagli account di Claude e ChatGPT che si usano già.</h2>
+        </div>
+        <div class="pillars">
+          <div class="pillar reveal">
+            <div class="n">01</div>
+            <h3>Censire gli account</h3>
+            <p>Chi usa Claude o ChatGPT, con quale piano e con quale account, personale o aziendale.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">02</div>
+            <h3>Scegliere piano e regione</h3>
+            <p>Si sceglie un piano aziendale o l'accesso tramite API, si sottoscrive l'accordo sul trattamento dei dati e, dove disponibile, si attiva la residenza dei dati in Europa.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">03</div>
+            <h3>Proteggere i dati</h3>
+            <p>I dati personali si sostituiscono con segnaposto, i compiti più riservati usano un motore locale e l'account aziendale resta separato da quello personale.</p>
+          </div>
+          <div class="pillar reveal">
+            <div class="n">04</div>
+            <h3>Documentare le scelte</h3>
+            <p>Si scrivono la regola d'uso, le voci del registro dei trattamenti e le informative aggiornate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">FAQ</div>
+          <h2>Domande frequenti</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Posso usare ChatGPT o Claude con un account personale per lavoro?</summary>
+            <p>Per i dati personali dei clienti, no. I piani personali seguono condizioni per i consumatori e non prevedono un accordo sul trattamento dei dati. Per il lavoro servono un piano aziendale o l'accesso tramite API, con l'accordo sottoscritto.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>ChatGPT può trattare i dati in Europa?</summary>
+            <p>Sì, sui piani idonei. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea. Per gli altri piani la disponibilità va verificata piano per piano.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Claude può trattare i dati in Europa?</summary>
+            <p>Sì, tramite Amazon Bedrock o Google Cloud, scegliendo una regione europea. Con un piano di Anthropic i dati sono conservati negli Stati Uniti, e il trasferimento si basa sugli strumenti previsti dal GDPR, come le clausole contrattuali tipo. In entrambi i casi la protezione dei dati di Podz.AI riduce quello che arriva al fornitore.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Posso usare i modelli di Claude e ChatGPT dentro Podz.AI?</summary>
+            <p>Sì. I modelli di Anthropic e di OpenAI si collegano con la vostra chiave API: G&amp;G non rivende il servizio, e il contratto resta fra voi e il fornitore.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Titanium Profiles è un prodotto di Anthropic?</summary>
+            <p>No. È uno strumento di G&amp;G Technologies, non ufficiale e non affiliato ad Anthropic, che gestisce più account di Claude Desktop sullo stesso computer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="reveal">
+          <div class="kicker">Insights</div>
+          <h2>Analisi tecniche sullo stesso tema.</h2>
+        </div>
+        <div class="related-grid">
+          <a class="related-card reveal" href="/insights/piu-account-claude/">
+            <h3>Più account di Claude</h3>
+            <p>Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.</p>
+          </a>
+          <a class="related-card reveal" href="/insights/cambiare-account-claude/">
+            <h3>Cambiare account di Claude</h3>
+            <p>Come cambiare account di Claude con una scorciatoia: una giornata con un profilo per ogni lavoro, esempi d'uso e i limiti del piano per profilo.</p>
+          </a>
+          <a class="related-card reveal" href="/insights/ai-act-dati-clienti/">
+            <h3>AI Act e dati dei clienti</h3>
+            <p>Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="tinted">
+      <div class="container">
+        <div class="reveal">
+          <h2>Per approfondire</h2>
+        </div>
+        <div class="related-grid">
+          <a class="related-card reveal" href="/servizi/ai-privacy-gdpr/">
+            <h3>AI e GDPR</h3>
+            <p>Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.</p>
+          </a>
+          <a class="related-card reveal" href="/servizi/ia-sovrana/">
+            <h3>IA sovrana ed europea</h3>
+            <p>Modelli eseguiti in sede, fornitori europei o fornitori extra-UE con i dati mascherati, scelti compito per compito.</p>
+          </a>
+          <a class="related-card reveal" href="/formazione/">
+            <h3>Formazione</h3>
+            <p>Organizziamo corsi pratici di quattro ore sull'intelligenza artificiale per imprese e professionisti.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>Volete definire come si usano Claude e ChatGPT nella vostra organizzazione?</h2>
+        <p class="section-intro">Indicateci quali piani e quali account usate oggi. Vi proponiamo una configurazione e la documentazione che la accompagna.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Claude%20e%20ChatGPT%20in%20azienda">Scriveteci</a>
+          <a class="btn btn-ghost" href="tel:+3780549900824">Chiamateci</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="brand">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="wire" width="100" height="100" mask="url(#ggWire)"/><path class="lit" d="M66 50 H86 A36 36 0 1 1 50 14" fill="none" stroke="url(#ggMark)" stroke-width="13" stroke-linecap="round"/><circle class="click" cx="50" cy="50" r="9" fill="none" stroke="#34d399" stroke-width="2"/><circle class="led" cx="50" cy="50" r="9"/></svg></span>
+            G&amp;G Technologies
+          </a>
+          <p>Progettiamo strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee, e tecnologia su misura: wearable medicali e robotica. Sul nostro framework DigiSense® nasce Podz.AI.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servizi</h4>
+          <ul>
+            <li><a href="/servizi/">Tutti i servizi</a></li>
+            <li><a href="/servizi/ai-privacy-gdpr/">AI e GDPR</a></li>
+            <li><a href="/servizi/ai-act/">AI Act e Digital Omnibus</a></li>
+            <li><a href="/servizi/claude-chatgpt-gdpr/">Claude e ChatGPT in azienda</a></li>
+            <li><a href="/servizi/ia-sovrana/">IA sovrana ed europea</a></li>
+            <li><a href="/servizi/wearable-medicale/">Wearable medicali</a></li>
+            <li><a href="/servizi/robotica-automazione/">Robotica &amp; Automazione</a></li>
+            <li><a href="/servizi/intelligenza-artificiale/">Intelligenza Artificiale</a></li>
+            <li><a href="/servizi/ai-on-premise/">AI on-premise</a></li>
+            <li><a href="/servizi/ai-sicurezza/">AI per la sicurezza</a></li>
+            <li><a href="/servizi/ai-sviluppo-software/">AI per lo sviluppo del software</a></li>
+            <li><a href="/formazione/">Formazione</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Prodotti</h4>
+          <ul>
+            <li><a href="/prodotti/">Tutti i prodotti</a></li>
+            <li><a href="/podz-ai/">Podz.AI</a></li>
+            <li><a href="/app/">App gratuite</a></li>
+            <li><a href="/app/installare/">Installare le app</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/" target="_blank" rel="noopener">Sito ufficiale Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/digisense-releases/download.html" target="_blank" rel="noopener">Scaricate Podz.AI</a></li>
+            <li><a href="https://github.com/G-G-Technologies-Srl/digisense-releases/releases" target="_blank" rel="noopener">Release Podz.AI</a></li>
+            <li><a href="https://ggtechnologies.sm/gg-releases/it/" target="_blank" rel="noopener">Download di Titanium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ricerca</h4>
+          <ul>
+            <li><a href="/digisense/">DigiSense®</a></li>
+            <li><a href="/progetti/robot-assistenza-domiciliare/">Robot per l&#x27;assistenza domiciliare</a></li>
+            <li><a href="/insights/">Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="/chi-siamo/">Chi siamo</a></li>
+            <li><a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></li>
+            <li><a href="tel:+3780549900824">+378 0549 900824</a></li>
+            <li><a href="https://www.linkedin.com/company/gg-technologies-srl" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="/privacy/">Informativa privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> G&amp;G Technologies Srl · Via Marino Moretti 23, 47899 Serravalle (RSM) · C.O.E./VAT SM29141</span>
+        <span>DigiSense® è un marchio registrato. Questo sito non usa cookie né tracker.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/site.js?v=003.4fb3f4d2" defer></script>
+</body>
+</html>

@@ -1,39 +1,43 @@
 ---
-title: "Services: medical wearables, robotics and AI — G&G Technologies"
-description: "The services of G&G Technologies, based in San Marino: medical wearables, industrial robotics and automation, on-premise artificial intelligence and AI agents."
+title: "Services: AI under the GDPR and the AI Act — G&G Technologies"
+description: "G&G Technologies services, from San Marino: AI in line with the GDPR and the AI Act, sovereign AI, Claude and ChatGPT at work, wearables and robotics."
 publisher: "G&G Technologies"
 lang: en
 canonical: https://ggtechnologies.sm/en/services/
 translation: https://ggtechnologies.sm/servizi/index.md
 ---
 
-# Electronics, robotics and artificial intelligence, with a single point of contact.
+# Services for using artificial intelligence in line with European rules.
 
 *Services*
 
-We design and build wearable devices, automation systems and artificial intelligence systems. Every project is built on the DigiSense® framework, which provides its core components.
+We design tools and architectures for using AI on personal data in line with the GDPR and the AI Act. On the same foundation we build AI agents, wearable devices and industrial automation.
 
-*Our services*
+*AI and European rules*
 
-## Services that can be combined on the same project.
+## Tools and a method for using AI under the GDPR and the AI Act.
 
-The work begins with an analysis of the process: where time is lost, where errors arise, which data are already collected but left unused. The technology is chosen afterwards, on the basis of what emerges.
+The work begins with the data: which of it is personal, where it may go and who answers for it. The technology is chosen afterwards, on the basis of what emerges.
 
-The services rest on the same expertise in electronics, firmware and software. A remote-monitoring system, for example, can include the wearable device, the platform that receives the data and the artificial intelligence that analyses them on your premises.
+The services rest on the same expertise in software, electronics and firmware, and on the DigiSense® framework. An organisation can start with AI Act compliance and go on to an agent that works on its own documents, with the same point of contact.
 
 We are based in San Marino. We work with clients in San Marino, Italy and the rest of Europe.
 
-### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
+### [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/)
 
-We design the circuit board, the firmware and the remote-monitoring platform as a single project.
+Tools and a method for using artificial intelligence on personal data in line with the GDPR.
 
-### [Robotics & Automation](https://ggtechnologies.sm/en/services/robotics-automation/)
+### [AI Act and Digital Omnibus](https://ggtechnologies.sm/en/services/ai-act/)
 
-We automate work at the machine, connect it to your business software and measure downtime and scrap.
+Which AI Act obligations already apply after the Digital Omnibus, and how to document the use of AI.
 
-### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
+### [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/)
 
-AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
+Plans, contracts, place of processing and the data sent: how to use Claude and ChatGPT in line with European rules.
+
+### [Sovereign and European AI](https://ggtechnologies.sm/en/services/sovereign-ai/)
+
+Models run on your premises, European providers or non-EU providers with the data masked, chosen task by task.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
@@ -43,9 +47,25 @@ The choice between a local, hybrid or cloud installation starts from your data.
 
 We define what each AI agent may do, and review the agents already in use.
 
+*Tailored design*
+
+## AI agents, software, wearables and industrial automation.
+
+### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
+
+AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
+
 ### [AI for software development](https://ggtechnologies.sm/en/services/ai-software-development/)
 
 We bring coding agents into your team's development process and estimate their costs in advance.
+
+### [Medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/)
+
+We design the circuit board, the firmware and the remote-monitoring platform as a single project.
+
+### [Robotics & Automation](https://ggtechnologies.sm/en/services/robotics-automation/)
+
+We automate work at the machine, connect it to your business software and measure downtime and scrap.
 
 *Products and training*
 

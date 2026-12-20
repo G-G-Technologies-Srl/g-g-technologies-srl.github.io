@@ -11,7 +11,7 @@ translation: https://ggtechnologies.sm/en/services/on-premise-ai/index.md
 
 *AI on-premise*
 
-Modelli che girano sulla vostra macchina o sul vostro server. I documenti restano dove sono già, e chi decide resta chi decideva prima.
+Modelli eseguiti sul vostro computer o sul vostro server. I documenti restano nella vostra infrastruttura, e le decisioni restano alle persone che ne rispondono.
 
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 
@@ -27,7 +27,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Molte aziende si fermano davanti all'AI per un motivo solo: i dati su cui servirebbe usarla sono proprio quelli che non possono uscire. Cartelle cliniche, contratti, progetti, dati di clienti e fornitori.
 
-La soluzione è meno esotica di quanto sembri: il modello gira dentro la vostra infrastruttura e i documenti non la lasciano mai. È il principio su cui abbiamo costruito Podz.AI, ed è lo stesso che applichiamo nei progetti su misura.
+La soluzione è un modello eseguito dentro la vostra infrastruttura, da cui i documenti non escono. È il principio su cui è costruito Podz.AI, ed è lo stesso che applichiamo nei progetti su misura. Per il GDPR la conseguenza è pratica: il trasferimento verso un fornitore esterno non avviene, e la valutazione dei rischi si semplifica.
 
 #### Sede
 
@@ -37,13 +37,13 @@ Via Marino Moretti 23, 47899 Serravalle, Repubblica di San Marino.
 
 Software progettato e sviluppato interamente in Europa.
 
-#### Prodotto
+#### Prodotti
 
-Podz.AI, la workstation AI personale, costruita sul framework DigiSense®.
+Podz.AI, la postazione di lavoro con intelligenza artificiale; Titanium AI, in arrivo, per eseguire modelli in locale sui Mac con Apple silicon.
 
 *La prova · Podz.AI*
 
-### Questa pagina descrive un metodo. Potete scaricarlo.
+### Il metodo descritto in questa pagina è un programma da provare.
 
 Tutto quello che sta scritto qui sopra — il modello che gira dentro la vostra infrastruttura, i documenti che non la lasciano, i dati personali mascherati quando serve il cloud — è già dentro un programma che potete installare.
 
@@ -53,7 +53,7 @@ Anche lo [storico delle versioni](https://github.com/G-G-Technologies-Srl/digise
 
 *Come si fa, in concreto*
 
-## Tre configurazioni, a seconda di dove devono restare i dati e di quanta potenza serve.
+## La configurazione dipende da dove devono restare i dati e da quanta potenza serve.
 
 ### Tutto on-premise
 
@@ -63,7 +63,7 @@ Modelli e dati sulla stessa macchina o sullo stesso server. L'elaborazione funzi
 - Modelli aperti, self-hosted, chiavi custodite in azienda
 - Il limite è la GPU che avete a disposizione
 
-### Ibrido: anonimizzazione prima del cloud
+### Architettura ibrida con anonimizzazione
 
 L'elaborazione resta on-premise. Quando serve la potenza del cloud, i dati personali vengono mascherati prima dell'invio e ripristinati nella risposta.
 
@@ -93,19 +93,19 @@ Quali dati sono in gioco, chi li può vedere e quale compito deve essere svolto.
 
 ### Tracciare il confine
 
-Dove gira il modello, cosa vede e cosa non deve vedere mai. È qui che si decide l'architettura.
+Dove viene eseguito il modello, che cosa vede e che cosa non deve vedere mai. È qui che si decide l'architettura.
 
 03
 
 ### Installare on-premise
 
-Installazione nell'infrastruttura del cliente, integrazione e prova con chi userà lo strumento.
+Il sistema si installa nella vostra infrastruttura, si integra con i sistemi in uso e si prova con chi lo userà.
 
 04
 
 ### Mantenere
 
-Manutenzione, aggiornamento dei modelli ed evoluzione nel tempo.
+Il sistema riceve manutenzione, i modelli si aggiornano e l'architettura evolve con le vostre esigenze.
 
 *FAQ*
 
@@ -117,7 +117,7 @@ Sì. Il modello gira sui vostri server, in sede o in un data center scelto da vo
 
 ### Che macchina serve per far girare l'AI on-premise?
 
-Dipende dalla dimensione del modello e dal carico, e in pratica dipende dalla memoria della GPU. Per un uso personale bastano un Mac con chip Apple Silicon o un PC con GPU dedicata; per un uso aziendale continuo serve un server con GPU. Il dimensionamento esatto lo facciamo insieme, prima del preventivo. È un mestiere che facciamo da prima che servisse all'AI: alla fine degli anni Novanta il nostro amministratore delegato assemblava workstation con le schede video scelte per far girare il CAD, e il vincolo da rispettare era lo stesso.
+Dipende dalla dimensione del modello e dal carico, e in pratica dipende dalla memoria della GPU. Per un uso personale sono sufficienti un Mac con chip Apple silicon o un PC con una GPU dedicata; per un uso aziendale continuo serve un server con GPU. Il dimensionamento esatto si definisce insieme, prima del preventivo. È un mestiere che facciamo da prima che servisse all'AI: alla fine degli anni Novanta il nostro amministratore delegato assemblava workstation con le schede video scelte per far girare il CAD, e il vincolo da rispettare era lo stesso.
 
 ### L'AI locale è meno capace di quella in cloud?
 
@@ -149,17 +149,17 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 ## Per approfondire
 
-### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
+### [IA sovrana ed europea](https://ggtechnologies.sm/servizi/ia-sovrana/)
 
-Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
+Modelli eseguiti in sede, fornitori europei o fornitori extra-UE con i dati mascherati, scelti compito per compito.
+
+### [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/)
+
+Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.
 
 ### [Podz.AI](https://ggtechnologies.sm/podz-ai/)
 
 Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. La prova gratuita dura 30 giorni.
-
-### [DigiSense®](https://ggtechnologies.sm/digisense/)
-
-Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.
 
 ## Avete dati che non possono uscire e un lavoro che l'AI potrebbe fare?
 

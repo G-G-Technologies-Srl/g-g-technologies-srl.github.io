@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The starting point*
 
-## The risk is not the model. It is what the model can reach.
+## The risk of an agent depends on what it can reach.
 
 A language model does not separate the data it reads from the instructions it receives: they are the same text. A document, an email or a web page can therefore carry a request that the agent carries out as though it came from you. It is called prompt injection, and it is why an agent is designed starting from its powers.
 
@@ -41,23 +41,27 @@ The GDPR and the AI Act for processing and for the duties on high-risk systems; 
 
 Whoever uses the tools learns to spot a request that should not be carried out: [professional use of AI](https://ggtechnologies.sm/en/training/professional-ai-use/).
 
+#### Products
+
+Titanium Fences, coming soon, controls the connections of AI applications on the Mac and records every decision.
+
 #### Development
 
 Software designed and developed entirely in Europe.
 
 *The proof · a public identifier*
 
-### We asked the hard question in the open.
+### A real case, analysed in a public article.
 
 In 2025 a vulnerability in an AI assistant connected to company documents was given a public identifier, **CVE-2025-32711**: a request hidden inside a document got the assistant to hand over data the author of that document could never have read.
 
 We wrote it up at length, with the date, the severity scores and the sources at the foot of the page. It is a case anyone can check without coming through us. [Read the article](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/).
 
-It proves one thing, and it is the thing that matters before signing: the reasoning about where an agent's boundary falls has been done, and it is written down.
+The article shows that the reasoning about where an agent's boundary falls has been done and written down: you can check it before entrusting us with a project.
 
 *What we build*
 
-## Four decisions that bound what an agent is able to do.
+## The decisions that bound what an agent is able to do.
 
 If the data cannot leave the company, that is another chapter: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are the [training courses](https://ggtechnologies.sm/en/training/).
 
@@ -83,7 +87,7 @@ Where the model runs is a design decision, and it changes who answers for the da
 
 - Models on your own servers when the data stays in
 - Personal data masked in hybrid architectures
-- [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
+- [How on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
 ### A review of what is already running
 
@@ -95,7 +99,7 @@ Assistants and automations wired to email, files or the management system, read 
 
 *How we work*
 
-## The boundary first, the model second. Never the other way round.
+## The boundary is defined first, and the model is chosen afterwards.
 
 01
 
@@ -107,19 +111,19 @@ Which operations the agent performs on its own, and which stay with a person.
 
 ### Grant the access
 
-Dedicated credentials and minimum permissions for every system the agent touches.
+Each system the agent uses gives it dedicated credentials and the minimum permissions it needs.
 
 03
 
-### Try the abuses
+### Test attempted abuse
 
-Documents and messages built to push the agent off course, before it goes live.
+Before going live, the agent is tested with documents and messages built on purpose to throw it off course.
 
 04
 
 ### Keep the record
 
-A log of the actions, a periodic review and quick revocation when something changes.
+Every action stays in a log that is reviewed periodically, and access is revoked at once when something changes.
 
 *FAQ*
 
@@ -137,7 +141,7 @@ Yes, and it is an architecture decision rather than a setting: which folders it 
 
 Yes. The review lists, for each tool, which data it reaches, which actions it takes on its own and where a person's approval is missing. What comes out is a list of fixes, most serious first, with the work each one takes.
 
-### Is a local model enough to make an agent safe?
+### Is a local model sufficient to make an agent safe?
 
 No, and the two answer different questions. A local model decides where the data is processed; the boundary decides what the agent may do. An agent running on your own servers can still write into your systems.
 
@@ -159,17 +163,17 @@ What a firm using AI on client data actually risks, between the AI Act, the GDPR
 
 ## Where to go next
 
-### [Artificial Intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/)
+### [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/)
 
-AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
+Tools and a method for using artificial intelligence on personal data in line with the GDPR.
+
+### [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/)
+
+Plans, contracts, place of processing and the data sent: how to use Claude and ChatGPT in line with European rules.
 
 ### [On-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/)
 
 The choice between a local, hybrid or cloud installation starts from your data.
-
-### [Training](https://ggtechnologies.sm/en/training/)
-
-We run practical four-hour courses on artificial intelligence for companies and professionals.
 
 ## Do you have an AI agent wired into your systems?
 

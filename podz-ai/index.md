@@ -1,6 +1,6 @@
 ---
 title: "Podz.AI: l'AI che resta sul vostro computer — G&G Technologies"
-description: "Podz.AI è la workstation AI personale sviluppata da G&G Technologies: l'AI lavora sul computer di chi ha dati riservati. Costruita sul framework DigiSense®."
+description: "Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/podz-ai/
@@ -11,7 +11,7 @@ translation: https://ggtechnologies.sm/en/podz-ai/index.md
 
 *Podz.AI*
 
-La workstation AI personale per chi lavora con dati riservati: legge i vostri documenti, prepara il lavoro, e lascia a voi la firma. Costruita sul framework DigiSense®.
+La postazione di lavoro con intelligenza artificiale: agenti AI sui vostri documenti, con il motore scelto da voi e i dati personali protetti.
 
 - [Scaricate la prova di 30 giorni](https://ggtechnologies.sm/digisense-releases/download.html)
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
@@ -26,9 +26,11 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Un'unica applicazione, sul computer di chi lavora.
 
-Podz.AI è un'unica applicazione che si installa sul computer e lavora con i documenti di chi la usa, e li lascia dove sono. Il cloud è una scelta, non il default.
+Podz.AI è un'unica applicazione che si installa sul computer e lavora con i documenti di chi la usa, lasciandoli dove sono. Il cloud si usa quando lo si sceglie.
 
 L'abbiamo costruito prima di tutto per noi, sul framework DigiSense®, per rispondere a una domanda che ci arrivava da anni — come si usa l'AI su documenti che non possono uscire dallo studio o dall'azienda.
+
+Per chi deve rispettare il GDPR e l'AI Act la differenza è pratica. Con il motore locale i documenti restano sul computer. Con un fornitore cloud, la protezione dei dati sostituisce i dati personali con segnaposto prima dell'invio, e se un codice fiscale o un IBAN sfugge al mascheramento l'invio viene bloccato.
 
 #### Piattaforme
 
@@ -46,53 +48,61 @@ Licenza perpetua: 2.400 € una tantum per postazione, IVA esclusa. Sconti da 3 
 
 Sviluppato in Europa da G&G Technologies, sul framework DigiSense®.
 
-*Tre scelte di progetto*
+*Come è fatto*
 
-## Locale come impostazione. Mascherato prima di uscire. Specialisti da installare.
+## Le scelte di progetto che rendono Podz.AI adatto ai dati riservati.
 
-### Local-first e privacy
+### I dati sul computer di chi lavora
 
-Conversazioni e documenti restano sulla macchina di chi lavora, in un database cifrato, in una cartella che resta sua.
+Conversazioni e documenti restano sulla macchina di chi lavora, in un database cifrato e in una cartella che resta sua.
 
 - L'account è facoltativo
 - Database locale cifrato
 - Funziona anche offline con il motore locale
 
-### Anonimizzazione integrata
+### Protezione dei dati verso il cloud
 
-Se un lavoro passa dal cloud, i dati personali possono essere mascherati prima dell'invio e ripristinati nella risposta.
+Con la protezione attiva, i dati personali vengono riconosciuti sul computer e sostituiti con segnaposto prima di raggiungere un motore cloud. Nella risposta tornano i valori reali.
 
-- Mascheramento di nomi, date e indirizzi
-- I campi mascherati sono sostituiti prima di uscire dalla macchina
-- La scelta di cosa esce resta all'utente
+- Riconosce codici fiscali, IBAN, nomi, indirizzi e date
+- Invio bloccato se un identificativo sfugge al mascheramento
+- La scelta di che cosa esce resta a voi
+
+### Il motore AI scelto da voi
+
+Il motore AI, in gergo il modello, può essere locale, di un fornitore europeo o di un fornitore cloud come Anthropic e OpenAI, con la vostra chiave. Si sceglie per ciascun agente.
+
+- Motore locale, disponibile anche senza rete
+- Fornitori europei con interfaccia compatibile con OpenAI
+- Claude e modelli GPT con la vostra chiave API
 
 ### Specialisti con un clic
 
-Competenze verticali che si installano come le app: Assistente Legale, Ricercatore Web, Screening CV.
+Competenze verticali che si installano come le app: Assistente Legale, Ricercatore Web, Assistente Office.
 
 - Si scrive a Podz.AI, che sceglie lo specialista
-- Podz.AI coinvolge quello giusto per la domanda
+- Ricerche con le fonti sempre citate
 - Se ne installano e se ne aggiornano uno per volta
 
 *Per chi l'abbiamo costruito*
 
-## Podz.AI è per chi non può caricare i documenti dei clienti su un servizio esterno.
+## Podz.AI è pensato per chi tratta documenti di clienti, pazienti o cittadini.
 
-### Studi legali e professionali
+### Studi legali e notarili
 
-Contratti, atti e pareri restano nello studio, a tutela del segreto professionale.
+Contratti, atti e pareri restano nello studio, a tutela del segreto professionale. L'uso dell'AI va comunicato al cliente, come chiede la legge 132/2025.
 
-### HR e selezione
+### Commercialisti e consulenti
 
-Screening dei CV in forma anonima, con i dati dei candidati trattati sul computer di chi seleziona.
+Bilanci, dichiarazioni e dati dei clienti si elaborano sul computer dello studio, e le ricerche citano le fonti.
 
-### PMI con dati sensibili
+### Medici e strutture sanitarie
 
-Preventivi, bilanci, dati di clienti e fornitori: l'AI lavora dove i dati stanno già.
+I dati sanitari sono una categoria particolare per il GDPR: con il motore locale restano sul computer dell'ambulatorio.
 
-### Consulenti
+### PMI e pubbliche amministrazioni
 
-Ricerche con fonti citate e sintesi pronte, con i dati dei clienti sotto controllo.
+Preventivi, contratti e pratiche: l'AI lavora dove i dati stanno già, e la decisione resta a una persona.
 
 *FAQ*
 
@@ -101,6 +111,14 @@ Ricerche con fonti citate e sintesi pronte, con i dati dei clienti sotto control
 ### Chi sviluppa Podz.AI?
 
 G&G Technologies S.r.l., che progetta e realizza tecnologia dalla Repubblica di San Marino. Podz.AI è costruito sul nostro framework DigiSense® ed è progettato e sviluppato in Europa.
+
+### Podz.AI rende conforme al GDPR?
+
+No, e nessun software può farlo da solo: la valutazione di conformità spetta al titolare del trattamento. Podz.AI la rende più semplice, perché riduce i dati che escono dal computer e mostra in ogni conversazione che cosa è stato protetto.
+
+### Posso usare i modelli di Claude e ChatGPT dentro Podz.AI?
+
+Sì, con la vostra chiave API di Anthropic o di OpenAI. G&G non rivende il servizio: il contratto è fra voi e il fornitore, alle sue condizioni commerciali, e la protezione dei dati agisce prima di ogni invio.
 
 ### Quanto costa?
 
@@ -132,17 +150,17 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 ## Per approfondire
 
+### [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/)
+
+Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel rispetto del GDPR.
+
+### [IA sovrana ed europea](https://ggtechnologies.sm/servizi/ia-sovrana/)
+
+Modelli eseguiti in sede, fornitori europei o fornitori extra-UE con i dati mascherati, scelti compito per compito.
+
 ### [DigiSense®](https://ggtechnologies.sm/digisense/)
 
 Ogni nostro progetto con AI, sensori e robot si costruisce su questo framework registrato.
-
-### [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/)
-
-La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
-
-### [Intelligenza Artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/)
-
-Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
 ## Volete provarlo, o adattarlo al vostro lavoro?
 
