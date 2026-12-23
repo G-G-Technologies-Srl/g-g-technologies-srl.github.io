@@ -17,10 +17,6 @@ Personal data stays on the computer or is masked before it reaches the cloud, an
 
 Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** the first project
-- **18** years in manufacturing
-- **900** workers in the study
-
 *The starting point*
 
 ## Using AI means knowing where personal data goes.
@@ -61,10 +57,10 @@ AI agents work on the computer of the firm or the company. Towards the cloud, da
 
 ### Titanium Fences, coming soon
 
-Controls the connections of AI applications on the Mac. It allows only authorised destinations and replaces sensitive data with placeholders before it reaches a remote model.
+Controls the connections of AI applications on the Mac. It allows only authorised destinations, reads outgoing text locally and replaces personal and confidential data with placeholders before it reaches a remote model.
 
 - Authorised destinations for each application
-- A record of decisions in which every change shows
+- A record of decisions that keeps only metadata
 - A trial mode that shows what would be blocked
 
 ### Titanium Profiles
@@ -81,7 +77,7 @@ We list the AI tools in use, classify the data and prepare the technical documen
 
 - An inventory of tools and accounts
 - Updated entries for the record of processing
-- Technical input for the impact assessment (DPIA)
+- Technical input for the data protection impact assessment (DPIA)
 
 *How we work*
 
@@ -117,11 +113,11 @@ The tools are installed, the people who will use them are trained, as Article 4 
 
 ### Can I use an AI assistant with my clients' personal data?
 
-Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text without the identifiers.
+Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text with placeholders in place of the data that was recognised.
 
-### Is anonymisation enough for GDPR compliance?
+### Is masking the data enough for GDPR compliance?
 
-No, and nobody can decide it for you: the assessment belongs to the data controller. Masking reduces the data that leaves and makes its path verifiable, and it is one element of that assessment. This is why we document which fields are replaced and how to check it.
+No, the assessment belongs to the data controller. Masking is a form of pseudonymisation: it replaces personal data with placeholders and keeps on the computer the key needed to restore it. Unlike anonymisation it is reversible, so for whoever holds the key the data remains personal and the GDPR continues to apply. It does reduce the data that leaves, and it is one element of the assessment. This is why we document which fields are replaced and how to check it.
 
 ### Does the Digital Omnibus change anything for me today?
 
@@ -141,7 +137,7 @@ Which tools are used, on which data, on which lawful basis and with which securi
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 

@@ -1,6 +1,6 @@
 ---
 title: "Consulenza AI per aziende: agenti e processi — G&G Technologies"
-description: "Consulenza e sviluppo AI per aziende: agenti e LLM integrati nei processi, ricerca semantica (RAG) sui documenti e integrazione con ERP e gestionali."
+description: "Consulenza e sviluppo AI per aziende: agenti e modelli linguistici integrati nei processi, ricerca sui documenti aziendali e collegamento con i gestionali."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/servizi/intelligenza-artificiale/
@@ -27,7 +27,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Una dimostrazione lavora su dati preparati per l'occasione. I dati reali sono incompleti, eterogenei e distribuiti su più sistemi, ed è su questi che un progetto deve funzionare.
 
-Per questo la consulenza parte dal processo: dove si perde tempo, dove nascono gli errori, quali dati esistono già senza essere usati. Poi costruiamo agenti dedicati a un compito preciso e integriamo i modelli linguistici (LLM) nei sistemi in uso.
+Per questo la consulenza parte dal processo: dove si perde tempo, dove nascono gli errori, quali dati esistono già senza essere usati. Poi costruiamo agenti dedicati a un compito preciso e integriamo nei sistemi in uso i modelli linguistici, in inglese *large language models* (LLM), cioè i modelli AI che leggono e scrivono testo.
 
 Quando i dati sono personali o riservati, li trattiamo in sede o li mascheriamo prima del cloud, e documentiamo le scelte come chiedono il GDPR e l'AI Act. I dettagli sono nelle pagine su [AI e GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/) e sull'[IA sovrana](https://ggtechnologies.sm/servizi/ia-sovrana/).
 
@@ -59,7 +59,7 @@ E chi lo firma si controlla allo stesso modo: ha completato il programma europeo
 
 ## Come l'AI entra in azienda partendo dai sistemi che esistono già.
 
-Se i documenti non possono uscire dall'azienda, il capitolo è un altro: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
+Se i documenti non possono uscire dall'azienda, il modello si esegue in sede: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
 
 ### Agenti costruiti su un compito preciso
 
@@ -83,13 +83,13 @@ Estrazione e lettura di dati che non stanno in una tabella: documenti, registri 
 
 - Lettura di documenti e archivi storici
 - Normalizzazione di dati sparsi
-- Ricerca semantica sui documenti (RAG)
+- Ricerca per significato nei documenti, con le fonti (RAG)
 
 ### Integrazione nei processi esistenti
 
 L'AI si collega ai gestionali e ai flussi di lavoro già in uso, che restano come sono.
 
-- Integrazione con ERP e gestionali in uso
+- Collegamento con il gestionale (ERP) in uso
 - Automazione dei passaggi ripetitivi
 - I dati restano dove sono
 
@@ -143,7 +143,7 @@ Dipende dall'uso. Per la maggior parte degli agenti aziendali valgono l'obbligo 
 
 ### Che prove posso controllare prima di parlare con voi?
 
-Tre, e si controllano da fuori: Podz.AI si scarica e si prova, gli articoli elencano le fonti in fondo a ciascuno, e lo studio sui wearable ha un identificatore permanente. I nomi dei clienti restano fuori: quasi tutti i lavori sono coperti da accordi di riservatezza, e chi vi mostra i nomi degli altri un giorno mostrerà il vostro. È la stessa scelta che vi proponiamo per i vostri dati. Del resto parliamo descrivendo i problemi, non i nomi.
+Tre, e si controllano da fuori: Podz.AI si scarica e si prova, gli articoli elencano le fonti in fondo a ciascuno, e lo studio sui wearable ha un identificatore permanente. I nomi dei clienti restano fuori: quasi tutti i lavori sono coperti da accordi di riservatezza, che rispettiamo. È la stessa scelta che vi proponiamo per i vostri dati. Del resto parliamo descrivendo i problemi, non i nomi.
 
 ### Come si capisce se un progetto AI conviene?
 
@@ -159,7 +159,7 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
 

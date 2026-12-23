@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/servizi/ai-sviluppo-software/
 translation: https://ggtechnologies.sm/en/services/ai-software-development/index.md
 ---
 
-# Il codice lo propone un agente. Lo firma una persona.
+# Agenti AI per lo sviluppo del software, con la revisione di una persona.
 
 *AI per lo sviluppo del software*
 
@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## Scrivere è la parte veloce. Il resto è il lavoro.
+## Con gli agenti AI il lavoro si sposta su revisione e prove.
 
 Un agente scrive in pochi minuti quello che prima richiedeva una giornata, e il collo di bottiglia si sposta più avanti: revisione, prove automatiche, integrazione, e il tempo che serve a capire se quel codice fa davvero quello che deve fare.
 
@@ -95,7 +95,7 @@ La formazione fa parte della messa in esercizio: chi sviluppa impara a leggere, 
 
 *Come lavoriamo*
 
-## Prima le regole del vostro repository, poi l'agente.
+## Le regole del repository si scrivono prima di introdurre l'agente.
 
 01
 
@@ -105,7 +105,7 @@ Come lavora il team oggi: rami, revisioni, prove, rilasci. L'agente entra qui, n
 
 02
 
-### Decidere dove gira
+### Scegliere modello e infrastruttura
 
 Modello e infrastruttura, in base a dove può stare il codice e a quanto si vuole spendere.
 
@@ -127,7 +127,7 @@ Tempo per modifica, difetti trovati in revisione e costo per compito, confrontat
 
 ### Il codice della mia azienda finisce in un modello di terze parti?
 
-Solo se lo decidete voi. Con i modelli che girano sulle vostre macchine il codice resta lì; con i modelli commerciali si sceglie il piano e si fissano nel contratto il luogo del trattamento e la riservatezza, prima di cominciare.
+Solo se lo decidete voi. Con i modelli eseguiti sulle vostre macchine il codice resta lì; con i modelli commerciali si sceglie il piano e si fissano nel contratto il luogo del trattamento e la riservatezza, prima di cominciare.
 
 ### Quanto costa in pratica?
 

@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/projects/home-care-robot/
 translation: https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/index.md
 ---
 
-# A robot for elderly care that lives in a home, not a factory.
+# A robot that helps elderly people at home.
 
 *Project in development*
 
@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Why we work on it*
 
-## The camera in the room is the problem, not the answer.
+## Images and sounds of the home are processed on board.
 
 Anyone caring for an elderly parent would like to know whether they have fallen, whether they have eaten, whether the house is too cold. The tools that make that possible — cameras, microphones, sensors — are also the ones nobody wants in the living room, because they send everything to somebody else's server.
 
@@ -51,7 +51,7 @@ Reachy Mini, the open-source platform by Pollen Robotics (Hugging Face group).
 
 *How it is built*
 
-## An open-source robot, a voice, and a model that runs on board.
+## The prototype combines an open-source robot, voice commands and an on-board AI model.
 
 *Where the robot's data goes.* Camera, microphone, temperature and humidity feed the robot. The model runs on board and answers by voice. Audio and video never leave the house.
 
@@ -65,10 +65,10 @@ We start from [Reachy Mini](https://pollen-robotics.com/reachy-mini/), the open-
 
 ### Voice and model on board
 
-A voice module and an internal LLM: you talk to the robot in plain words and the answer is formed on the machine, which works on its own.
+A voice module and an internal language model: you talk to the robot in plain words and the answer is formed on the machine, which works on its own.
 
 - Driven by voice
-- LLM running locally
+- Language model running locally
 - Works even with the network down
 
 ### Sensing the environment
@@ -87,7 +87,7 @@ Camera, temperature, humidity and microphone, all read on board. On the micropho
 
 ### Today
 
-A working prototype on Reachy Mini, with the voice module, the on-board LLM and the ambient sensors.
+A working prototype on Reachy Mini, with the voice module, the on-board language model and the ambient sensors.
 
 02
 

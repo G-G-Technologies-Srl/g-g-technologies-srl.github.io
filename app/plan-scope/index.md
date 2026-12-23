@@ -1,6 +1,6 @@
 ---
 title: "Plan Scope — progetti e scadenze nel browser | G&G Technologies"
-description: "Per organizzare progetti, eventi e campagne: pagine scritte, attività e scadenze in un posto solo. Gira nel browser e i dati restano sul vostro computer."
+description: "Per organizzare progetti, eventi e campagne: pagine scritte, attività e scadenze in un posto solo. Funziona nel browser e i dati restano sul vostro computer."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/app/plan-scope/
@@ -11,7 +11,7 @@ translation: https://ggtechnologies.sm/en/app/plan-scope/index.md
 
 *App gratuita, codice pubblico*
 
-Le pagine scritte e le date da rispettare nello stesso posto. L'app gira nel browser: quello che si scrive resta sul vostro computer.
+Le pagine scritte e le date da rispettare nello stesso posto. L'app funziona nel browser: quello che si scrive resta sul vostro computer.
 
 Categoria · [Gestionale](https://ggtechnologies.sm/app/?tag=gestionale)
 
@@ -62,7 +62,7 @@ Lavorare in due passa da una cartella, non da un account. Si sceglie una cartell
 - Promemoria delle scadenze, in tre modi: dentro il calendario esportato — e lì suona il vostro calendario, sul telefono, anche ad app chiusa da mesi — con un riepilogo alla riapertura dell'app, e con una notifica di sistema dove il browser la permette. Anticipo in giorni e orario si scelgono liberamente.
 - Lavora in due attraverso una cartella condivisa: Dropbox, OneDrive, Google Drive. Le pagine sono file Markdown, leggibili anche con Obsidian.
 - Importa una bacheca Trello e un export Notion, per quello che si può portare.
-- Lo stesso progetto si apre in Invoice Scope, che usa questo formato: lì un piano sta accanto al preventivo e alle fatture di quel lavoro. Un progetto sta dove sta il suo denaro — se è un piano e basta, sta qui.
+- Lo stesso progetto si apre in Invoice Scope, che usa questo formato: lì un piano sta accanto al preventivo e alle fatture di quel lavoro. Se il progetto ha un preventivo e delle fatture si gestisce in Invoice Scope; se riguarda soltanto il piano di lavoro, si gestisce qui.
 - Annulla le cancellazioni: quello che si elimina resta recuperabile per trenta giorni, o fino allo svuotamento del cestino.
 - Funziona in italiano e in inglese, e nel tema chiaro come in quello scuro.
 
@@ -121,7 +121,7 @@ Dopo la prima apertura funziona anche senza rete.
 
 #### Aggiornamenti
 
-Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala e basta toccarla per passare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/plan-scope/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
+Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala ed è sufficiente toccarla per aggiornare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/plan-scope/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
 
 #### In due
 

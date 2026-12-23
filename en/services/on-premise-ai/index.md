@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/services/on-premise-ai/
 translation: https://ggtechnologies.sm/servizi/ai-on-premise/index.md
 ---
 
-# AI that works where your data already is.
+# On-premise AI: the models run on your own servers.
 
 *On-premise AI*
 
@@ -27,7 +27,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Many companies stop short of AI for one reason: the data they would need to use it on is exactly the data that cannot leave. Medical records, contracts, designs, customer and supplier data.
 
-The answer is a model that runs inside your own infrastructure, which the documents do not leave. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.
+The answer is a large language model (LLM) that runs inside your own infrastructure, which the documents do not leave: that is what on-premise and self-hosted mean. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.
 
 #### Based in
 
@@ -60,10 +60,10 @@ The [release history](https://github.com/G-G-Technologies-Srl/digisense-releases
 Models and data on the same machine or server. Processing works with the network unplugged.
 
 - The data stays inside your infrastructure
-- Open, self-hosted models, keys kept in-house
-- The limit is the GPU you have available
+- Open models, with access keys kept in-house
+- The limit is the graphics card (GPU) available
 
-### Hybrid architecture with anonymisation
+### Hybrid architecture with data masking
 
 The processing stays on-premise. When cloud power is needed, personal data is masked before it is sent and restored in the answer.
 
@@ -111,13 +111,13 @@ The system is maintained, the models are updated and the architecture evolves wi
 
 ## Frequently asked questions
 
-### Can I use a local LLM with confidential company documents?
+### Can I use a local model with confidential company documents?
 
 Yes. The model runs on your own servers, on site or in a data centre you choose, and the documents stay within your infrastructure.
 
 ### What machine does it take to run AI on-premise?
 
-It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.
+It depends on model size and load, and in practice on how much memory the GPU, the graphics processor, has. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.
 
 ### Is local AI less capable than cloud AI?
 
@@ -127,7 +127,7 @@ On generic tasks, frontier cloud models remain more powerful. On a defined task 
 
 Yes, that is the most common setup. You start fully in-house and open to the cloud only for the steps that need it, with personal data masked before sending.
 
-### Is anonymisation enough for compliance?
+### Is data masking enough for compliance?
 
 On its own, no, and the distinction is a technical one: for GDPR purposes the compliance assessment belongs to the data controller — whoever decides why and how that data is used. What you need in order to make it, we document: which fields are masked, what actually leaves, and how you verify it.
 
@@ -141,7 +141,7 @@ On your own servers. In an on-premise architecture the model runs inside your ow
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 

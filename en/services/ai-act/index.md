@@ -17,10 +17,6 @@ The Digital Omnibus moved the high-risk deadlines, while AI literacy and transpa
 
 Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** the first project
-- **18** years in manufacturing
-- **900** workers in the study
-
 *The timeline*
 
 ## The AI Act deadlines after Regulation (EU) 2026/1744.
@@ -31,7 +27,7 @@ Since 2 February 2025 the prohibitions in Article 5 and the AI literacy duty in 
 
 The obligations for high-risk systems listed in Annex III, such as those used in recruitment or credit scoring, apply from 2 December 2027. For systems built into products that are already regulated, the date is 2 August 2028.
 
-In Italy the AI Act sits alongside Law 132/2025, in force since 10 October 2025, and Legislative Decree 179/2026, in force since 23 October 2026, which entrusts supervision to AgID and ACN and sets out the penalties. Law 132/2025 lays down rules for employment, healthcare, the liberal professions and public administration, without adding obligations for AI systems beyond the AI Act.
+In Italy the AI Act sits alongside Law 132/2025, in force since 10 October 2025, and Legislative Decree 179/2026, in force since 23 October 2026, which sets out the penalties and names the authorities: the National Cybersecurity Agency (ACN) supervises the market and is the contact point with the European Union, the Agency for Digital Italy (AgID) is the notifying authority. Law 132/2025 lays down rules for employment, healthcare, the liberal professions and public administration, without adding obligations for AI systems beyond the AI Act.
 
 #### AI Act
 
@@ -43,7 +39,7 @@ Annex III systems from 2 December 2027; systems built into regulated products fr
 
 #### In Italy
 
-Law 132/2025 and Legislative Decree 179/2026; national authorities AgID and ACN.
+Law 132/2025 and Legislative Decree 179/2026; ACN for market surveillance, AgID as notifying authority.
 
 #### Last review
 
@@ -139,7 +135,7 @@ Not for AI systems: Article 3 of Law 132/2025 rules that out. It does lay down s
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 

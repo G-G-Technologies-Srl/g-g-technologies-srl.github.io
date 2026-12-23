@@ -31,7 +31,7 @@ Each session produces a tool that can be used the next day: verified requests, a
 
 At the end, everything produced is exported to the participant's own files, which open in any program. The account remains the participant's, with everything configured in it.
 
-The tools are Claude Pro, which we recommend, or ChatGPT Plus; two courses require Claude Pro. Four courses out of seven run entirely in the browser, so they work on centrally managed company computers.
+The tools are Claude Pro, which we recommend, or ChatGPT Plus; two courses require Claude Pro. They are personal plans: the exercises use sample data only, never the personal data of clients or employees. Work on real data calls for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/). Four courses out of seven run entirely in the browser, so they work on centrally managed company computers.
 
 #### Duration
 
@@ -206,7 +206,7 @@ Yes. On-site courses are reserved for participants from the organisation that re
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 

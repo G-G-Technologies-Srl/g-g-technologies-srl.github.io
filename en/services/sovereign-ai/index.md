@@ -17,10 +17,6 @@ A local model, a European provider or a non-EU provider with the data masked: th
 
 Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** the first project
-- **18** years in manufacturing
-- **900** workers in the study
-
 *The starting point*
 
 ## Sovereignty depends on jurisdiction as well as on where the server is.
@@ -129,7 +125,7 @@ In the Republic of San Marino, where G&G Technologies is based. With a local arc
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Where a browser app keeps its data](https://ggtechnologies.sm/en/insights/browser-apps-data/)
 

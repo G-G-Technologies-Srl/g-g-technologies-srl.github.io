@@ -1,5 +1,5 @@
 ---
-title: "AI e privacy: l'IA nel rispetto del GDPR — G&G Technologies"
+title: "AI e privacy: usare l'AI nel rispetto del GDPR — G&G"
 description: "Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento."
 publisher: "G&G Technologies"
 lang: it
@@ -16,10 +16,6 @@ I dati personali restano sul computer o vengono mascherati prima del cloud, e og
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 
 Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
-
-- **1997** il primo progetto
-- **18** anni nella manifattura
-- **900** operatori nello studio
 
 *Il punto di partenza*
 
@@ -61,10 +57,10 @@ Gli agenti AI lavorano sul computer dello studio o dell'azienda. Verso il cloud,
 
 ### Titanium Fences, in arrivo
 
-Controlla le connessioni delle applicazioni AI sul Mac. Consente solo le destinazioni autorizzate e sostituisce i dati sensibili con segnaposto prima che arrivino a un modello remoto.
+Controlla le connessioni delle applicazioni AI sul Mac. Consente solo le destinazioni autorizzate, legge in locale i testi in uscita e sostituisce i dati personali e riservati con segnaposto prima che arrivino a un modello remoto.
 
 - Destinazioni autorizzate per ogni applicazione
-- Registro delle decisioni che rende visibile ogni modifica
+- Registro delle decisioni, con i soli metadati
 - Modalità di prova che mostra che cosa verrebbe bloccato
 
 ### Titanium Profiles
@@ -81,7 +77,7 @@ Censiamo gli strumenti AI in uso, classifichiamo i dati e prepariamo la document
 
 - Censimento degli strumenti e degli account
 - Voci aggiornate del registro dei trattamenti
-- Elementi tecnici per la valutazione d'impatto (DPIA)
+- Elementi tecnici per la valutazione d'impatto sulla protezione dei dati (DPIA)
 
 *Come lavoriamo*
 
@@ -117,11 +113,11 @@ Si installano gli strumenti, si formano le persone che li useranno, come chiede 
 
 ### Posso usare un assistente AI con i dati personali dei miei clienti?
 
-Sì, se il trattamento ha una base giuridica, il fornitore ha firmato un accordo come responsabile del trattamento e i dati che escono dall'Unione europea sono coperti da una garanzia valida. Con un modello locale il trasferimento non avviene; con i dati mascherati prima dell'invio, il fornitore riceve il testo senza gli identificativi.
+Sì, se il trattamento ha una base giuridica, il fornitore ha firmato un accordo come responsabile del trattamento e i dati che escono dall'Unione europea sono coperti da una garanzia valida. Con un modello locale il trasferimento non avviene; con i dati mascherati prima dell'invio, il fornitore riceve il testo con i segnaposto al posto dei dati riconosciuti.
 
-### L'anonimizzazione è sufficiente per la conformità al GDPR?
+### Mascherare i dati è sufficiente per la conformità al GDPR?
 
-No, e nessuno può dirlo al posto vostro: la valutazione spetta al titolare del trattamento. Il mascheramento riduce i dati che escono e rende verificabile il loro percorso, ed è uno degli elementi di quella valutazione. Per questo documentiamo quali campi vengono sostituiti e come controllarlo.
+No, la valutazione spetta al titolare del trattamento. Il mascheramento è una pseudonimizzazione: sostituisce i dati personali con segnaposto e conserva sul computer la corrispondenza per ripristinarli. A differenza dell'anonimizzazione è reversibile, quindi per chi conserva la corrispondenza i dati restano personali e il GDPR continua ad applicarsi. Riduce però i dati che escono, ed è uno degli elementi della valutazione. Per questo documentiamo quali campi vengono sostituiti e come controllarlo.
 
 ### Il Digital Omnibus cambia qualcosa per me oggi?
 
@@ -141,7 +137,7 @@ Quali strumenti si usano, su quali dati, con quale base giuridica e con quali mi
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 

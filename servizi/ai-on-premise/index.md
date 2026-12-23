@@ -1,13 +1,13 @@
 ---
 title: "AI on-premise: modelli sui vostri server — G&G Technologies"
-description: "AI on-premise e LLM self-hosted: i modelli girano sui vostri server e i documenti non lasciano l'infrastruttura. Progettazione europea, da San Marino."
+description: "AI on-premise, cioè in sede: i modelli vengono eseguiti sui vostri server e i documenti restano nella vostra infrastruttura. Progettazione europea."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/servizi/ai-on-premise/
 translation: https://ggtechnologies.sm/en/services/on-premise-ai/index.md
 ---
 
-# L'AI lavora dove stanno già i vostri dati.
+# AI on-premise: i modelli lavorano sui vostri server.
 
 *AI on-premise*
 
@@ -27,7 +27,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Molte aziende si fermano davanti all'AI per un motivo solo: i dati su cui servirebbe usarla sono proprio quelli che non possono uscire. Cartelle cliniche, contratti, progetti, dati di clienti e fornitori.
 
-La soluzione è un modello eseguito dentro la vostra infrastruttura, da cui i documenti non escono. È il principio su cui è costruito Podz.AI, ed è lo stesso che applichiamo nei progetti su misura. Per il GDPR la conseguenza è pratica: il trasferimento verso un fornitore esterno non avviene, e la valutazione dei rischi si semplifica.
+La soluzione è un modello linguistico (in inglese LLM) eseguito dentro la vostra infrastruttura, da cui i documenti non escono: è questo il significato di *on-premise* e di *self-hosted*. È il principio su cui è costruito Podz.AI, ed è lo stesso che applichiamo nei progetti su misura. Per il GDPR la conseguenza è pratica: il trasferimento verso un fornitore esterno non avviene, e la valutazione dei rischi si semplifica.
 
 #### Sede
 
@@ -45,7 +45,7 @@ Podz.AI, la postazione di lavoro con intelligenza artificiale; Titanium AI, in a
 
 ### Il metodo descritto in questa pagina è un programma da provare.
 
-Tutto quello che sta scritto qui sopra — il modello che gira dentro la vostra infrastruttura, i documenti che non la lasciano, i dati personali mascherati quando serve il cloud — è già dentro un programma che potete installare.
+Tutto quello che sta scritto qui sopra — il modello eseguito dentro la vostra infrastruttura, i documenti che non la lasciano, i dati personali mascherati quando serve il cloud — è già dentro un programma che potete installare.
 
 Si chiama **Podz.AI**, è il nostro prodotto, e la prova dura trenta giorni. Si scarica, gli si affidano i documenti e si osserva cosa fa. Se qualcuno vi presenta l'AI on-premise, provare quello che ha costruito è il modo più rapido di capire se sa costruirla.
 
@@ -60,10 +60,10 @@ Anche lo [storico delle versioni](https://github.com/G-G-Technologies-Srl/digise
 Modelli e dati sulla stessa macchina o sullo stesso server. L'elaborazione funziona anche a rete staccata.
 
 - I dati restano nella vostra infrastruttura
-- Modelli aperti, self-hosted, chiavi custodite in azienda
-- Il limite è la GPU che avete a disposizione
+- Modelli aperti e chiavi di accesso custodite in azienda
+- Il limite è la scheda grafica (GPU) disponibile
 
-### Architettura ibrida con anonimizzazione
+### Architettura ibrida con mascheramento dei dati
 
 L'elaborazione resta on-premise. Quando serve la potenza del cloud, i dati personali vengono mascherati prima dell'invio e ripristinati nella risposta.
 
@@ -111,13 +111,13 @@ Il sistema riceve manutenzione, i modelli si aggiornano e l'architettura evolve 
 
 ## Domande frequenti
 
-### Posso usare un LLM locale con i documenti riservati dell'azienda?
+### Posso usare un modello locale con i documenti riservati dell'azienda?
 
-Sì. Il modello gira sui vostri server, in sede o in un data center scelto da voi, e i documenti restano nella vostra infrastruttura.
+Sì. Il modello viene eseguito sui vostri server, in sede o in un data center scelto da voi, e i documenti restano nella vostra infrastruttura.
 
-### Che macchina serve per far girare l'AI on-premise?
+### Quale computer serve per l'AI on-premise?
 
-Dipende dalla dimensione del modello e dal carico, e in pratica dipende dalla memoria della GPU. Per un uso personale sono sufficienti un Mac con chip Apple silicon o un PC con una GPU dedicata; per un uso aziendale continuo serve un server con GPU. Il dimensionamento esatto si definisce insieme, prima del preventivo. È un mestiere che facciamo da prima che servisse all'AI: alla fine degli anni Novanta il nostro amministratore delegato assemblava workstation con le schede video scelte per far girare il CAD, e il vincolo da rispettare era lo stesso.
+Dipende dalla dimensione del modello e dal carico, e in pratica dipende dalla memoria della GPU, il processore grafico. Per un uso personale sono sufficienti un Mac con chip Apple silicon o un PC con una GPU dedicata; per un uso aziendale continuo serve un server con GPU. Il dimensionamento esatto si definisce insieme, prima del preventivo. È un mestiere che facciamo da prima che servisse all'AI: alla fine degli anni Novanta il nostro amministratore delegato assemblava computer con le schede video scelte per i programmi di disegno tecnico (CAD), e il vincolo da rispettare era lo stesso.
 
 ### L'AI locale è meno capace di quella in cloud?
 
@@ -127,13 +127,13 @@ Su compiti generici, i modelli di frontiera in cloud restano più potenti. Su un
 
 Sì, è la configurazione più comune. Si parte con tutto on-premise e si apre al cloud solo per i passaggi che lo richiedono, con i dati personali mascherati prima dell'invio.
 
-### L'anonimizzazione è sufficiente per la conformità?
+### Il mascheramento dei dati è sufficiente per la conformità?
 
 Da sola no, ed è una distinzione tecnica: ai fini del GDPR la valutazione di conformità è del titolare del trattamento, cioè di chi decide perché e come quei dati vengono usati. Quello che serve per farla lo documentiamo noi: quali campi vengono mascherati, cosa esce davvero e come verificarlo.
 
 ### Dove vengono elaborati i miei dati, se siete a San Marino?
 
-Sui vostri server. In un'architettura on-premise il modello gira dentro la vostra infrastruttura: il luogo del trattamento è il vostro, e la sede del fornitore incide sul contratto, non sul percorso dei dati. È la differenza con un servizio in cloud, dove quel percorso passa per forza dal fornitore. Quando è un servizio nostro a elaborare dati per conto vostro, legge applicabile e luogo del trattamento stanno nel contratto, prima di cominciare.
+Sui vostri server. In un'architettura on-premise il modello viene eseguito nella vostra infrastruttura: il luogo del trattamento è il vostro, e la sede del fornitore incide sul contratto, non sul percorso dei dati. È la differenza con un servizio in cloud, dove quel percorso passa per forza dal fornitore. Quando è un servizio nostro a elaborare dati per conto vostro, legge applicabile e luogo del trattamento stanno nel contratto, prima di cominciare.
 
 *Insights*
 
@@ -141,7 +141,7 @@ Sui vostri server. In un'architettura on-premise il modello gira dentro la vostr
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 

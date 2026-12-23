@@ -1,6 +1,6 @@
 ---
 title: "Intelligenza artificiale, GDPR e AI Act — G&G Technologies"
-description: "Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997."
+description: "Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. Con sede a San Marino."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/
@@ -26,7 +26,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## L'intelligenza artificiale nel rispetto delle norme europee.
 
-Gli strumenti e il metodo sono gli stessi per PMI, studi legali e commerciali, medici, professionisti e pubbliche amministrazioni: cambiano i dati da proteggere.
+Gli strumenti e il metodo sono gli stessi per piccole e medie imprese, studi legali e commerciali, consulenti e medici: cambiano i dati da proteggere. Le regole per chi esercita una professione sono nella pagina [AI negli studi professionali](https://ggtechnologies.sm/servizi/ai-studi-professionali/).
 
 ### AI e privacy
 
@@ -44,7 +44,7 @@ Il motore AI si sceglie compito per compito: locale, di un fornitore europeo o e
 
 - Modelli eseguiti in sede
 - Fornitori con sede nell'UE
-- Claude e ChatGPT con dati mascherati
+- Claude e modelli GPT con dati mascherati
 
 [IA sovrana, nel dettaglio →](https://ggtechnologies.sm/servizi/ia-sovrana/)
 
@@ -64,7 +64,7 @@ Settori in cui abbiamo lavorato: sanità, sport, manifattura, rete vendita.
 
 *Perché noi*
 
-## Quattro cose che portiamo in ogni progetto.
+## Come lavoriamo con i clienti.
 
 01
 
@@ -131,9 +131,9 @@ Assistente Legale, Ricercatore Web, Assistente Office: competenze pronte, come l
 
 ## Stiamo costruendo un robot per l'assistenza domiciliare.
 
-Su base **Reachy Mini**, con la voce e un modello che gira a bordo: il robot vede e sente, ma quello che riconosce resta in casa. Telecamera, microfono, temperatura e umidità, con i flussi che restano nella macchina.
+Su base **Reachy Mini**, con la voce e un modello eseguito a bordo: il robot vede e sente, ma quello che riconosce resta in casa. Telecamera, microfono, temperatura e umidità, con i flussi che restano nella macchina.
 
-Ci lavoriamo perché è il banco di prova più severo che **DigiSense®** possa avere: sensori, modello e voce sulla stessa macchina, dentro una casa vera. Il prototipo funziona — LLM a bordo, microfono, telecamera, temperatura — e la pagina del progetto descrive cosa fa oggi, cosa stiamo aggiungendo e con chi vorremmo provarlo.
+Ci lavoriamo perché è il banco di prova più severo che **DigiSense®** possa avere: sensori, modello e voce sulla stessa macchina, dentro una casa vera. Il prototipo funziona — modello linguistico a bordo, microfono, telecamera, temperatura — e la pagina del progetto descrive cosa fa oggi, cosa stiamo aggiungendo e con chi vorremmo provarlo.
 
 [Il progetto nel dettaglio →](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/)
 
@@ -147,11 +147,11 @@ Ci lavoriamo perché è il banco di prova più severo che **DigiSense®** possa 
 
 **G&G Technologies Srl** progetta e realizza tecnologia dalla Repubblica di San Marino. Alla guida c'è **Gian Angelo Geminiani**, che fa questo mestiere dal 1997. Attorno, una rete di collaboratori e partner tecnologici in più paesi: architetti software, progettisti elettronici, sistemisti, scelti in base al progetto. È il modo in cui una struttura piccola tiene insieme elettronica, robotica e AI: una competenza per volta, scelta sul progetto.
 
-Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — quasi tutto prima che l'insegna esistesse, e dall'interno delle aziende, non come fornitori. Tutto poggia sul nostro framework **DigiSense®**, ed è su quello che abbiamo costruito **Podz.AI**, la workstation AI personale che porta l'intelligenza artificiale sul computer di chi lavora con dati riservati.
+Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — quasi tutto prima che l'insegna esistesse, e dall'interno delle aziende, non come fornitori. Tutto poggia sul nostro framework **DigiSense®**, ed è su quello che abbiamo costruito **Podz.AI**, la postazione di lavoro con intelligenza artificiale per chi tratta dati riservati.
 
 Il lavoro sui wearable è entrato in due [studi con revisione paritaria](https://ggtechnologies.sm/servizi/wearable-medicale/) su «Sensors». Quello del 2024, firmato con il CNR e quattro università, ha seguito novecento operatori dell'emergenza per dodici mesi.
 
-Lavoriamo al fianco di imprenditori e professionisti: prima capiamo il processo, poi scegliamo la tecnologia. Mai il contrario.
+Lavoriamo al fianco di imprenditori e professionisti: studiamo il processo e poi scegliamo la tecnologia adatta.
 
 #### Sede a San Marino
 
@@ -183,7 +183,7 @@ Programma europeo EITCA/AI, 2025 · NVIDIA DLI, 2019
 
 *Da dove veniamo*
 
-## Il mestiere comincia nel 1997.
+## Il percorso professionale di Gian Angelo Geminiani.
 
 Dai processi di fabbrica ai dispositivi indossabili, dagli algoritmi alla ricerca universitaria. In ordine di tempo.
 
@@ -191,13 +191,13 @@ Dai processi di fabbrica ai dispositivi indossabili, dagli algoritmi alla ricerc
 
 ### Silcea Group, poi SkyLab
 
-Responsabile dei sistemi informativi in Silcea Group, con l'incarico di mettere in produzione il nuovo ERP — il gestionale che tiene insieme produzione, magazzino e amministrazione. Poi la fondazione di SkyLab, che assemblava workstation per studi di architettura, con schede video scelte per far girare il CAD. Dimensionare una macchina attorno al carico che deve sostenere è lo stesso mestiere di oggi, quando la domanda è quanta memoria GPU serve per tenere un modello in casa.
+Responsabile dei sistemi informativi in Silcea Group, con l'incarico di mettere in produzione il nuovo gestionale (ERP), che tiene insieme produzione, magazzino e amministrazione. Poi la fondazione di SkyLab, che assemblava computer per studi di architettura, con schede video scelte per i programmi di disegno tecnico (CAD). Dimensionare una macchina attorno al carico che deve sostenere è lo stesso mestiere di oggi, quando la domanda è quanta memoria deve avere la scheda grafica (GPU) per eseguire un modello in sede.
 
 2002 – 2020
 
 ### Diciotto anni in Gruppo Fontanot
 
-Dal 2002 project manager e architetto software in Albini & Fontanot Informatica, poi CIO, poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
+Dal 2002 project manager e architetto software in Albini & Fontanot Informatica, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
 
 2007 – 2008
 
@@ -215,7 +215,7 @@ Geminiani ha co-fondato e guidato Botika — nata come FunnyGain — azienda che
 
 ### Direzione tecnica in AccYouRate Group
 
-Quasi cinque anni da CTO di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È una delle affiliazioni dello [studio pubblicato su «Sensors»](https://ggtechnologies.sm/servizi/wearable-medicale/).
+Quasi cinque anni da direttore tecnico (CTO) di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È una delle affiliazioni dello [studio pubblicato su «Sensors»](https://ggtechnologies.sm/servizi/wearable-medicale/).
 
 dal 2022
 

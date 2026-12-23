@@ -109,15 +109,15 @@
         "name": "Can I use an AI assistant with my clients' personal data?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text without the identifiers."
+          "text": "Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text with placeholders in place of the data that was recognised."
         }
       },
       {
         "@type": "Question",
-        "name": "Is anonymisation enough for GDPR compliance?",
+        "name": "Is masking the data enough for GDPR compliance?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No, and nobody can decide it for you: the assessment belongs to the data controller. Masking reduces the data that leaves and makes its path verifiable, and it is one element of that assessment. This is why we document which fields are replaced and how to check it."
+          "text": "No, the assessment belongs to the data controller. Masking is a form of pseudonymisation: it replaces personal data with placeholders and keeps on the computer the key needed to restore it. Unlike anonymisation it is reversible, so for whoever holds the key the data remains personal and the GDPR continues to apply. It does reduce the data that leaves, and it is one element of the assessment. This is why we document which fields are replaced and how to check it."
         }
       },
       {
@@ -208,20 +208,7 @@
           <p class="hero-sub">Personal data stays on the computer or is masked before it reaches the cloud, and every step is documented for the data controller.</p>
           <div class="hero-ctas"><a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Information%20request">Talk to us</a></div>
           <p class="hero-note">Or write to us: <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></p>
-          <div class="hero-stats">
-            <div class="stat">
-              <div class="num">1997</div>
-              <div class="label">the first project</div>
-            </div>
-            <div class="stat">
-              <div class="num">18</div>
-              <div class="label">years in manufacturing</div>
-            </div>
-            <div class="stat">
-              <div class="num">900</div>
-              <div class="label">workers in the study</div>
-            </div>
-          </div>
+
         </div>
 
       <div class="hero-visual">
@@ -298,8 +285,8 @@
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8.3-7.5 9.5-4.4-1.2-7.5-5.1-7.5-9.5V6Z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg></div>
             <h3>Titanium Fences, coming soon</h3>
-            <p>Controls the connections of AI applications on the Mac. It allows only authorised destinations and replaces sensitive data with placeholders before it reaches a remote model.</p>
-            <ul><li>Authorised destinations for each application</li><li>A record of decisions in which every change shows</li><li>A trial mode that shows what would be blocked</li></ul>
+            <p>Controls the connections of AI applications on the Mac. It allows only authorised destinations, reads outgoing text locally and replaces personal and confidential data with placeholders before it reaches a remote model.</p>
+            <ul><li>Authorised destinations for each application</li><li>A record of decisions that keeps only metadata</li><li>A trial mode that shows what would be blocked</li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M9.5 9l1.8 1.8 3.2-3.4"/><path d="M8.6 13.6 7 21l5-2.5 5 2.5-1.6-7.4"/></svg></div>
@@ -311,7 +298,7 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
             <h3>Analysis and documentation</h3>
             <p>We list the AI tools in use, classify the data and prepare the technical documentation the data controller must be able to show.</p>
-            <ul><li>An inventory of tools and accounts</li><li>Updated entries for the record of processing</li><li>Technical input for the impact assessment (DPIA)</li></ul>
+            <ul><li>An inventory of tools and accounts</li><li>Updated entries for the record of processing</li><li>Technical input for the data protection impact assessment (DPIA)</li></ul>
           </article>
         </div>
       </div>
@@ -355,11 +342,11 @@
         <div class="faq-list">
           <details class="faq-item reveal">
             <summary>Can I use an AI assistant with my clients' personal data?</summary>
-            <p>Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text without the identifiers.</p>
+            <p>Yes, if the processing has a lawful basis, the provider has signed an agreement as processor and any data leaving the European Union is covered by a valid safeguard. With a local model there is no transfer at all; with the data masked before it is sent, the provider receives the text with placeholders in place of the data that was recognised.</p>
           </details>
           <details class="faq-item reveal">
-            <summary>Is anonymisation enough for GDPR compliance?</summary>
-            <p>No, and nobody can decide it for you: the assessment belongs to the data controller. Masking reduces the data that leaves and makes its path verifiable, and it is one element of that assessment. This is why we document which fields are replaced and how to check it.</p>
+            <summary>Is masking the data enough for GDPR compliance?</summary>
+            <p>No, the assessment belongs to the data controller. Masking is a form of pseudonymisation: it replaces personal data with placeholders and keeps on the computer the key needed to restore it. Unlike anonymisation it is reversible, so for whoever holds the key the data remains personal and the GDPR continues to apply. It does reduce the data that leaves, and it is one element of the assessment. This is why we document which fields are replaced and how to check it.</p>
           </details>
           <details class="faq-item reveal">
             <summary>Does the Digital Omnibus change anything for me today?</summary>
@@ -385,7 +372,7 @@
         <div class="related-grid">
           <a class="related-card reveal" href="/en/insights/ai-act-client-data/">
             <h3>The AI Act and client data</h3>
-            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.</p>
+            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.</p>
           </a>
           <a class="related-card reveal" href="/en/insights/autonomous-agents-boundaries/">
             <h3>Before you hand an AI agent the keys</h3>
@@ -450,11 +437,12 @@
             <li><a href="/en/services/ai-act/">AI Act and Digital Omnibus</a></li>
             <li><a href="/en/services/claude-chatgpt-gdpr/">Claude and ChatGPT at work</a></li>
             <li><a href="/en/services/sovereign-ai/">Sovereign and European AI</a></li>
+            <li><a href="/en/services/ai-professional-firms/">AI in professional firms</a></li>
             <li><a href="/en/services/medical-wearables/">Medical wearables</a></li>
             <li><a href="/en/services/robotics-automation/">Robotics &amp; Automation</a></li>
             <li><a href="/en/services/artificial-intelligence/">Artificial Intelligence</a></li>
             <li><a href="/en/services/on-premise-ai/">On-premise AI</a></li>
-            <li><a href="/en/services/ai-security/">AI for security</a></li>
+            <li><a href="/en/services/ai-security/">AI agent security</a></li>
             <li><a href="/en/services/ai-software-development/">AI for software development</a></li>
             <li><a href="/en/training/">Training</a></li>
           </ul>

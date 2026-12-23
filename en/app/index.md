@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/app/
 translation: https://ggtechnologies.sm/app/index.md
 ---
 
-# Tools that run on your computer, not on our servers.
+# Free apps that keep your data on your computer.
 
 *Free apps*
 

@@ -49,7 +49,7 @@ Da 100 € a persona, IVA esclusa; in sede più 800 €. Pagamento anticipato. [
 
 ### L'AI in locale, già in uso.
 
-Il modello eseguito all'interno dell'azienda è il principio della pagina [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/) e di [Podz.AI](https://ggtechnologies.sm/podz-ai/), la nostra workstation AI personale, disponibile in prova per trenta giorni.
+Il modello eseguito all'interno dell'azienda è il principio della pagina [AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/) e di [Podz.AI](https://ggtechnologies.sm/podz-ai/), la nostra postazione di lavoro con intelligenza artificiale, disponibile in prova per trenta giorni.
 
 *Il programma*
 

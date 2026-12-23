@@ -23,9 +23,9 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Where we start*
 
-## A wearable is a chain, not a device.
+## Sensor, firmware and platform are designed together.
 
-The chain starts at the sensor and ends when a doctor or a coach acts on the reading. If one link is weak — battery life, signal quality, the way the data reaches the person who has to read it — the device ends up in a drawer.
+The firmware is the program that makes the device's electronics work. Together with the sensor and the platform it forms a chain, which ends when a doctor or a coach acts on the reading. If one link is weak — battery life, signal quality, the way the data reaches the person who has to read it — the device ends up in a drawer.
 
 We design the whole chain. Electronics and firmware on one side, the platform that collects and processes the data on the other. We have built wearable solutions for vital-signs monitoring in both healthcare and sport.
 
@@ -69,7 +69,7 @@ Open access, CC BY licence, for all four studies.
 
 *What we build*
 
-## From the sensor to the dashboard, one project. Worn or in the room.
+## Devices to wear and sensors for the home environment.
 
 ### Custom electronics and firmware
 
@@ -105,7 +105,7 @@ Some measurements live in the room. Sensors in the home that follow the environm
 
 *How we work*
 
-## The parameter comes first. The technology comes last.
+## We start from the parameter to measure, then choose the technology.
 
 01
 
@@ -187,7 +187,7 @@ We automate work at the machine, connect it to your business software and measur
 
 ## Do you have a device to design, or one that should work better?
 
-Tell us which parameter you need to measure and who has to read it. A person from the team answers, not a form.
+Tell us which parameter you need to measure and who has to read it. A person from the team answers.
 
 - [Email us](mailto:info@ggtechnologies.sm?subject=Medical%20wearable%20project)
 - [Call us](tel:+3780549900824)

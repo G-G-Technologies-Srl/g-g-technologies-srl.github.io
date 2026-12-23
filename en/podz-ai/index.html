@@ -120,6 +120,14 @@
       },
       {
         "@type": "Question",
+        "name": "Can the recognition of personal data make mistakes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, like any automatic recognition. For data that carries a check code, such as the Italian tax code and the IBAN, an additional check blocks the request if one escapes the masking. Names and addresses have no code of this kind: for the most confidential documents the local engine is the right choice, because it processes them on your computer."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Can I use Claude and ChatGPT models inside Podz.AI?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -313,7 +321,7 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5h7M14 8.5h7M3 15.5h4M11 15.5h10"/><rect x="9.5" y="6" width="3.5" height="5" rx="1"/><rect x="6.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
             <h3>Data protection towards the cloud</h3>
             <p>With protection on, personal data is recognised on the computer and replaced with placeholders before it reaches a cloud engine. The real values return in the answer.</p>
-            <ul><li>Recognises tax codes, IBANs, names, addresses and dates</li><li>Requests blocked if an identifier escapes the masking</li><li>You decide what may leave</li></ul>
+            <ul><li>Recognises tax codes, IBANs, names, addresses and dates</li><li>Requests blocked if a tax code or an IBAN escapes</li><li>You decide what may leave</li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5M12 3.5c-2.6 2.4-3.9 5.2-3.9 8.5s1.3 6.1 3.9 8.5"/></svg></div>
@@ -334,7 +342,7 @@
       <div class="container">
         <div class="reveal">
           <div class="kicker">Who we built it for</div>
-          <h2>Podz.AI is designed for people who handle the documents of clients, patients or citizens.</h2>
+          <h2>Podz.AI is designed for professionals and SMEs that handle the documents of clients and patients.</h2>
         </div>
         <div class="pillars">
           <div class="pillar reveal">
@@ -350,8 +358,8 @@
             <p>Health data is a special category under the GDPR: with the local engine it stays on the practice's computer.</p>
           </div>
           <div class="pillar reveal">
-            <h3>SMEs and public administrations</h3>
-            <p>Quotations, contracts and case files: the AI works where the data already lives, and the decision stays with a person.</p>
+            <h3>Small and medium-sized enterprises</h3>
+            <p>Quotations, contracts and correspondence: the AI works where the data already lives, and the decision stays with a person.</p>
           </div>
         </div>
       </div>
@@ -370,6 +378,10 @@
           <details class="faq-item reveal">
             <summary>Does Podz.AI make me GDPR compliant?</summary>
             <p>No, and no software can do that on its own: the compliance assessment belongs to the data controller. Podz.AI makes it easier, because it reduces the data that leaves the computer and shows in every conversation what was protected.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Can the recognition of personal data make mistakes?</summary>
+            <p>Yes, like any automatic recognition. For data that carries a check code, such as the Italian tax code and the IBAN, an additional check blocks the request if one escapes the masking. Names and addresses have no code of this kind: for the most confidential documents the local engine is the right choice, because it processes them on your computer.</p>
           </details>
           <details class="faq-item reveal">
             <summary>Can I use Claude and ChatGPT models inside Podz.AI?</summary>
@@ -403,7 +415,7 @@
         <div class="related-grid">
           <a class="related-card reveal" href="/en/insights/ai-act-client-data/">
             <h3>The AI Act and client data</h3>
-            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.</p>
+            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.</p>
           </a>
           <a class="related-card reveal" href="/en/insights/autonomous-agents-boundaries/">
             <h3>Before you hand an AI agent the keys</h3>
@@ -464,11 +476,12 @@
             <li><a href="/en/services/ai-act/">AI Act and Digital Omnibus</a></li>
             <li><a href="/en/services/claude-chatgpt-gdpr/">Claude and ChatGPT at work</a></li>
             <li><a href="/en/services/sovereign-ai/">Sovereign and European AI</a></li>
+            <li><a href="/en/services/ai-professional-firms/">AI in professional firms</a></li>
             <li><a href="/en/services/medical-wearables/">Medical wearables</a></li>
             <li><a href="/en/services/robotics-automation/">Robotics &amp; Automation</a></li>
             <li><a href="/en/services/artificial-intelligence/">Artificial Intelligence</a></li>
             <li><a href="/en/services/on-premise-ai/">On-premise AI</a></li>
-            <li><a href="/en/services/ai-security/">AI for security</a></li>
+            <li><a href="/en/services/ai-security/">AI agent security</a></li>
             <li><a href="/en/services/ai-software-development/">AI for software development</a></li>
             <li><a href="/en/training/">Training</a></li>
           </ul>

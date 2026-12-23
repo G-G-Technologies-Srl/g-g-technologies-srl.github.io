@@ -1,5 +1,5 @@
 ---
-title: "AI per la sicurezza: il perimetro di un agente — G&G"
+title: "Sicurezza degli agenti AI: azioni e accessi — G&G"
 description: "Sicurezza degli agenti AI: un perimetro di azioni definito, accessi ridotti al necessario e approvazione umana. Revisione degli strumenti AI già in uso."
 publisher: "G&G Technologies"
 lang: it
@@ -7,9 +7,9 @@ canonical: https://ggtechnologies.sm/servizi/ai-sicurezza/
 translation: https://ggtechnologies.sm/en/services/ai-security/index.md
 ---
 
-# Un agente fa quello che gli è concesso di fare.
+# Sicurezza degli agenti AI: azioni, accessi e controlli.
 
-*AI per la sicurezza*
+*Sicurezza degli agenti AI*
 
 Un agente AI legge i dati e le istruzioni nello stesso testo. Il perimetro delle azioni, gli accessi e i casi che richiedono una conferma si decidono in fase di progetto.
 
@@ -43,7 +43,7 @@ Chi userà gli strumenti impara a riconoscere una richiesta che non va eseguita:
 
 #### Prodotti
 
-Titanium Fences, in arrivo, controlla le connessioni delle applicazioni AI sul Mac e registra ogni decisione.
+Titanium Fences, in arrivo, controlla le connessioni delle applicazioni AI sul Mac, legge in locale i testi in uscita per sostituire i dati personali e riservati con segnaposto e registra ogni decisione.
 
 #### Sviluppo
 
@@ -63,7 +63,7 @@ L'articolo dimostra che il ragionamento su dove passa il confine di un agente è
 
 ## Le decisioni che delimitano quello che un agente può fare.
 
-Se i dati non possono uscire dall'azienda, il capitolo è un altro: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
+Se i dati non possono uscire dall'azienda, il modello si esegue in sede: [come funziona l'AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/). Per chi userà gli strumenti ci sono i [corsi di formazione](https://ggtechnologies.sm/formazione/).
 
 ### Il perimetro delle azioni
 
@@ -75,15 +75,15 @@ Ogni agente ha un elenco chiuso di operazioni disponibili: quello che sta fuori 
 
 ### Accessi ridotti al necessario
 
-Credenziali dedicate all'agente, con i permessi del compito che deve svolgere e niente di più.
+Credenziali dedicate all'agente, con i soli permessi che il compito richiede.
 
 - Un'utenza per agente, distinta da quelle delle persone
-- Sola lettura dove basta leggere
+- Sola lettura dove è sufficiente leggere
 - Revoca immediata, senza toccare gli altri sistemi
 
 ### Il luogo dell'elaborazione
 
-Dove gira il modello è una decisione di progetto, e cambia chi risponde dei dati che l'agente legge.
+Il luogo in cui viene eseguito il modello è una decisione di progetto, e cambia chi risponde dei dati che l'agente legge.
 
 - Modelli sui vostri server quando i dati restano dentro
 - Mascheramento dei dati personali nelle architetture ibride
@@ -143,7 +143,7 @@ Sì. La revisione elenca, per ogni strumento, quali dati raggiunge, quali azioni
 
 ### Un modello in locale è sufficiente a mettere in sicurezza un agente?
 
-No, e le due cose rispondono a domande diverse. Il modello in locale decide dove vengono elaborati i dati; il perimetro decide che cosa l'agente può fare. Un agente che gira sui vostri server può comunque scrivere nei vostri sistemi.
+No, e le due cose rispondono a domande diverse. Il modello in locale decide dove vengono elaborati i dati; il perimetro decide che cosa l'agente può fare. Un agente eseguito sui vostri server può comunque scrivere nei vostri sistemi.
 
 ### Come faccio a sapere che cosa ha fatto l'agente?
 
@@ -159,7 +159,7 @@ Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stess
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ## Per approfondire
 

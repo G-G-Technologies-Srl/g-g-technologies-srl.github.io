@@ -1,6 +1,6 @@
 ---
 title: "Artificial intelligence, GDPR and AI Act — G&G Technologies"
-description: "Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. In San Marino since 1997."
+description: "Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. Based in San Marino."
 publisher: "G&G Technologies"
 lang: en
 canonical: https://ggtechnologies.sm/en/
@@ -26,7 +26,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Artificial intelligence in line with European rules.
 
-The tools and the method are the same for SMEs, law and accounting firms, doctors, professionals and public administrations: what changes is the data to protect.
+The tools and the method are the same for small and medium-sized enterprises, law and accounting firms, consultants and doctors: what changes is the data to protect. The rules for regulated professions are on the page [AI in professional firms](https://ggtechnologies.sm/en/services/ai-professional-firms/).
 
 ### AI privacy
 
@@ -44,7 +44,7 @@ The AI engine is chosen task by task: local, from a European provider or from a 
 
 - Models run on the premises
 - Providers based in the EU
-- Claude and ChatGPT with masked data
+- Claude and GPT models with masked data
 
 [Sovereign AI in detail →](https://ggtechnologies.sm/en/services/sovereign-ai/)
 
@@ -64,7 +64,7 @@ Sectors we have worked in: healthcare, sport, manufacturing, sales networks.
 
 *Why us*
 
-## Four things we bring to every project.
+## How we work with clients.
 
 01
 
@@ -133,7 +133,7 @@ Legal Assistant, Web Researcher, Office Assistant: ready-made expertise, like ap
 
 On a **Reachy Mini** base, with voice and a model running on board: the robot sees and hears, but what it recognises stays in the house. Camera, microphone, temperature and humidity, with the streams staying on the machine.
 
-We work on it because it is the hardest test **DigiSense®** can face: sensors, model and voice on one machine, inside a real home. The prototype works — an LLM on board, microphone, camera, temperature — and the project page says what it does today, what we are adding, and who we would like to try it with.
+We work on it because it is the hardest test **DigiSense®** can face: sensors, model and voice on one machine, inside a real home. The prototype works — a language model on board, microphone, camera, temperature — and the project page says what it does today, what we are adding, and who we would like to try it with.
 
 [See the project →](https://ggtechnologies.sm/en/projects/home-care-robot/)
 
@@ -151,7 +151,7 @@ This group of people has digitalised sales processes, automated factories and de
 
 The wearable work went into two [peer-reviewed studies](https://ggtechnologies.sm/en/services/medical-wearables/) in “Sensors”. The 2024 one, written with the Italian National Research Council and four universities, followed nine hundred emergency workers for twelve months.
 
-We work side by side with entrepreneurs and professionals: first we understand the process, then we choose the technology. Never the other way around.
+We work side by side with entrepreneurs and professionals: we study the process, then we choose the right technology.
 
 #### Based in San Marino
 
@@ -183,7 +183,7 @@ European EITCA/AI programme, 2025 · NVIDIA DLI, 2019
 
 *Where we come from*
 
-## The trade starts in 1997.
+## The professional path of Gian Angelo Geminiani.
 
 From factory processes to wearable devices, from algorithms to university research. In chronological order.
 
@@ -197,7 +197,7 @@ Head of information systems at Silcea Group, tasked with putting the new ERP int
 
 ### Eighteen years at Gruppo Fontanot
 
-From 2002 project manager and software architect at Albini & Fontanot Informatica, then CIO, then head of development and digital innovation manager for the group. Production processes, logistics, sales network management, product configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
+From 2002 project manager and software architect at Albini & Fontanot Informatica, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network management, product configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
 
 2007 – 2008
 
@@ -215,7 +215,7 @@ Geminiani co-founded and led Botika — which started as FunnyGain — a company
 
 ### Chief technology officer at AccYouRate Group
 
-Almost five years as CTO of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is one of the affiliations on the [study published in “Sensors”](https://ggtechnologies.sm/en/services/medical-wearables/).
+Almost five years as chief technology officer (CTO) of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is one of the affiliations on the [study published in “Sensors”](https://ggtechnologies.sm/en/services/medical-wearables/).
 
 from 2022
 

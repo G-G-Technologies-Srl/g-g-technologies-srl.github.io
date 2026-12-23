@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/digisense/
 translation: https://ggtechnologies.sm/en/digisense/index.md
 ---
 
-# DigiSense® — la base su cui costruiamo tutto.
+# DigiSense® — il framework alla base dei nostri progetti.
 
 *DigiSense®*
 
@@ -43,7 +43,7 @@ Progettato e sviluppato interamente in Europa.
 
 *Cosa c'è dentro*
 
-## Tre strati che tornano in ogni progetto, dal sensore alla decisione.
+## Il framework comprende acquisizione dei dati, modelli AI e controllo delle macchine.
 
 ### Acquisizione ed elaborazione dati
 
@@ -53,9 +53,9 @@ Segnali da sensori e dispositivi: raccolti in continuo, ripuliti, riportati alla
 - Pulizia e normalizzazione del segnale
 - Archiviazione di serie temporali
 
-### AI che gira dove stanno i dati
+### AI eseguita dove si trovano i dati
 
-Modelli che girano sulla vostra macchina o sul vostro server. Quando serve il cloud, i dati personali vengono mascherati prima.
+Modelli eseguiti sul vostro computer o sul vostro server. Quando serve il cloud, i dati personali vengono mascherati prima.
 
 - Modelli aperti in esecuzione on-premise
 - Mascheramento dei dati personali
@@ -71,7 +71,7 @@ Lo stesso strato che legge i dati comanda l'automazione: logiche di controllo, s
 
 *Dove si trova*
 
-## Un solo framework, quattro modi di usarlo.
+## Gli ambiti in cui usiamo DigiSense®.
 
 ### Wearable e medicale
 
@@ -87,7 +87,7 @@ Agenti costruiti su un compito preciso, sullo strato dati di DigiSense®.
 
 ### Podz.AI
 
-Il nostro prodotto: la workstation AI personale, costruita interamente su DigiSense®.
+Il nostro prodotto: la postazione di lavoro con intelligenza artificiale, costruita interamente su DigiSense®.
 
 *FAQ*
 

@@ -65,7 +65,7 @@ Conversazioni e documenti restano sulla macchina di chi lavora, in un database c
 Con la protezione attiva, i dati personali vengono riconosciuti sul computer e sostituiti con segnaposto prima di raggiungere un motore cloud. Nella risposta tornano i valori reali.
 
 - Riconosce codici fiscali, IBAN, nomi, indirizzi e date
-- Invio bloccato se un identificativo sfugge al mascheramento
+- Invio bloccato se sfugge un codice fiscale o un IBAN
 - La scelta di che cosa esce resta a voi
 
 ### Il motore AI scelto da voi
@@ -86,7 +86,7 @@ Competenze verticali che si installano come le app: Assistente Legale, Ricercato
 
 *Per chi l'abbiamo costruito*
 
-## Podz.AI è pensato per chi tratta documenti di clienti, pazienti o cittadini.
+## Podz.AI è pensato per professionisti e PMI che trattano documenti di clienti e pazienti.
 
 ### Studi legali e notarili
 
@@ -100,9 +100,9 @@ Bilanci, dichiarazioni e dati dei clienti si elaborano sul computer dello studio
 
 I dati sanitari sono una categoria particolare per il GDPR: con il motore locale restano sul computer dell'ambulatorio.
 
-### PMI e pubbliche amministrazioni
+### Piccole e medie imprese
 
-Preventivi, contratti e pratiche: l'AI lavora dove i dati stanno già, e la decisione resta a una persona.
+Preventivi, contratti e corrispondenza: l'AI lavora dove i dati stanno già, e la decisione resta a una persona.
 
 *FAQ*
 
@@ -115,6 +115,10 @@ G&G Technologies S.r.l., che progetta e realizza tecnologia dalla Repubblica di 
 ### Podz.AI rende conforme al GDPR?
 
 No, e nessun software può farlo da solo: la valutazione di conformità spetta al titolare del trattamento. Podz.AI la rende più semplice, perché riduce i dati che escono dal computer e mostra in ogni conversazione che cosa è stato protetto.
+
+### Il riconoscimento dei dati personali può sbagliare?
+
+Sì, come ogni riconoscimento automatico. Per i dati che contengono un codice di controllo, come il codice fiscale e l'IBAN, una verifica aggiuntiva blocca l'invio se uno sfugge al mascheramento. Nomi e indirizzi non hanno un codice di questo tipo: per i documenti più riservati è adatto il motore locale, che li elabora sul vostro computer.
 
 ### Posso usare i modelli di Claude e ChatGPT dentro Podz.AI?
 
@@ -142,7 +146,7 @@ Sì: oltre al prodotto progettiamo su misura. Se serve uno specialista costruito
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 

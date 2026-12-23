@@ -23,9 +23,9 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## Un wearable è una catena, non un dispositivo.
+## Sensore, firmware e piattaforma si progettano insieme.
 
-La catena parte dal sensore e finisce quando un medico o un allenatore agisce sul dato. Se un anello è debole — la durata della batteria, la qualità del segnale, il modo in cui i dati arrivano a chi li deve leggere — il dispositivo finisce nel cassetto.
+Il firmware è il programma che fa funzionare l'elettronica del dispositivo. Insieme al sensore e alla piattaforma forma una catena, che finisce quando un medico o un allenatore agisce sul dato. Se un anello è debole — la durata della batteria, la qualità del segnale, il modo in cui i dati arrivano a chi li deve leggere — il dispositivo finisce nel cassetto.
 
 Progettiamo l'intera catena. L'elettronica e il firmware da una parte, la piattaforma che raccoglie ed elabora i dati dall'altra. Abbiamo realizzato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo.
 
@@ -69,7 +69,7 @@ Accesso aperto, licenza CC BY, per tutti e quattro gli studi.
 
 *Cosa costruiamo*
 
-## Dal sensore al cruscotto, un progetto solo. Addosso o in casa.
+## Dispositivi da indossare e sensori per l'ambiente domestico.
 
 ### Elettronica custom e firmware
 
@@ -105,7 +105,7 @@ Alcune misure stanno nell'ambiente. Sensori in casa che seguono l'ambiente e le 
 
 *Come lavoriamo*
 
-## Il parametro viene prima. La tecnologia viene per ultima.
+## Si parte dal parametro da misurare, poi si sceglie la tecnologia.
 
 01
 
@@ -187,7 +187,7 @@ Automatizziamo il lavoro a bordo macchina, lo colleghiamo ai gestionali e misuri
 
 ## Avete un dispositivo da progettare o da far funzionare meglio?
 
-Descriveteci il parametro da misurare e chi deve leggerlo. Risponde una persona del team, non un form.
+Descriveteci il parametro da misurare e chi deve leggerlo. Vi risponde una persona del team.
 
 - [Scriveteci](mailto:info@ggtechnologies.sm?subject=Progetto%20wearable%20medicale)
 - [Chiamateci](tel:+3780549900824)

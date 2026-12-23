@@ -65,7 +65,7 @@ Conversations and documents stay on your machine, in an encrypted database and i
 With protection on, personal data is recognised on the computer and replaced with placeholders before it reaches a cloud engine. The real values return in the answer.
 
 - Recognises tax codes, IBANs, names, addresses and dates
-- Requests blocked if an identifier escapes the masking
+- Requests blocked if a tax code or an IBAN escapes
 - You decide what may leave
 
 ### The AI engine you choose
@@ -86,7 +86,7 @@ Expertise you install like an app: Legal Assistant, Web Researcher, Office Assis
 
 *Who we built it for*
 
-## Podz.AI is designed for people who handle the documents of clients, patients or citizens.
+## Podz.AI is designed for professionals and SMEs that handle the documents of clients and patients.
 
 ### Law firms and notaries
 
@@ -100,9 +100,9 @@ Accounts, tax returns and client data are processed on the firm's own computer, 
 
 Health data is a special category under the GDPR: with the local engine it stays on the practice's computer.
 
-### SMEs and public administrations
+### Small and medium-sized enterprises
 
-Quotations, contracts and case files: the AI works where the data already lives, and the decision stays with a person.
+Quotations, contracts and correspondence: the AI works where the data already lives, and the decision stays with a person.
 
 *FAQ*
 
@@ -115,6 +115,10 @@ G&G Technologies S.r.l., which designs and builds technology from the Republic o
 ### Does Podz.AI make me GDPR compliant?
 
 No, and no software can do that on its own: the compliance assessment belongs to the data controller. Podz.AI makes it easier, because it reduces the data that leaves the computer and shows in every conversation what was protected.
+
+### Can the recognition of personal data make mistakes?
+
+Yes, like any automatic recognition. For data that carries a check code, such as the Italian tax code and the IBAN, an additional check blocks the request if one escapes the masking. Names and addresses have no code of this kind: for the most confidential documents the local engine is the right choice, because it processes them on your computer.
 
 ### Can I use Claude and ChatGPT models inside Podz.AI?
 
@@ -142,7 +146,7 @@ Yes. Alongside the product, we build custom systems. If you need a specialist bu
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 

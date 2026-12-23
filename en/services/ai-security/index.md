@@ -1,5 +1,5 @@
 ---
-title: "AI security: the scope of an agent — G&G Technologies"
+title: "AI agent security: actions and access — G&G Technologies"
 description: "AI agent security: a defined scope of action, access limited to what is needed and human approval. A review of the AI tools already in use."
 publisher: "G&G Technologies"
 lang: en
@@ -7,9 +7,9 @@ canonical: https://ggtechnologies.sm/en/services/ai-security/
 translation: https://ggtechnologies.sm/servizi/ai-sicurezza/index.md
 ---
 
-# An agent does what it is allowed to do.
+# AI agent security: actions, access and checks.
 
-*AI for security*
+*AI agent security*
 
 An AI agent reads data and instructions as the same text. The scope of its actions, the access it holds and the cases that need a confirmation are decided at design time.
 
@@ -43,7 +43,7 @@ Whoever uses the tools learns to spot a request that should not be carried out: 
 
 #### Products
 
-Titanium Fences, coming soon, controls the connections of AI applications on the Mac and records every decision.
+Titanium Fences, coming soon, controls the connections of AI applications on the Mac, reads outgoing text locally to replace personal and confidential data with placeholders, and records every decision.
 
 #### Development
 
@@ -63,7 +63,7 @@ The article shows that the reasoning about where an agent's boundary falls has b
 
 ## The decisions that bound what an agent is able to do.
 
-If the data cannot leave the company, that is another chapter: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are the [training courses](https://ggtechnologies.sm/en/training/).
+If the data cannot leave the company, the model runs on your premises: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are the [training courses](https://ggtechnologies.sm/en/training/).
 
 ### The scope of action
 
@@ -75,7 +75,7 @@ Every agent has a closed list of operations available to it: anything outside th
 
 ### Access limited to what is needed
 
-Credentials that belong to the agent, carrying the permissions of the task it has to do and nothing more.
+Credentials that belong to the agent, carrying only the permissions the task requires.
 
 - One account per agent, separate from the people's
 - Read-only where reading is enough
@@ -159,7 +159,7 @@ To an AI agent, the content it reads and the instructions it receives are the sa
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ## Where to go next
 

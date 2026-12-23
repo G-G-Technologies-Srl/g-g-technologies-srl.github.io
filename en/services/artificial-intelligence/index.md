@@ -1,6 +1,6 @@
 ---
 title: "AI consulting and custom AI development — G&G Technologies"
-description: "AI consulting and development for companies: agents and LLMs integrated into your processes, RAG over your documents and integration with your ERP."
+description: "AI consulting and development for companies: agents and language models integrated into your processes, document search and links to your business software."
 publisher: "G&G Technologies"
 lang: en
 canonical: https://ggtechnologies.sm/en/services/artificial-intelligence/
@@ -27,7 +27,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 A demonstration runs on data prepared for the occasion. Real data is incomplete, uneven and spread across several systems, and that is the data a project has to work on.
 
-This is why consulting starts from the process: where time is lost, where errors arise, which data already exists without being used. Then we build agents devoted to one defined task and integrate language models (LLMs) into the systems you already run.
+This is why consulting starts from the process: where time is lost, where errors arise, which data already exists without being used. Then we build agents devoted to one defined task and integrate large language models (LLMs), the AI models that read and write text, into the systems you already run.
 
 When the data is personal or confidential, we process it on your premises or mask it before the cloud, and we document the choices as the GDPR and the AI Act require. The details are on the pages on [AI and the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/) and on [sovereign AI](https://ggtechnologies.sm/en/services/sovereign-ai/).
 
@@ -59,7 +59,7 @@ And the author can be checked the same way: he completed the European [EITCA/AI]
 
 ## How AI enters a company, starting from the systems already in place.
 
-If documents cannot leave the company, that is a separate story: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are our [training courses](https://ggtechnologies.sm/en/training/).
+If documents cannot leave the company, the model runs on your premises: [how on-premise AI works](https://ggtechnologies.sm/en/services/on-premise-ai/). For the people who will use the tools there are our [training courses](https://ggtechnologies.sm/en/training/).
 
 ### Agents built for one defined job
 
@@ -83,13 +83,13 @@ Extraction and reading of data that does not sit in a table: documents, logs, ar
 
 - Reading documents and historical archives
 - Normalising scattered data
-- Semantic search over your documents (RAG)
+- Search by meaning in your documents, with sources (RAG)
 
 ### Integration into existing processes
 
 AI connects to the ERP and the workflows you already run, which stay as they are.
 
-- Connects to your ERP and the systems you already run
+- Connects to the management software (ERP) in use
 - Automating repetitive steps
 - The data stays where it is
 
@@ -143,7 +143,7 @@ It depends on the use. For most business agents, the AI literacy duty and, where
 
 ### What proof can I check before talking to you?
 
-Three things, and all of them from outside: Podz.AI can be downloaded and tried, the articles list their sources at the foot of each one, and the wearable study has a permanent identifier. Client names stay out of it: almost all of it is covered by confidentiality agreements, and a firm that shows you other people's names will one day show yours. It is the same choice we propose for your data. Everything else we discuss by describing the problems, not the names.
+Three things, and all of them from outside: Podz.AI can be downloaded and tried, the articles list their sources at the foot of each one, and the wearable study has a permanent identifier. Client names stay out of it: almost all our work is covered by confidentiality agreements, which we keep. It is the same choice we propose for your data. Everything else we discuss by describing the problems, not the names.
 
 ### How do you tell whether an AI project is worth it?
 
@@ -159,7 +159,7 @@ To an AI agent, the content it reads and the instructions it receives are the sa
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [The manual ages before the machine](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
 

@@ -17,10 +17,6 @@ Un modello locale, un fornitore europeo o un fornitore extra-UE con i dati masch
 
 Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** il primo progetto
-- **18** anni nella manifattura
-- **900** operatori nello studio
-
 *Il punto di partenza*
 
 ## La sovranità dipende dalla giurisdizione oltre che dal luogo del server.
@@ -129,7 +125,7 @@ Nella Repubblica di San Marino, dove G&G Technologies ha sede. Con un'architettu
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Dove stanno i dati di un'app nel browser](https://ggtechnologies.sm/insights/app-nel-browser-dati/)
 

@@ -31,6 +31,10 @@ Tools and a method for using artificial intelligence on personal data in line wi
 
 Which AI Act obligations already apply after the Digital Omnibus, and how to document the use of AI.
 
+### [AI in professional firms](https://ggtechnologies.sm/en/services/ai-professional-firms/)
+
+What the law and the professional bodies in Italy ask of lawyers, accountants, employment consultants and doctors.
+
 ### [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/)
 
 Plans, contracts, place of processing and the data sent: how to use Claude and ChatGPT in line with European rules.
@@ -43,7 +47,7 @@ Models run on your premises, European providers or non-EU providers with the dat
 
 The choice between a local, hybrid or cloud installation starts from your data.
 
-### [AI for security](https://ggtechnologies.sm/en/services/ai-security/)
+### [AI agent security](https://ggtechnologies.sm/en/services/ai-security/)
 
 We define what each AI agent may do, and review the agents already in use.
 

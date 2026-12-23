@@ -31,7 +31,7 @@ Ciascun incontro produce uno strumento utilizzabile dal giorno successivo: richi
 
 Al termine, quanto prodotto viene esportato in file del partecipante, consultabili con qualsiasi programma. L'account resta suo, con tutto quanto vi è stato configurato.
 
-Gli strumenti sono Claude Pro, che consigliamo, oppure ChatGPT Plus; due corsi richiedono Claude Pro. Quattro corsi su sette si svolgono interamente dal browser, e sono quindi compatibili con i computer aziendali gestiti centralmente.
+Gli strumenti sono Claude Pro, che consigliamo, oppure ChatGPT Plus; due corsi richiedono Claude Pro. Sono piani personali: nelle esercitazioni si usano solo dati di esempio, mai dati personali di clienti o dipendenti. Per il lavoro sui dati reali servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/). Quattro corsi su sette si svolgono interamente dal browser, e sono quindi compatibili con i computer aziendali gestiti centralmente.
 
 #### Durata
 
@@ -206,7 +206,7 @@ Sì. I corsi in sede sono riservati ai partecipanti dell'azienda che li richiede
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 

@@ -1,19 +1,19 @@
 ---
 title: "App gratuite con codice pubblico, nel browser — G&G Technologies"
-description: "App gratuite con il codice pubblico, che girano interamente nel browser. I file aperti restano sul vostro computer: non c'è un server a cui mandarli."
+description: "App gratuite con il codice pubblico, che funzionano interamente nel browser. I file aperti restano sul vostro computer: non c'è un server a cui mandarli."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/app/
 translation: https://ggtechnologies.sm/en/app/index.md
 ---
 
-# Attrezzi che girano sul vostro computer, non sui nostri server.
+# App gratuite che conservano i dati sul vostro computer.
 
 *App gratuite*
 
 Sono gratuite, hanno il codice pubblico e funzionano anche senza connessione dopo la prima apertura. Quello che si apre resta sul vostro computer.
 
-Nessuna di queste app trasmette i vostri dati all'esterno. Girano interamente nel browser.
+Nessuna di queste app trasmette i vostri dati all'esterno. Funzionano interamente nel browser.
 
 Tutte si installano come applicazioni sul computer, sul telefono e sul tablet. [Guida all'installazione →](https://ggtechnologies.sm/app/installare/)
 
@@ -61,7 +61,7 @@ Svago
 
 ### [SPRONIA](https://ggtechnologies.sm/app/spronia/)
 
-Si vola a battiti d'ala e vince chi è più in alto. Gira nel browser, senza server.
+Si vola a battiti d'ala e vince chi è più in alto. Funziona nel browser, senza server.
 
 Svago
 

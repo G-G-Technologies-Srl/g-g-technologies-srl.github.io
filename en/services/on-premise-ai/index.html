@@ -106,7 +106,7 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can I use a local LLM with confidential company documents?",
+        "name": "Can I use a local model with confidential company documents?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. The model runs on your own servers, on site or in a data centre you choose, and the documents stay within your infrastructure."
@@ -117,7 +117,7 @@
         "name": "What machine does it take to run AI on-premise?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one."
+          "text": "It depends on model size and load, and in practice on how much memory the GPU, the graphics processor, has. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one."
         }
       },
       {
@@ -138,7 +138,7 @@
       },
       {
         "@type": "Question",
-        "name": "Is anonymisation enough for compliance?",
+        "name": "Is data masking enough for compliance?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "On its own, no, and the distinction is a technical one: for GDPR purposes the compliance assessment belongs to the data controller — whoever decides why and how that data is used. What you need in order to make it, we document: which fields are masked, what actually leaves, and how you verify it."
@@ -212,7 +212,7 @@
         <div>
           <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/services/">Services</a></li><li aria-current="page">On-premise AI</li></ol></nav>
           <div class="kicker">On-premise AI</div>
-          <h1>AI that works <span class="grad-text">where your data already is</span>.</h1>
+          <h1>On-premise AI: the models run <span class="grad-text">on your own servers</span>.</h1>
           <p class="hero-sub">Models that run on your own computer or server. The documents stay within your infrastructure, and decisions stay with the people who answer for them.</p>
           <div class="hero-ctas"><a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Information%20request">Talk to us</a></div>
           <p class="hero-note">Or write to us: <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a></p>
@@ -253,7 +253,7 @@
         </div>
         <div class="about-grid">
           <div class="about-text reveal">
-            <p>Many companies stop short of AI for one reason: the data they would need to use it on is exactly the data that cannot leave. Medical records, contracts, designs, customer and supplier data.</p><p>The answer is a model that runs inside your own infrastructure, which the documents do not leave. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.</p>
+            <p>Many companies stop short of AI for one reason: the data they would need to use it on is exactly the data that cannot leave. Medical records, contracts, designs, customer and supplier data.</p><p>The answer is a large language model (LLM) that runs inside your own infrastructure, which the documents do not leave: that is what on-premise and self-hosted mean. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.</p>
           </div>
         <div class="about-facts page-facts reveal">
           <div class="fact">
@@ -298,11 +298,11 @@
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8.3-7.5 9.5-4.4-1.2-7.5-5.1-7.5-9.5V6Z"/><path d="M9.2 12.2l2 2 3.6-4"/></svg></div>
             <h3>Fully local</h3>
             <p>Models and data on the same machine or server. Processing works with the network unplugged.</p>
-            <ul><li>The data stays inside your infrastructure</li><li>Open, self-hosted models, keys kept in-house</li><li>The limit is the GPU you have available</li></ul>
+            <ul><li>The data stays inside your infrastructure</li><li>Open models, with access keys kept in-house</li><li>The limit is the graphics card (GPU) available</li></ul>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="url(#icoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5h7M14 8.5h7M3 15.5h4M11 15.5h10"/><rect x="9.5" y="6" width="3.5" height="5" rx="1"/><rect x="6.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
-            <h3>Hybrid architecture with anonymisation</h3>
+            <h3>Hybrid architecture with data masking</h3>
             <p>The processing stays on-premise. When cloud power is needed, personal data is masked before it is sent and restored in the answer.</p>
             <ul><li>Masking of names, dates and addresses</li><li>Masked fields are replaced before the request leaves your machine</li><li>What may leave is decided case by case</li></ul>
           </article>
@@ -353,12 +353,12 @@
         </div>
         <div class="faq-list">
           <details class="faq-item reveal">
-            <summary>Can I use a local LLM with confidential company documents?</summary>
+            <summary>Can I use a local model with confidential company documents?</summary>
             <p>Yes. The model runs on your own servers, on site or in a data centre you choose, and the documents stay within your infrastructure.</p>
           </details>
           <details class="faq-item reveal">
             <summary>What machine does it take to run AI on-premise?</summary>
-            <p>It depends on model size and load, and in practice on how much GPU memory you have. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.</p>
+            <p>It depends on model size and load, and in practice on how much memory the GPU, the graphics processor, has. For one person, a Mac with Apple silicon or a PC with a dedicated GPU is sufficient. For continuous business use, a server with a GPU. The exact sizing is defined together, before any quote. It is a trade we practised before AI needed it: in the late nineties our chief executive was assembling workstations with the graphics cards chosen to run CAD, and the constraint was the same one.</p>
           </details>
           <details class="faq-item reveal">
             <summary>Is local AI less capable than cloud AI?</summary>
@@ -369,7 +369,7 @@
             <p>Yes, that is the most common setup. You start fully in-house and open to the cloud only for the steps that need it, with personal data masked before sending.</p>
           </details>
           <details class="faq-item reveal">
-            <summary>Is anonymisation enough for compliance?</summary>
+            <summary>Is data masking enough for compliance?</summary>
             <p>On its own, no, and the distinction is a technical one: for GDPR purposes the compliance assessment belongs to the data controller — whoever decides why and how that data is used. What you need in order to make it, we document: which fields are masked, what actually leaves, and how you verify it.</p>
           </details>
           <details class="faq-item reveal">
@@ -388,7 +388,7 @@
         <div class="related-grid">
           <a class="related-card reveal" href="/en/insights/ai-act-client-data/">
             <h3>The AI Act and client data</h3>
-            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.</p>
+            <p>What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.</p>
           </a>
           <a class="related-card reveal" href="/en/insights/autonomous-agents-boundaries/">
             <h3>Before you hand an AI agent the keys</h3>
@@ -449,11 +449,12 @@
             <li><a href="/en/services/ai-act/">AI Act and Digital Omnibus</a></li>
             <li><a href="/en/services/claude-chatgpt-gdpr/">Claude and ChatGPT at work</a></li>
             <li><a href="/en/services/sovereign-ai/">Sovereign and European AI</a></li>
+            <li><a href="/en/services/ai-professional-firms/">AI in professional firms</a></li>
             <li><a href="/en/services/medical-wearables/">Medical wearables</a></li>
             <li><a href="/en/services/robotics-automation/">Robotics &amp; Automation</a></li>
             <li><a href="/en/services/artificial-intelligence/">Artificial Intelligence</a></li>
             <li><a href="/en/services/on-premise-ai/">On-premise AI</a></li>
-            <li><a href="/en/services/ai-security/">AI for security</a></li>
+            <li><a href="/en/services/ai-security/">AI agent security</a></li>
             <li><a href="/en/services/ai-software-development/">AI for software development</a></li>
             <li><a href="/en/training/">Training</a></li>
           </ul>

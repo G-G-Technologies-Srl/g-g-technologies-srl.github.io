@@ -1,5 +1,5 @@
 ---
-title: "Servizi: AI conforme a GDPR e AI Act — G&G Technologies"
+title: "Servizi: AI nel rispetto di GDPR e AI Act — G&G Technologies"
 description: "I servizi di G&G Technologies, con sede a San Marino: AI nel rispetto di GDPR e AI Act, IA sovrana, Claude e ChatGPT in azienda, wearable medicali e robotica."
 publisher: "G&G Technologies"
 lang: it
@@ -31,6 +31,10 @@ Strumenti e metodo per usare l'intelligenza artificiale sui dati personali nel r
 
 Quali obblighi dell'AI Act valgono già dopo il Digital Omnibus, e come si documenta l'uso dell'AI.
 
+### [AI negli studi professionali](https://ggtechnologies.sm/servizi/ai-studi-professionali/)
+
+Che cosa chiedono la legge e gli ordini ad avvocati, commercialisti, consulenti del lavoro e medici.
+
 ### [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/)
 
 Piani, contratti, luogo del trattamento e dati inviati: come si usano Claude e ChatGPT nel rispetto delle norme europee.
@@ -43,7 +47,7 @@ Modelli eseguiti in sede, fornitori europei o fornitori extra-UE con i dati masc
 
 La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri dati.
 
-### [AI per la sicurezza](https://ggtechnologies.sm/servizi/ai-sicurezza/)
+### [Sicurezza degli agenti AI](https://ggtechnologies.sm/servizi/ai-sicurezza/)
 
 Definiamo che cosa può fare ogni agente AI e verifichiamo quelli già in uso.
 

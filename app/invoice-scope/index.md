@@ -1,6 +1,6 @@
 ---
 title: "Invoice Scope — fattura elettronica Italia e San Marino | G&G"
-description: "Fattura elettronica gratuita per Italia e San Marino: fatture, note di credito e preventivi in XML. Gira nel browser e i dati dei clienti restano in locale."
+description: "Fattura elettronica gratuita per Italia e San Marino: fatture, note di credito e preventivi in XML. Funziona nel browser e i dati dei clienti restano in locale."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/app/invoice-scope/

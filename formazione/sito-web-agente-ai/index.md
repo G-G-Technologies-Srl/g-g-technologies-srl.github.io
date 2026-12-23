@@ -188,7 +188,7 @@ Un clic in GitHub Desktop. Dopo qualche minuto la modifica è online.
 
 Il sito pubblicato, sul vostro dominio se lo avete; il brandbook; le quattro skill e il file di istruzioni nel vostro account; la SEO impostata con Search Console; le statistiche GoatCounter; il piano editoriale e il primo articolo. Tutto resta sui vostri account.
 
-### Basta Claude Pro?
+### È sufficiente Claude Pro?
 
 Sì, per il corso e per la gestione ordinaria del sito. Nelle giornate di lavoro più intense può presentarsi il limite d'uso del piano, che si rinnova dopo alcune ore; in aula vediamo come organizzare le richieste per sfruttarlo al meglio.
 

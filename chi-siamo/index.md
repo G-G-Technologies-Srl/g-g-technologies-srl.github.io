@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/chi-siamo/
 translation: https://ggtechnologies.sm/en/about/index.md
 ---
 
-# Una struttura piccola, e un mestiere che viene da lontano.
+# Chi progetta le soluzioni di G&G Technologies.
 
 *Chi siamo*
 
@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Come siamo fatti*
 
-## Una rete di specialisti, e una base sola.
+## Una rete di specialisti e un framework comune.
 
 Attorno all'amministratore delegato lavora una rete di collaboratori e partner tecnologici in più paesi: architetti software, progettisti elettronici, sistemisti, scelti in base al progetto. È il modo in cui una struttura piccola tiene insieme elettronica, robotica e intelligenza artificiale: una competenza per volta, scelta sul progetto.
 
@@ -71,9 +71,9 @@ Agenti AI che scrivono codice, inseriti nel processo di sviluppo del vostro team
 
 ### AI locale e conformità
 
-I modelli girano sulle postazioni o sui server dell'azienda, oppure in un'architettura ibrida che maschera i dati personali prima di inviarli all'esterno. Ogni progetto si imposta sulle norme che lo riguardano: GDPR, AI Act, la legge italiana sull'AI (132/2025) e, per i sistemi ad alto rischio, il D.Lgs. 160/2026. [Come funziona](https://ggtechnologies.sm/servizi/ai-on-premise/).
+I modelli vengono eseguiti sulle postazioni o sui server dell'azienda, oppure in un'architettura ibrida che maschera i dati personali prima di inviarli all'esterno. Ogni progetto si imposta sulle norme che lo riguardano: GDPR, AI Act, la legge italiana sull'AI (132/2025) e, per i reati e la responsabilità civile legati all'AI, il D.Lgs. 160/2026. [Come funziona](https://ggtechnologies.sm/servizi/ai-on-premise/).
 
-### AI per la sicurezza
+### Sicurezza degli agenti AI
 
 Agenti con un perimetro di azioni definito, accessi limitati allo stretto necessario e l'approvazione di una persona per le operazioni sensibili. Revisioniamo anche gli strumenti AI già in uso in azienda. [Il ragionamento, per scritto](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/).
 
@@ -91,7 +91,7 @@ Affianchiamo la direzione nelle priorità, negli investimenti, nella scelta dei 
 
 *Il lavoro pubblico*
 
-## Due studi, certificati verificabili, un prodotto che si scarica, dodici articoli.
+## Studi scientifici, certificati, software e articoli che potete consultare.
 
 ### Due studi con revisione paritaria
 
@@ -106,12 +106,12 @@ Su «Sensors»: novecento operatori dell'emergenza seguiti per dodici mesi con i
 Il programma europeo EITCA/AI in intelligenza artificiale e il corso NVIDIA per chi insegna le reti neurali profonde. Ogni certificato ha un link di verifica pubblico.
 
 - [EITCA/AI, 24 crediti ECTS · 2025](https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&t=gp35PH6xztHR9qRw)
-- [NVIDIA DLI, corso per istruttori · 2019](https://courses.nvidia.com/certificates/27811ef9271544ffab9665b810e36095)
+- [NVIDIA, corso per istruttori · 2019](https://courses.nvidia.com/certificates/27811ef9271544ffab9665b810e36095)
 - Innovation Manager nell'elenco ministeriale dal 2020
 
 ### Un prodotto che si scarica
 
-Podz.AI è la nostra workstation AI personale. Si installa in un minuto e si prova per trenta giorni, con tutte le funzionalità: legge i documenti direttamente sul vostro computer.
+Podz.AI è la nostra postazione di lavoro con intelligenza artificiale. Si installa in un minuto e si prova per trenta giorni, con tutte le funzionalità: legge i documenti direttamente sul vostro computer.
 
 - Windows, macOS e Linux, con build firmate
 - Listino e storico delle release pubblici
@@ -127,19 +127,19 @@ Dove passa il confine di un agente AI, cosa distingue un numero da una misura, q
 
 *Da dove viene la competenza*
 
-## Dai sistemi di fabbrica alla ricerca universitaria. In ordine di tempo.
+## Il percorso professionale di Gian Angelo Geminiani, in ordine di tempo.
 
 01
 
 ### 1997 – 2002 · Silcea Group, poi SkyLab
 
-Responsabile dei sistemi informativi, con l'incarico di mettere in produzione il nuovo ERP. Poi la fondazione di SkyLab, che assemblava workstation per studi di architettura, con le schede video scelte per far girare il CAD.
+Responsabile dei sistemi informativi, con l'incarico di mettere in produzione il nuovo gestionale (ERP). Poi la fondazione di SkyLab, che assemblava computer per studi di architettura, con le schede video scelte per i programmi di disegno tecnico (CAD).
 
 02
 
 ### 2002 – 2020 · Diciotto anni in Gruppo Fontanot
 
-Project manager e architetto software, poi CIO, poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, rete vendita, configuratori. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
+Project manager e architetto software, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, rete vendita, configuratori. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
 
 03
 
@@ -157,7 +157,7 @@ Co-fondata e guidata: porta gli algoritmi dentro i processi industriali. Nel 201
 
 ### 2020 – 2024 · Direzione tecnica in AccYouRate Group
 
-Quasi cinque anni da CTO di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È fra le affiliazioni dei due studi su «Sensors», e i suoi dispositivi sono stati valutati in due studi clinici a cui Geminiani ha collaborato.
+Quasi cinque anni da direttore tecnico (CTO) di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È fra le affiliazioni dei due studi su «Sensors», e i suoi dispositivi sono stati valutati in due studi clinici a cui Geminiani ha collaborato.
 
 06
 
@@ -187,7 +187,7 @@ Chi progetta. Vi risponde, entro un giorno lavorativo, la stessa persona che fir
 
 ### Perché non ci sono i loghi dei clienti?
 
-Perché quasi tutti i lavori sono coperti da accordi di riservatezza, e li rispettiamo: chi vi mostra i nomi degli altri, un giorno mostrerà il vostro. È la stessa scelta che vi proponiamo per i vostri dati. Quello che si controlla da fuori è in questa pagina, e dei progetti parliamo volentieri descrivendo i problemi, non i nomi.
+Perché quasi tutti i lavori sono coperti da accordi di riservatezza, e li rispettiamo. È la stessa scelta che vi proponiamo per i vostri dati. Quello che si controlla da fuori è in questa pagina, e dei progetti parliamo volentieri descrivendo i problemi, non i nomi.
 
 ## Per approfondire
 

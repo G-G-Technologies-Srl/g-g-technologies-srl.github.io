@@ -17,15 +17,11 @@ Compliance depends on the plan chosen, the contract with the provider, where the
 
 Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** the first project
-- **18** years in manufacturing
-- **900** workers in the study
-
 *The starting point*
 
 ## Compliance depends on how a model is used more than on the model itself.
 
-Claude, from Anthropic, and ChatGPT, from OpenAI, come with different terms depending on the plan. Personal plans follow consumer terms. Business plans and API access instead come with a data processing agreement (DPA), under which the provider acts as processor within the meaning of Article 28 of the GDPR, and by default they do not use customer data to train models.
+Claude, from Anthropic, and ChatGPT, from OpenAI, come with different terms depending on the plan. Personal plans follow consumer terms. Business plans and API access, the direct link between your software and the model, instead come with a data processing agreement (DPA), under which the provider acts as processor within the meaning of Article 28 of the GDPR, and by default they do not use customer data to train models.
 
 The place of processing changes too. OpenAI offers European data residency for new ChatGPT Enterprise and Edu workspaces and for new API projects in the European region, with processing in Europe on eligible plans. Anthropic stores data in the United States; processing of Claude in a European region is available through Amazon Bedrock and Google Cloud.
 
@@ -65,10 +61,10 @@ Separates the company account from the personal one on the same computer, with i
 
 ### Titanium Fences, coming soon
 
-On the Mac it allows AI applications to reach only authorised destinations and replaces sensitive data before it reaches a remote model.
+On the Mac it allows AI applications to reach only authorised destinations, reads outgoing text locally and replaces personal and confidential data before it reaches a remote model.
 
 - Authorised destinations for each application
-- Sensitive data replaced with placeholders
+- Personal and confidential data replaced with placeholders
 - A record of allowed and blocked connections
 
 ### Usage policy and training
@@ -145,7 +141,7 @@ Switching Claude accounts with a shortcut: a working day with one profile for ea
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ## Where to go next
 

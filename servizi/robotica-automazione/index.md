@@ -7,11 +7,11 @@ canonical: https://ggtechnologies.sm/servizi/robotica-automazione/
 translation: https://ggtechnologies.sm/en/services/robotics-automation/index.md
 ---
 
-# Automazione che parte dal processo, non dal robot.
+# Automazione industriale progettata a partire dal processo.
 
 *Robotica & Automazione*
 
-Schedulazione a bordo macchina, magazzini automatici, monitoraggio della produzione. Partiamo dal collo di bottiglia, non dal catalogo dei robot.
+Schedulazione a bordo macchina, magazzini automatici, monitoraggio della produzione. Partiamo dal punto in cui il processo rallenta.
 
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 
@@ -23,11 +23,11 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## L'automazione fallisce quando si compra prima di capire.
+## L'analisi del processo viene prima dell'acquisto.
 
-Il risultato si vede dopo sei mesi: un'isola che funziona benissimo da sola e non parla con il resto della fabbrica.
+Quando l'acquisto precede l'analisi, si rischia di installare un'isola robotizzata che funziona da sola e non scambia dati con il resto della fabbrica.
 
-Nell'automazione industriale partiamo dall'altra parte. Guardiamo dove si perde tempo, dove si sbaglia e dove un dato esiste già ma nessuno lo legge. Poi scegliamo cosa automatizzare — e cosa no.
+Nell'automazione industriale cominciamo quindi dall'analisi. Guardiamo dove si perde tempo, dove si sbaglia e dove un dato esiste già ma nessuno lo legge. Poi scegliamo cosa automatizzare — e cosa no.
 
 Lo sappiamo perché l'abbiamo fatto dall'interno, non come fornitori: anni nei sistemi informativi di due gruppi manifatturieri. Uno schedulatore di processo che arriva fino al bordo macchina. Un magazzino automatico dove una luce si accende sull'ubicazione giusta, invece di mandare l'operatore a cercare il codice su un elenco. Il monitoraggio della produzione preso dalle macchine. E un sistema che seguiva le manovie — i trasportatori aerei su cui i pezzi viaggiano appesi lungo la linea — per organizzare le commesse.
 
@@ -59,7 +59,7 @@ Referenza pubblicata su LinkedIn e riportata con il consenso dell'autore. Il pas
 
 *Cosa facciamo in fabbrica*
 
-## Dal bordo macchina in fabbrica al robot di servizio in casa.
+## Automazione per la produzione e robot di servizio.
 
 ### Automazione bordo macchina
 
@@ -95,7 +95,7 @@ Robot che stanno in casa, non in fabbrica: progettati per assistere persone frag
 
 *Come lavoriamo*
 
-## Misuriamo la linea prima di fare un preventivo.
+## Il preventivo si basa sulle misure fatte sulla linea.
 
 01
 
@@ -107,7 +107,7 @@ Analisi del processo con chi lo vive ogni giorno: operatori e capi reparto, non 
 
 ### Scegliere l'intervento
 
-La tecnologia si sceglie in funzione dell'obiettivo, non delle mode. A volte la risposta non è un robot.
+La tecnologia si sceglie in funzione dell'obiettivo, e a volte la soluzione adatta non è un robot.
 
 03
 
@@ -147,7 +147,7 @@ Il codice scritto per il vostro progetto è vostro e vi viene consegnato. [DigiS
 
 ### Posso parlare con un vostro cliente?
 
-Quasi tutti i lavori sono coperti da accordi di riservatezza, e li rispettiamo: chi vi mostra i nomi degli altri, un giorno mostrerà il vostro. Quello che possiamo offrirvi si controlla meglio di una telefonata. Il software che vendiamo si scarica e si prova per trenta giorni. Il metodo è scritto negli articoli, con le fonti elencate in fondo a ciascuno. Il lavoro sui wearable è dentro uno studio con revisione paritaria, con un identificatore permanente. E di quello che abbiamo fatto in fabbrica parliamo volentieri: descrivendo i problemi, non i nomi.
+Quasi tutti i lavori sono coperti da accordi di riservatezza, e li rispettiamo, come rispetteremo il vostro. Possiamo offrirvi prove che si controllano senza passare da noi. Il software che vendiamo si scarica e si prova per trenta giorni. Il metodo è scritto negli articoli, con le fonti elencate in fondo a ciascuno. Il lavoro sui wearable è dentro uno studio con revisione paritaria, con un identificatore permanente. E di quello che abbiamo fatto in fabbrica parliamo volentieri: descrivendo i problemi, non i nomi.
 
 ### Quanto dura un intervento del genere?
 

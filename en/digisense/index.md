@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/digisense/
 translation: https://ggtechnologies.sm/digisense/index.md
 ---
 
-# DigiSense® — the base everything is built on.
+# DigiSense® — the framework our projects are built on.
 
 *DigiSense®*
 
@@ -43,7 +43,7 @@ Designed and developed entirely in Europe.
 
 *What is inside*
 
-## Three layers that recur in every project, from sensor to decision.
+## The framework covers data acquisition, AI models and machine control.
 
 ### Data acquisition and processing
 
@@ -71,7 +71,7 @@ The same layer that reads the data drives the automation: control logic, safety 
 
 *Where you will find it*
 
-## One framework, four ways of using it.
+## The fields in which we use DigiSense®.
 
 ### Wearable and medical
 

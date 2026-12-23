@@ -94,7 +94,7 @@ Dopo la prima apertura funziona anche senza rete.
 
 #### Aggiornamenti
 
-Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala e basta toccarla per passare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/spronia/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
+Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala ed è sufficiente toccarla per aggiornare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/spronia/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
 
 #### Lingue
 

@@ -1,8 +1,8 @@
 # G&G Technologies
 
-> Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997.
+> Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. Con sede a San Marino.
 >
-> Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. In San Marino since 1997.
+> Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. Based in San Marino.
 
 Il sito è in italiano e in inglese, con un URL per lingua. Ogni pagina è disponibile anche in Markdown, all'indirizzo della pagina seguito da `index.md`.
 
@@ -12,7 +12,7 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Azienda (italiano)
 
-- [Intelligenza artificiale, GDPR e AI Act](https://ggtechnologies.sm/index.md): Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. A San Marino dal 1997.
+- [Intelligenza artificiale, GDPR e AI Act](https://ggtechnologies.sm/index.md): Strumenti per usare l'intelligenza artificiale nel rispetto di GDPR e AI Act: Podz.AI, la suite Titanium e progetti su misura. Con sede a San Marino.
 - [Chi siamo](https://ggtechnologies.sm/chi-siamo/index.md): Chi c'è dietro G&G Technologies: cosa facciamo, il percorso, la rete di collaboratori e partner, e le prove che si controllano da fuori.
 - [Informativa privacy e cookie](https://ggtechnologies.sm/privacy/index.md): Come G&G Technologies tratta i dati personali di visitatori, clienti e partecipanti ai corsi. Il sito non usa cookie né strumenti di tracciamento.
 
@@ -25,16 +25,17 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## Servizi e progetti (italiano)
 
-- [Servizi: AI conforme a GDPR e AI Act](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies, con sede a San Marino: AI nel rispetto di GDPR e AI Act, IA sovrana, Claude e ChatGPT in azienda, wearable medicali e robotica.
-- [Robot per l'assistenza agli anziani in casa](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/index.md): Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale che gira a bordo.
+- [Servizi: AI nel rispetto di GDPR e AI Act](https://ggtechnologies.sm/servizi/index.md): I servizi di G&G Technologies, con sede a San Marino: AI nel rispetto di GDPR e AI Act, IA sovrana, Claude e ChatGPT in azienda, wearable medicali e robotica.
+- [Robot per l'assistenza agli anziani in casa](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/index.md): Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale eseguita a bordo.
 - [Adeguamento all'AI Act e Digital Omnibus](https://ggtechnologies.sm/servizi/ai-act/index.md): L'adeguamento all'AI Act dopo il Digital Omnibus: scadenze in vigore, formazione del personale, trasparenza e strumenti per documentare l'uso dell'AI.
-- [AI on-premise: modelli sui vostri server](https://ggtechnologies.sm/servizi/ai-on-premise/index.md): AI on-premise e LLM self-hosted: i modelli girano sui vostri server e i documenti non lasciano l'infrastruttura. Progettazione europea, da San Marino.
-- [AI e privacy: l'IA nel rispetto del GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/index.md): Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.
-- [AI per la sicurezza: il perimetro di un agente](https://ggtechnologies.sm/servizi/ai-sicurezza/index.md): Sicurezza degli agenti AI: un perimetro di azioni definito, accessi ridotti al necessario e approvazione umana. Revisione degli strumenti AI già in uso.
+- [AI on-premise: modelli sui vostri server](https://ggtechnologies.sm/servizi/ai-on-premise/index.md): AI on-premise, cioè in sede: i modelli vengono eseguiti sui vostri server e i documenti restano nella vostra infrastruttura. Progettazione europea.
+- [AI e privacy: usare l'AI nel rispetto del GDPR](https://ggtechnologies.sm/servizi/ai-privacy-gdpr/index.md): Strumenti per usare l'AI nel rispetto del GDPR: dati personali in locale o mascherati prima del cloud, e scelte documentate per il titolare del trattamento.
+- [Sicurezza degli agenti AI: azioni e accessi](https://ggtechnologies.sm/servizi/ai-sicurezza/index.md): Sicurezza degli agenti AI: un perimetro di azioni definito, accessi ridotti al necessario e approvazione umana. Revisione degli strumenti AI già in uso.
+- [AI negli studi professionali: regole e strumenti](https://ggtechnologies.sm/servizi/ai-studi-professionali/index.md): AI negli studi professionali: le regole della legge 132/2025 e degli ordini per avvocati, commercialisti, consulenti del lavoro e medici.
 - [AI per lo sviluppo del software](https://ggtechnologies.sm/servizi/ai-sviluppo-software/index.md): Sviluppo del software con agenti AI dentro il vostro processo: modelli e infrastruttura scelti da voi, costi stimati prima, revisione umana.
 - [Claude e ChatGPT nel rispetto del GDPR](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/index.md): Usare Claude e ChatGPT in azienda nel rispetto del GDPR e dell'AI Act: piani aziendali, residenza dei dati in Europa, dati mascherati e account separati.
 - [IA sovrana: modelli locali e fornitori europei](https://ggtechnologies.sm/servizi/ia-sovrana/index.md): IA sovrana ed europea: modelli eseguiti sui vostri computer o presso fornitori europei, scelti per giurisdizione, contratto e luogo del trattamento.
-- [Consulenza AI per aziende: agenti e processi](https://ggtechnologies.sm/servizi/intelligenza-artificiale/index.md): Consulenza e sviluppo AI per aziende: agenti e LLM integrati nei processi, ricerca semantica (RAG) sui documenti e integrazione con ERP e gestionali.
+- [Consulenza AI per aziende: agenti e processi](https://ggtechnologies.sm/servizi/intelligenza-artificiale/index.md): Consulenza e sviluppo AI per aziende: agenti e modelli linguistici integrati nei processi, ricerca sui documenti aziendali e collegamento con i gestionali.
 - [Robotica e automazione industriale](https://ggtechnologies.sm/servizi/robotica-automazione/index.md): Robotica e automazione industriale: celle robotizzate, integrazione con i gestionali in uso e misura di fermi e scarti, dal bordo macchina alla linea.
 - [Wearable medicali e telemonitoraggio](https://ggtechnologies.sm/servizi/wearable-medicale/index.md): Wearable medicali e telemonitoraggio: progettiamo a San Marino dispositivi indossabili per pazienti e anziani, con elettronica, firmware e piattaforma dati.
 
@@ -51,15 +52,15 @@ Contatti / Contact: info@ggtechnologies.sm
 
 ## App (italiano)
 
-- [App gratuite con codice pubblico, nel browser](https://ggtechnologies.sm/app/index.md): App gratuite con il codice pubblico, che girano interamente nel browser. I file aperti restano sul vostro computer: non c'è un server a cui mandarli.
+- [App gratuite con codice pubblico, nel browser](https://ggtechnologies.sm/app/index.md): App gratuite con il codice pubblico, che funzionano interamente nel browser. I file aperti restano sul vostro computer: non c'è un server a cui mandarli.
 - [AstroDroid — gioco vettoriale nel browser](https://ggtechnologies.sm/app/astrodroid/index.md): Asteroidi da spezzare e un punteggio da battere, nel browser. Gettone e classifica come in sala giochi, senza account e senza server.
-- [CSV Scope — leggere un CSV nel browser](https://ggtechnologies.sm/app/csv-scope/index.md): Apre un file CSV, lo mostra in tabella e ne disegna i canali numerici. Gira nel browser: il file resta sul vostro computer.
+- [CSV Scope — leggere un CSV nel browser](https://ggtechnologies.sm/app/csv-scope/index.md): Apre un file CSV, lo mostra in tabella e ne disegna i canali numerici. Funziona nel browser: il file resta sul vostro computer.
 - [Installare le app e collegare una cartella](https://ggtechnologies.sm/app/installare/index.md): Come installare Invoice Scope, Plan Scope e le altre app G&G su computer, iPhone e Android, e come collegare una cartella per la copia automatica dei dati.
-- [Invoice Scope — fattura elettronica Italia e San Marino](https://ggtechnologies.sm/app/invoice-scope/index.md): Fattura elettronica gratuita per Italia e San Marino: fatture, note di credito e preventivi in XML. Gira nel browser e i dati dei clienti restano in locale.
-- [Plan Scope — progetti e scadenze nel browser](https://ggtechnologies.sm/app/plan-scope/index.md): Per organizzare progetti, eventi e campagne: pagine scritte, attività e scadenze in un posto solo. Gira nel browser e i dati restano sul vostro computer.
+- [Invoice Scope — fattura elettronica Italia e San Marino](https://ggtechnologies.sm/app/invoice-scope/index.md): Fattura elettronica gratuita per Italia e San Marino: fatture, note di credito e preventivi in XML. Funziona nel browser e i dati dei clienti restano in locale.
+- [Plan Scope — progetti e scadenze nel browser](https://ggtechnologies.sm/app/plan-scope/index.md): Per organizzare progetti, eventi e campagne: pagine scritte, attività e scadenze in un posto solo. Funziona nel browser e i dati restano sul vostro computer.
 - [Recinto — gioco vettoriale nel browser](https://ggtechnologies.sm/app/recinto/index.md): Un recinto da chiudere attorno al terreno da conquistare, lontano da quello che ci gira dentro. Gettone e classifica come in sala giochi, nel browser.
 - [SPRONIA — giostra in volo nel browser](https://ggtechnologies.sm/app/spronia/index.md): Si vola battendo le ali e vince chi al contatto è più in alto. Gira nel browser: niente account, niente server, la classifica resta su questo computer.
-- [Survey Scope — questionari NIS2 e maturità AI](https://ggtechnologies.sm/app/survey-scope/index.md): Questionari di autovalutazione su maturità AI e NIS2, da distribuire alle unità e raccogliere in un elenco. Gira nel browser: le risposte restano in locale.
+- [Survey Scope — questionari NIS2 e maturità AI](https://ggtechnologies.sm/app/survey-scope/index.md): Questionari di autovalutazione su maturità AI e NIS2, da distribuire alle unità e raccogliere in un elenco. Funziona nel browser: le risposte restano in locale.
 
 ## Articoli (italiano)
 
@@ -75,11 +76,11 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Prompt injection: prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/index.md): Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 - [Lo smartphone come sensore in un progetto pilota](https://ggtechnologies.sm/insights/telefono-come-sensore/index.md): Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
 - [Ecodesign e diritto alla riparazione per l'hardware](https://ggtechnologies.sm/insights/durabilita-per-progetto/index.md): Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
-- [AI Act e GDPR: l'AI sui dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md): Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+- [AI Act e GDPR: l'AI sui dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md): Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ## Company (English)
 
-- [Artificial intelligence, GDPR and AI Act](https://ggtechnologies.sm/en/index.md): Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. In San Marino since 1997.
+- [Artificial intelligence, GDPR and AI Act](https://ggtechnologies.sm/en/index.md): Tools for using artificial intelligence in line with the GDPR and the AI Act: Podz.AI, the Titanium suite and tailored projects. Based in San Marino.
 - [About us](https://ggtechnologies.sm/en/about/index.md): Who is behind G&G Technologies: what we do, the track record, the network of collaborators and partners, and the proof you can check from outside.
 - [Privacy notice and cookies](https://ggtechnologies.sm/en/privacy/index.md): How G&G Technologies processes the personal data of visitors, clients and course participants. The website uses no cookies and no tracking tools.
 
@@ -96,9 +97,10 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Robot for elderly care at home](https://ggtechnologies.sm/en/projects/home-care-robot/index.md): A prototype robot that helps elderly and frail people at home: voice, camera and sensors, with the artificial intelligence running on board.
 - [AI Act compliance after the Digital Omnibus](https://ggtechnologies.sm/en/services/ai-act/index.md): AI Act compliance after the Digital Omnibus: the deadlines in force, staff training, transparency and the tools for documenting the use of AI.
 - [AI privacy: AI in line with the GDPR](https://ggtechnologies.sm/en/services/ai-privacy-gdpr/index.md): Tools for using AI in line with the GDPR: personal data processed locally or masked before the cloud, and every choice documented for the data controller.
-- [AI security: the scope of an agent](https://ggtechnologies.sm/en/services/ai-security/index.md): AI agent security: a defined scope of action, access limited to what is needed and human approval. A review of the AI tools already in use.
+- [AI in professional firms: rules and tools](https://ggtechnologies.sm/en/services/ai-professional-firms/index.md): AI in professional firms: the rules of Italian Law 132/2025 and of the professional bodies for lawyers, accountants, employment consultants and doctors.
+- [AI agent security: actions and access](https://ggtechnologies.sm/en/services/ai-security/index.md): AI agent security: a defined scope of action, access limited to what is needed and human approval. A review of the AI tools already in use.
 - [AI for software development](https://ggtechnologies.sm/en/services/ai-software-development/index.md): Software development with AI agents inside your own process: models and infrastructure of your choosing, costs estimated first, human review.
-- [AI consulting and custom AI development](https://ggtechnologies.sm/en/services/artificial-intelligence/index.md): AI consulting and development for companies: agents and LLMs integrated into your processes, RAG over your documents and integration with your ERP.
+- [AI consulting and custom AI development](https://ggtechnologies.sm/en/services/artificial-intelligence/index.md): AI consulting and development for companies: agents and language models integrated into your processes, document search and links to your business software.
 - [Claude and ChatGPT in line with the GDPR](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/index.md): Using Claude and ChatGPT at work in line with the GDPR and the AI Act: business plans, EU data residency, masked data and separate accounts.
 - [Medical wearables and remote monitoring](https://ggtechnologies.sm/en/services/medical-wearables/index.md): Medical wearables for remote vital-signs monitoring, designed in San Marino: custom electronics, firmware and remote patient monitoring platforms.
 - [On-premise AI: self-hosted LLM on your servers](https://ggtechnologies.sm/en/services/on-premise-ai/index.md): On-premise AI and self-hosted LLMs: models run on your own servers and documents never leave your infrastructure. Built in Europe, from San Marino.
@@ -142,4 +144,4 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Prompt injection: before you give an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/index.md): To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 - [Using a smartphone as a sensor in a pilot project](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/index.md): Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
 - [Ecodesign and the right to repair for hardware](https://ggtechnologies.sm/en/insights/durability-by-design/index.md): Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
-- [AI Act and GDPR: using AI on client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md): What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning.
+- [AI Act and GDPR: using AI on client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md): What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.

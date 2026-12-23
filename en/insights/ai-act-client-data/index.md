@@ -1,10 +1,11 @@
 ---
 title: "AI Act and GDPR: using AI on client data — G&G Technologies"
-description: "What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and what to do from Monday morning."
+description: "What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-08-07
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/en/insights/ai-act-client-data/
 translation: https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md
 tags: [ia]
@@ -129,7 +130,7 @@ Safe to share:
 - aggregated data that cannot be traced back to an individual;
 - already public information: filed accounts, company records, registered deeds.
 
-Watch out for a common trap: **removing the name is not enough**. "The minority shareholder of the Serravalle transport cooperative who challenged the March resolution" identifies a person just as effectively as a tax code. Anonymisation is either systematic, or it is an illusion.
+Watch out for a common trap: **removing the name is not enough**. "The minority shareholder of the Serravalle transport cooperative who challenged the March resolution" identifies a person just as effectively as a tax code. True anonymisation is irreversible and requires removing every element that could lead back to the person. Replacing the data with placeholders and keeping the key is **pseudonymisation** instead: it reduces the risk, but for whoever holds the key the data remains personal.
 
 ## Seven things to do, in order
 
@@ -161,23 +162,23 @@ Podz is a single application you install on your computer — Windows, macOS, Li
 
 You work with a local, private engine that runs even offline. When you need more capability, you switch on the **Cloud engine** with frontier models like **Claude** or **GPT**, using your own key: G&G does not resell the service and does not sit between you and the provider.
 
-And this is where the **Anonymizer** comes in — the heart of the matter.
-
-Before the text leaves your computer, personal data is masked:
+With a cloud engine, **data protection** steps in. Before the text leaves your computer, the personal data it recognises is replaced with placeholders:
 
 > **On your computer:** *Mr Mario Rossi, born in Rimini on 3 April 1980, residing at 12 Garibaldi St., declares that…*
 >
-> **What the cloud provider sees:** *Mr [NAME-1], born in [CITY-1] on [DATE-1], residing at [ADDRESS-1], declares that…*
+> **The text the cloud provider receives:** *Mr [NAME-1], born in [CITY-1] on [DATE-1], residing at [ADDRESS-1], declares that…*
 
-In the answer you read, the real data is restored automatically. The cloud provider never saw it.
+In the answer you read, the real data is restored automatically. Recognition, like any automatic procedure, may miss a name or an address. For data that carries a check code, such as the Italian tax code and the IBAN, an additional check blocks the request if one escapes the masking. For the most confidential documents the local engine is the right choice.
 
-Around this sit specialists you install with one click, like apps: **Legal Assistant** (reads contracts, flags risky clauses, anonymises), **Web Researcher** (answers while always citing its sources, also available fully local), **CV Screening** (masks identifying data before review, so applications are judged on merit — which also helps against bias).
+Around this sit specialists you install with one click, like apps: **Legal Assistant** (reads contracts, flags risky clauses, masks personal data), **Web Researcher** (answers while always citing its sources, also available fully local), **CV Screening** (masks identifying data before the CVs are read).
+
+Recruitment calls for a warning. AI systems used to filter or evaluate applications fall among the **high-risk** systems of Annex III of the AI Act: the obligations apply from 2 December 2027 and include human oversight and information to candidates. Masking the data does not take the system out of this category, and evaluating the candidates is a person's task.
 
 You only ever talk to Podz. It brings in the right specialist and shows you, in the chat, who worked and what was protected.
 
-**One clarification we insist on, because it is the same one we put on the product site.** Anonymisation is strong protection, not a legal guarantee. No software makes you automatically compliant with the AI Act, the GDPR or Law 132/2025: the compliance assessment remains yours, and it has to be done.
+**One clarification we insist on, because it is the same one we put on the product site.** Masking is a security measure, not a legal guarantee. No software makes you automatically compliant with the AI Act, the GDPR or Law 132/2025: the compliance assessment remains yours, and it has to be done.
 
-What changes is the substance. Personal data that never leaves your computer is not a transfer to justify, not a risk to mitigate by contract, not a line you will have to defend before an authority. **It is a problem that never arose.**
+What changes is the substance. If personal data stays on the computer, there is no transfer to an outside provider, and the assessment covers internal processing only.
 
 Documents are not used to train any model. They sit in a folder you own: copy it and you have a backup, move it and you take everything with you. Podz is built in Europe. The trial is 30 days, full features, from first launch.
 
@@ -204,7 +205,7 @@ People who work with confidential data do not need less artificial intelligence.
 - Law no. 132 of 23 September 2025, Art. 13 — [text of the article](https://www.doctrine.it/norms/laws/itatextks0w8oah02nn2t/articles/itaartebirxq25ahocm8); commentary in [Altalex](https://www.altalex.com/documents/2025/10/29/professionisti-uso-ai-tanti-dubbi-poche-certezze-luce-art-13-legge-132-2025)
 - Garante fine against OpenAI (decision no. 755 of 2 November 2024, €15m) — [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10085432); annulled by judgment of the Court of Rome filed on 18 March 2026 — [Altalex](https://www.altalex.com/documents/news/2026/03/27/openai-tribunale-roma-annulla-sanzione-garante-privacy), [Il Sole 24 Ore](https://ntplusdiritto.ilsole24ore.com/art/chatgpt-tribunale-roma-annulla-sanzione-15-milioni-garante-decide-l-autorita-capofila-AI88UIRD)
 - Garante fine against Luka Inc. for Replika (€5m, 19 May 2025) — [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10132048)
-- Podz.AI — features, Anonymizer, specialists, FAQ — [product site](https://ggtechnologies.sm/digisense-releases/)
+- Podz.AI — features, data protection, specialists, FAQ — [product site](https://ggtechnologies.sm/digisense-releases/)
 
 ---
 

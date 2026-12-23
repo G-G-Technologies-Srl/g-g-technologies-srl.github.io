@@ -56,7 +56,7 @@ Free · macOS · Windows
 
 ### Titanium Fences
 
-Titanium Fences controls the connections of AI applications on the Mac: it allows only authorised destinations, blocks the others and records every decision. Before a document or a chat reaches a remote model, it replaces sensitive and confidential data with placeholders. An observation mode shows what would be blocked before a rule is applied.
+Titanium Fences controls the connections of AI applications on the Mac: it allows only authorised destinations, blocks the others and records every decision. Before a document or a chat reaches a remote model, it reads the text on the computer and replaces personal and confidential data with placeholders (pseudonymisation). The reading takes place locally, and the record keeps only metadata, such as the application, the destination and the time. An observation mode shows what would be blocked before a rule is applied.
 
 Coming soon · Licensed · macOS
 

@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/services/ai-software-development/
 translation: https://ggtechnologies.sm/servizi/ai-sviluppo-software/index.md
 ---
 
-# An agent proposes the code. A person signs it.
+# AI agents for software development, with a person's review.
 
 *AI for software development*
 
@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The starting point*
 
-## Writing is the fast part. The rest is the work.
+## With AI agents the work shifts to review and testing.
 
 An agent writes in minutes what used to take a day, and the bottleneck moves further down the line: review, automated tests, integration, and the time it takes to work out whether that code really does what it has to do.
 
@@ -95,7 +95,7 @@ Training is part of going live: developers learn to read, correct and turn down 
 
 *How we work*
 
-## The rules of your repository first, then the agent.
+## The rules of the repository are written before the agent is introduced.
 
 01
 
@@ -105,7 +105,7 @@ How the team works today: branches, reviews, tests, releases. The agent goes in 
 
 02
 
-### Decide where it runs
+### Choose model and infrastructure
 
 Model and infrastructure, following where the code is allowed to be and what you want to spend.
 

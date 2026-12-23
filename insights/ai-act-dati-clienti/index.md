@@ -1,10 +1,11 @@
 ---
 title: "AI Act e GDPR: l'AI sui dati dei clienti — G&G Technologies"
-description: "Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina."
+description: "Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-08-07
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/insights/ai-act-dati-clienti/
 translation: https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md
 tags: [ia]
@@ -129,7 +130,7 @@ Si può condividere con serenità:
 - dati aggregati che non consentono di risalire a un singolo;
 - informazioni già pubbliche: bilanci depositati, visure, atti di registro.
 
-Attenzione a una trappola frequente: **togliere il nome non basta**. "Il socio di minoranza della cooperativa di trasporti di Serravalle che ha impugnato la delibera di marzo" identifica una persona con la stessa efficacia di un codice fiscale. L'anonimizzazione o è sistematica, o è un'illusione.
+Attenzione a una trappola frequente: **togliere il nome non basta**. "Il socio di minoranza della cooperativa di trasporti di Serravalle che ha impugnato la delibera di marzo" identifica una persona con la stessa efficacia di un codice fiscale. L'anonimizzazione vera è irreversibile e richiede di togliere ogni elemento che permetta di risalire alla persona. Sostituire i dati con segnaposto e conservare la corrispondenza è invece una **pseudonimizzazione**: riduce il rischio, ma per chi conserva la corrispondenza i dati restano personali.
 
 ## Sette cose da fare, in ordine
 
@@ -155,29 +156,29 @@ Non è una debolezza morale. È che nessuno ha messo lo scudo nel posto giusto �
 
 ## Podz.AI: il cloud senza i dati del cliente
 
-È esattamente il problema che abbiamo affrontato con **Podz.AI**, la workstation AI personale costruita sul nostro framework DigiSense®.
+È esattamente il problema che abbiamo affrontato con **Podz.AI**, la postazione di lavoro con intelligenza artificiale costruita sul nostro framework DigiSense®.
 
 Podz è una singola applicazione che si installa sul computer — Windows, macOS, Linux. Conversazioni e documenti restano lì, in una cartella vostra, con database cifrato. Il cloud non è il comportamento predefinito: è una scelta, ogni volta.
 
 Chi lavora usa un motore locale, privato, che funziona anche offline. Quando serve più capacità, si attiva il **Motore Cloud** con modelli di frontiera come **Claude** o **GPT**, usando la propria chiave: G&G non rivende il servizio e non si interpone tra voi e il fornitore.
 
-E qui entra l'**Anonimizzatore**, che è il punto della questione.
-
-Prima che il testo esca dal computer, i dati personali vengono mascherati:
+Con un motore cloud interviene la **protezione dei dati**. Prima che il testo esca dal computer, i dati personali riconosciuti vengono sostituiti con segnaposto:
 
 > **Sul vostro computer:** *Il sig. Mario Rossi, nato a Rimini il 3/4/1980, residente in via Garibaldi 12, dichiara di…*
 >
-> **Quello che vede il fornitore cloud:** *Il sig. [NOME-1], nato a [CITTÀ-1] il [DATA-1], residente in [INDIRIZZO-1], dichiara di…*
+> **Il testo che riceve il fornitore cloud:** *Il sig. [NOME-1], nato a [CITTÀ-1] il [DATA-1], residente in [INDIRIZZO-1], dichiara di…*
 
-Nella risposta che leggete, i dati reali vengono ripristinati automaticamente. Il fornitore cloud non li ha mai visti.
+Nella risposta che leggete, i dati reali vengono ripristinati automaticamente. Il riconoscimento, come ogni procedura automatica, può non individuare un nome o un indirizzo. Per i dati con un codice di controllo, come il codice fiscale e l'IBAN, una verifica aggiuntiva blocca l'invio se uno sfugge al mascheramento. Per i documenti più riservati è adatto il motore locale.
 
-Attorno a questo ci sono specialisti che si installano con un clic, come le app: **Assistente Legale** (legge contratti, evidenzia clausole a rischio, anonimizza), **Ricercatore Web** (risponde citando sempre le fonti, disponibile anche in versione interamente locale), **Screening CV** (maschera i dati identificativi prima della valutazione, così le candidature si giudicano sul merito — utile anche contro i bias).
+Attorno a questo ci sono specialisti che si installano con un clic, come le app: **Assistente Legale** (legge contratti, evidenzia clausole a rischio, maschera i dati personali), **Ricercatore Web** (risponde citando sempre le fonti, disponibile anche in versione interamente locale), **Screening CV** (maschera i dati identificativi prima della lettura dei curricula).
+
+Sulla selezione del personale serve un'avvertenza. I sistemi di AI usati per filtrare o valutare le candidature rientrano fra quelli ad **alto rischio** dell'Allegato III dell'AI Act: gli obblighi si applicano dal 2 dicembre 2027 e comprendono la sorveglianza umana e l'informazione ai candidati. Mascherare i dati non esclude il sistema da questa categoria, e la valutazione dei candidati spetta a una persona.
 
 Si parla solo con Podz. È Podz a coinvolgere lo specialista giusto e a mostrare, in chat, chi ha lavorato e cosa è stato protetto.
 
-**Una precisazione che ci teniamo a fare, perché è la stessa che scriviamo sul sito di prodotto.** L'anonimizzazione è una protezione forte, non una garanzia legale. Non esiste software che renda automaticamente conformi all'AI Act, al GDPR o alla legge 132/2025: la valutazione di conformità resta vostra, e va fatta.
+**Una precisazione che ci teniamo a fare, perché è la stessa che scriviamo sul sito di prodotto.** Il mascheramento è una misura di sicurezza, non una garanzia legale. Non esiste software che renda automaticamente conformi all'AI Act, al GDPR o alla legge 132/2025: la valutazione di conformità resta vostra, e va fatta.
 
-Quello che cambia è la sostanza. Un dato personale che non lascia il computer non è un trasferimento da giustificare, non è un rischio da mitigare per contratto, non è una riga da difendere davanti a un'Autorità. **È un problema che non si è posto.**
+Quello che cambia è la sostanza. Se un dato personale resta sul computer, il trasferimento verso un fornitore esterno non avviene, e la valutazione riguarda soltanto il trattamento interno.
 
 I documenti non vengono usati per addestrare alcun modello. Sono in una cartella vostra: una copia della cartella è già un backup, e spostandola si porta con sé tutto. Podz è sviluppato in Europa. La prova è di 30 giorni, completa, al primo avvio.
 
@@ -204,7 +205,7 @@ Chi lavora con dati riservati non ha bisogno di meno intelligenza artificiale. H
 - Legge 23 settembre 2025, n. 132, art. 13 — [testo dell'articolo](https://www.doctrine.it/norms/laws/itatextks0w8oah02nn2t/articles/itaartebirxq25ahocm8); commento in [Altalex](https://www.altalex.com/documents/2025/10/29/professionisti-uso-ai-tanti-dubbi-poche-certezze-luce-art-13-legge-132-2025)
 - Sanzione del Garante a OpenAI (provv. n. 755 del 2 novembre 2024, 15 M€) — [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10085432); annullamento con sentenza del Tribunale di Roma depositata il 18 marzo 2026 — [Altalex](https://www.altalex.com/documents/news/2026/03/27/openai-tribunale-roma-annulla-sanzione-garante-privacy), [Il Sole 24 Ore](https://ntplusdiritto.ilsole24ore.com/art/chatgpt-tribunale-roma-annulla-sanzione-15-milioni-garante-decide-l-autorita-capofila-AI88UIRD)
 - Sanzione del Garante a Luka Inc. per Replika (5 M€, 19 maggio 2025) — [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10132048)
-- Podz.AI — funzionalità, Anonimizzatore, specialisti, FAQ — [sito ufficiale](https://ggtechnologies.sm/digisense-releases/)
+- Podz.AI — funzionalità, protezione dei dati, specialisti, FAQ — [sito ufficiale](https://ggtechnologies.sm/digisense-releases/)
 
 ---
 

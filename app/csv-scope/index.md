@@ -1,6 +1,6 @@
 ---
 title: "CSV Scope — leggere un CSV nel browser | G&G Technologies"
-description: "Apre un file CSV, lo mostra in tabella e ne disegna i canali numerici. Gira nel browser: il file resta sul vostro computer."
+description: "Apre un file CSV, lo mostra in tabella e ne disegna i canali numerici. Funziona nel browser: il file resta sul vostro computer."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/app/csv-scope/
@@ -11,7 +11,7 @@ translation: https://ggtechnologies.sm/en/app/csv-scope/index.md
 
 *App gratuita e open source*
 
-Basta trascinare il file per leggerlo: in tabella riga per riga, e in grafico dove ci sono numeri. L'app lo legge sul vostro computer, e lì resta.
+Il file si trascina nella pagina e si legge in tabella riga per riga, e in grafico dove ci sono numeri. L'app lo legge sul vostro computer, e lì resta.
 
 Categoria · [Dati](https://ggtechnologies.sm/app/?tag=dati)
 
@@ -67,7 +67,7 @@ Dopo la prima apertura funziona anche senza rete.
 
 #### Aggiornamenti
 
-Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala e basta toccarla per passare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/csv-scope/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
+Automatici. Accanto al nome dell'app c'è la versione; quando ne è pronta una nuova, la scritta lo segnala ed è sufficiente toccarla per aggiornare. Per saperlo il browser rilegge un file dell'app dal nostro sito, https://ggtechnologies.sm/app/csv-scope/run/sw.js: è l'unica richiesta dopo il caricamento, e non contiene dati vostri.
 
 #### Installazione
 

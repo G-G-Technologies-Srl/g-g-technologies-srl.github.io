@@ -17,10 +17,6 @@ Il Digital Omnibus ha spostato le scadenze sull'alto rischio, mentre alfabetizza
 
 Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** il primo progetto
-- **18** anni nella manifattura
-- **900** operatori nello studio
-
 *Il calendario*
 
 ## Le scadenze dell'AI Act dopo il Regolamento UE 2026/1744.
@@ -31,11 +27,11 @@ Dal 2 febbraio 2025 valgono i divieti dell'articolo 5 e l'obbligo di alfabetizza
 
 Gli obblighi per i sistemi ad alto rischio dell'Allegato III, per esempio quelli usati nella selezione del personale o nella valutazione del credito, si applicano dal 2 dicembre 2027. Per i sistemi incorporati in prodotti già regolamentati la data è il 2 agosto 2028.
 
-In Italia l'AI Act si affianca alla legge 132/2025, in vigore dal 10 ottobre 2025, e al decreto legislativo 179/2026, in vigore dal 23 ottobre 2026, che attribuisce la vigilanza ad AgID e ACN e disciplina le sanzioni. La legge 132/2025 detta regole per il lavoro, la sanità, le professioni intellettuali e la pubblica amministrazione, senza aggiungere obblighi per i sistemi di IA rispetto all'AI Act.
+In Italia l'AI Act si affianca alla legge 132/2025, in vigore dal 10 ottobre 2025, e al decreto legislativo 179/2026, in vigore dal 23 ottobre 2026, che disciplina le sanzioni e individua le autorità: l'Agenzia per la cybersicurezza nazionale (ACN) vigila sul mercato ed è il punto di contatto con l'Unione europea, l'Agenzia per l'Italia digitale (AgID) è l'autorità di notifica. La legge 132/2025 detta regole per il lavoro, la sanità, le professioni intellettuali e la pubblica amministrazione, senza aggiungere obblighi per i sistemi di AI rispetto all'AI Act.
 
 #### AI Act
 
-Regolamento UE 2024/1689, modificato dal Regolamento UE 2026/1744 (Digital Omnibus sull'IA), in vigore dal 27 luglio 2026.
+Regolamento UE 2024/1689, modificato dal Regolamento UE 2026/1744 (Digital Omnibus sull'AI), in vigore dal 27 luglio 2026.
 
 #### Alto rischio
 
@@ -43,7 +39,7 @@ Sistemi dell'Allegato III dal 2 dicembre 2027; sistemi incorporati in prodotti r
 
 #### In Italia
 
-Legge 132/2025 e decreto legislativo 179/2026; autorità nazionali AgID e ACN.
+Legge 132/2025 e decreto legislativo 179/2026; ACN per la vigilanza del mercato, AgID come autorità di notifica.
 
 #### Aggiornamento
 
@@ -131,7 +127,7 @@ Fino a 35 milioni di euro o al 7% del fatturato mondiale annuo per le pratiche v
 
 ### La legge italiana aggiunge obblighi all'AI Act?
 
-Per i sistemi di IA no: l'articolo 3 della legge 132/2025 lo esclude. Detta però regole di settore: il datore di lavoro informa i lavoratori dell'uso dell'AI, il professionista informa il cliente, e in sanità e nella pubblica amministrazione la decisione resta a una persona.
+Per i sistemi di AI no: l'articolo 3 della legge 132/2025 lo esclude. Detta però regole di settore: il datore di lavoro informa i lavoratori dell'uso dell'AI, il professionista informa il cliente, e in sanità e nella pubblica amministrazione la decisione resta a una persona.
 
 *Insights*
 
@@ -139,7 +135,7 @@ Per i sistemi di IA no: l'articolo 3 della legge 132/2025 lo esclude. Detta per�
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 

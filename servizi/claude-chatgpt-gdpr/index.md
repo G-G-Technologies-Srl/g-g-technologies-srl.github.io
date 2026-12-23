@@ -17,15 +17,11 @@ La conformità dipende dal piano scelto, dal contratto con il fornitore, dal luo
 
 Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** il primo progetto
-- **18** anni nella manifattura
-- **900** operatori nello studio
-
 *Il punto di partenza*
 
 ## La conformità dipende dal modo d'uso più che dal modello.
 
-Claude, di Anthropic, e ChatGPT, di OpenAI, offrono condizioni diverse a seconda del piano. I piani personali seguono condizioni per i consumatori. I piani aziendali e l'accesso tramite API prevedono invece un accordo sul trattamento dei dati (in inglese DPA), con cui il fornitore agisce come responsabile del trattamento ai sensi dell'articolo 28 del GDPR, e per impostazione predefinita non usano i dati dei clienti per addestrare i modelli.
+Claude, di Anthropic, e ChatGPT, di OpenAI, offrono condizioni diverse a seconda del piano. I piani personali seguono condizioni per i consumatori. I piani aziendali e l'accesso tramite API, cioè il collegamento diretto fra il vostro software e il modello, prevedono invece un accordo sul trattamento dei dati (in inglese DPA), con cui il fornitore agisce come responsabile del trattamento ai sensi dell'articolo 28 del GDPR, e per impostazione predefinita non usano i dati dei clienti per addestrare i modelli.
 
 Cambia anche il luogo del trattamento. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea, con l'elaborazione in Europa sui piani idonei. Anthropic conserva i dati negli Stati Uniti; l'elaborazione di Claude in una regione europea è disponibile tramite Amazon Bedrock e Google Cloud.
 
@@ -65,10 +61,10 @@ Separa l'account aziendale da quello personale sullo stesso computer, con access
 
 ### Titanium Fences, in arrivo
 
-Sul Mac consente alle applicazioni AI solo le destinazioni autorizzate e sostituisce i dati sensibili prima che arrivino a un modello remoto.
+Sul Mac consente alle applicazioni AI solo le destinazioni autorizzate, legge in locale i testi in uscita e sostituisce i dati personali e riservati prima che arrivino a un modello remoto.
 
 - Destinazioni autorizzate per applicazione
-- Dati sensibili sostituiti con segnaposto
+- Dati personali e riservati sostituiti con segnaposto
 - Registro delle connessioni consentite e bloccate
 
 ### Regole d'uso e formazione
@@ -145,7 +141,7 @@ Come cambiare account di Claude con una scorciatoia: una giornata con un profilo
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e cosa può fare da lunedì mattina.
+Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ## Per approfondire
 

@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/about/
 translation: https://ggtechnologies.sm/chi-siamo/index.md
 ---
 
-# A small outfit, and a trade that goes back a long way.
+# Who designs the solutions of G&G Technologies.
 
 *About us*
 
@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *How we are put together*
 
-## A network of specialists, and one shared base.
+## A network of specialists and a shared framework.
 
 Around the chief executive works a network of collaborators and technology partners across several countries: software architects, electronics designers, system engineers, chosen for the project in hand. It is how a small firm keeps electronics, robotics and artificial intelligence together: one skill at a time, picked for the project.
 
@@ -71,9 +71,9 @@ AI agents that write code, brought into your team's development process, on the 
 
 ### Local AI and compliance
 
-Models run on your own workstations or servers, or in a hybrid architecture that masks personal data before anything is sent outside. Every project is set up against the rules that apply to it: the GDPR, the AI Act, Italy's AI law (132/2025) and, for high-risk systems, Legislative Decree 160/2026. [How it works](https://ggtechnologies.sm/en/services/on-premise-ai/).
+Models run on your own workstations or servers, or in a hybrid architecture that masks personal data before anything is sent outside. Every project is set up against the rules that apply to it: the GDPR, the AI Act, Italy's AI law (132/2025) and, for offences and civil liability connected with AI, Legislative Decree 160/2026. [How it works](https://ggtechnologies.sm/en/services/on-premise-ai/).
 
-### AI for security
+### AI agent security
 
 Agents with a defined scope of action, access limited to what is strictly needed, and a person's approval for sensitive operations. We also review the AI tools already in use in your company. [The reasoning, in writing](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/).
 
@@ -91,7 +91,7 @@ We work alongside management on priorities, investments, the choice of suppliers
 
 *Published work*
 
-## Two studies, verifiable certificates, a product you can download, twelve articles.
+## Scientific studies, certificates, software and articles you can consult.
 
 ### Two peer-reviewed studies
 
@@ -106,7 +106,7 @@ In “Sensors”: nine hundred emergency workers followed for twelve months with
 The European EITCA/AI programme in artificial intelligence, and the NVIDIA course for people who teach deep neural networks. Every certificate has a public verification link.
 
 - [EITCA/AI, 24 ECTS credits · 2025](https://www.eitci.org/val.php?id=EITCA/AI/SLJ25004875&t=gp35PH6xztHR9qRw)
-- [NVIDIA DLI, instructor course · 2019](https://courses.nvidia.com/certificates/27811ef9271544ffab9665b810e36095)
+- [NVIDIA, instructor course · 2019](https://courses.nvidia.com/certificates/27811ef9271544ffab9665b810e36095)
 - On the Italian ministry register of innovation managers since 2020
 
 ### A product you can download
@@ -127,7 +127,7 @@ Where the boundary of an AI agent falls, what separates a number from a measurem
 
 *Where the expertise comes from*
 
-## From factory systems to university research. In chronological order.
+## Gian Angelo Geminiani's professional path, in chronological order.
 
 01
 
@@ -139,7 +139,7 @@ Head of information systems, tasked with putting the new ERP into production. Th
 
 ### 2002 – 2020 · Eighteen years at Gruppo Fontanot
 
-Project manager and software architect, then CIO, then head of development and digital innovation manager for the group. Production processes, logistics, sales network, configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
+Project manager and software architect, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network, configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
 
 03
 
@@ -157,7 +157,7 @@ Co-founded and led: it brings algorithms into industrial processes. In 2019 Conf
 
 ### 2020 – 2024 · Chief technology officer at AccYouRate Group
 
-Almost five years as CTO of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is among the affiliations on both “Sensors” studies, and its devices were assessed in two clinical studies Geminiani collaborated on.
+Almost five years as chief technology officer (CTO) of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is among the affiliations on both “Sensors” studies, and its devices were assessed in two clinical studies Geminiani collaborated on.
 
 06
 
@@ -187,7 +187,7 @@ The person who does the designing. The reply comes, within one working day, from
 
 ### Why are there no client logos?
 
-Because our work sits under confidentiality agreements and we keep them: a firm that shows you other people's names will one day show yours. It is the same choice we propose for your data. What can be checked from outside is on this page, and we will gladly talk about projects by describing the problems, not the names.
+Because our work sits under confidentiality agreements and we keep them. It is the same choice we propose for your data. What can be checked from outside is on this page, and we will gladly talk about projects by describing the problems, not the names.
 
 ## Where to go next
 

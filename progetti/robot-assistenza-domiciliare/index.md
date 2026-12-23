@@ -1,17 +1,17 @@
 ---
 title: "Robot per l'assistenza agli anziani in casa — G&G Technologies"
-description: "Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale che gira a bordo."
+description: "Prototipo di robot che assiste anziani e persone fragili in casa: voce, telecamera e sensori, con l'intelligenza artificiale eseguita a bordo."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/
 translation: https://ggtechnologies.sm/en/projects/home-care-robot/index.md
 ---
 
-# Un robot per gli anziani che sta in casa, non in fabbrica.
+# Un robot per l'assistenza agli anziani in casa.
 
 *Progetto in sviluppo*
 
-Prototipo in sviluppo: assistenza a persone anziane e fragili, comandato a voce, con l'AI che gira a bordo e i dati che non escono di casa.
+Prototipo in sviluppo: assistenza a persone anziane e fragili, comandato a voce, con l'AI eseguita a bordo e i dati che non escono di casa.
 
 - [Contattateci](mailto:info@ggtechnologies.sm?subject=Richiesta%20informazioni)
 
@@ -23,11 +23,11 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Perché ci lavoriamo*
 
-## La telecamera in casa è il problema, non la soluzione.
+## Immagini e suoni della casa si elaborano a bordo.
 
 Chi assiste un genitore anziano vorrebbe sapere se è caduto, se ha mangiato, se in casa fa troppo freddo. Gli strumenti che lo permettono — telecamere, microfoni, sensori — sono anche quelli che nessuno vuole in salotto, perché mandano tutto sul server di qualcun altro.
 
-Stiamo costruendo un prototipo che affronta la contraddizione dal lato tecnico: il robot vede e sente, ma il modello gira a bordo e quello che riconosce resta in casa. È **DigiSense®** applicato al caso più delicato che conosciamo. Oggi è un **prototipo in sviluppo**, non un prodotto che si può comprare.
+Stiamo costruendo un prototipo che affronta la contraddizione dal lato tecnico: il robot vede e sente, ma il modello viene eseguito a bordo e quello che riconosce resta in casa. È **DigiSense®** applicato al caso più delicato che conosciamo. Oggi è un **prototipo in sviluppo**, non un prodotto che si può comprare.
 
 #### Stato
 
@@ -51,7 +51,7 @@ Reachy Mini, piattaforma open source di Pollen Robotics (gruppo Hugging Face).
 
 *Com'è fatto*
 
-## Un robot open source, la voce e un modello che gira a bordo.
+## Il prototipo unisce un robot open source, i comandi vocali e un modello AI a bordo.
 
 *Dove passano i dati del robot.* Telecamera, microfono, temperatura e umidità entrano nel robot. Il modello gira a bordo e risponde a voce. Audio e video non escono di casa.
 
@@ -65,10 +65,10 @@ Partiamo da [Reachy Mini](https://pollen-robotics.com/reachy-mini/), la piattafo
 
 ### Voce e modello a bordo
 
-Modulo vocale e LLM interno: si parla al robot con parole normali e la risposta si forma sulla macchina, che funziona in autonomia.
+Modulo vocale e modello linguistico interno: si parla al robot con parole normali e la risposta si forma sulla macchina, che funziona in autonomia.
 
 - Si comanda parlando
-- LLM in esecuzione locale
+- Modello linguistico eseguito in locale
 - Funziona anche con la rete assente
 
 ### Percezione dell'ambiente
@@ -87,7 +87,7 @@ Telecamera, temperatura, umidità e microfono, letti a bordo. Sul microfono stia
 
 ### Oggi
 
-Prototipo funzionante su Reachy Mini, con modulo vocale, LLM a bordo e i sensori di ambiente.
+Prototipo funzionante su Reachy Mini, con modulo vocale, modello linguistico a bordo e i sensori di ambiente.
 
 02
 
@@ -125,7 +125,7 @@ Diciamo una cosa più precisa, ed è una distinzione che conta: stiamo addestran
 
 ### Le immagini e l'audio dove finiscono?
 
-In casa. Il modello gira a bordo del robot e il riconoscimento avviene lì: non c'è un server che riceve il flusso della telecamera o del microfono. È il motivo per cui abbiamo scelto questa architettura invece di una più semplice in cloud.
+In casa. Il modello viene eseguito a bordo del robot e il riconoscimento avviene lì: non c'è un server che riceve il flusso della telecamera o del microfono. È il motivo per cui abbiamo scelto questa architettura invece di una più semplice in cloud.
 
 ### Cosa vuol dire riconoscere una persona dall'elettrocardiogramma?
 
