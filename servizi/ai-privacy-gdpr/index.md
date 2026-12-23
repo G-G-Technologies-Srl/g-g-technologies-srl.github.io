@@ -125,7 +125,7 @@ Per il GDPR, non ancora: la parte del Digital Omnibus che lo modificherebbe è u
 
 ### Devo informare i clienti se uso l'AI nel mio lavoro?
 
-Se esercitate una professione intellettuale, sì. L'articolo 13 della legge 132/2025 chiede di comunicare al cliente, con linguaggio chiaro, semplice ed esaustivo, quali sistemi di intelligenza artificiale usate. Gli ordini professionali raccomandano di farlo per iscritto, nella lettera d'incarico.
+Se esercitate una professione intellettuale, sì. L'articolo 13 della legge 132/2025 chiede di comunicare al cliente, con linguaggio chiaro, semplice ed esaustivo, quali sistemi di intelligenza artificiale usate. La legge non impone una forma. Una comunicazione scritta, per esempio nella lettera d'incarico, permette di dimostrare di averla data.
 
 ### Che cosa devo poter dimostrare in caso di controllo?
 

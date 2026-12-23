@@ -91,7 +91,7 @@ Il terzo strato, per i professionisti italiani, è la **legge 23 settembre 2025,
 1. L'IA può essere **solo uno strumento di supporto**. Non sostituisce il lavoro intellettuale, la valutazione critica e la responsabilità diretta del professionista.
 2. Le informazioni sui sistemi di IA utilizzati vanno **comunicate al cliente con linguaggio chiaro, semplice ed esaustivo**, a tutela del rapporto fiduciario.
 
-La norma non prescrive una forma. Gli ordini professionali, però, raccomandano concordemente di darla **per iscritto e prima dell'incarico**, integrando la lettera d'incarico, e di precisare il tipo di strumento e se opera in un sistema chiuso o online. Non perché lo imponga la legge, ma perché in caso di contestazione è l'unica versione che si riesce a dimostrare.
+La norma non prescrive una forma. Una comunicazione scritta, per esempio nella lettera d'incarico, permette di dimostrare di averla data. È utile precisare anche il tipo di strumento e se elabora i dati in locale o presso un fornitore esterno. Per gli avvocati, il Consiglio Nazionale Forense ha predisposto uno [schema di informativa](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874).
 
 A tutto questo si aggiungono, per gli iscritti a un albo, il segreto professionale e le regole deontologiche. Che non hanno una soglia di fatturato: hanno un procedimento disciplinare.
 
@@ -137,7 +137,7 @@ Attenzione a una trappola frequente: **togliere il nome non basta**. "Il socio d
 1. **Censire ciò che già si usa.** Non basta chiedere "usiamo l'AI?": si chiede a ognuno quali strumenti apre, con quale account e per quali documenti. Le risposte sorprendono quasi sempre.
 2. **Scrivere una policy di una pagina.** Strumenti ammessi, dati vietati, chi autorizza le eccezioni. Una pagina letta vale più di venti archiviate.
 3. **Sostenere la formazione delle persone.** Non è una buona pratica: è l'articolo 4 dell'AI Act, applicabile dal febbraio 2025 e riscritto dall'Omnibus. Nella versione oggi in vigore chiede a fornitori e deployer di *adottare misure a sostegno* dell'alfabetizzazione sull'IA di chiunque usi i sistemi per loro conto, modulandole su competenze, contesto d'uso e persone coinvolte. Non impone più di garantire un livello specifico — resta però un obbligo, e ciò che non si documenta non si dimostra.
-4. **Aggiornare l'informativa al cliente.** Articolo 13 della legge 132/2025: chiara, semplice, esaustiva. Per iscritto e prima dell'incarico, come raccomandano gli ordini.
+4. **Aggiornare l'informativa al cliente.** Articolo 13 della legge 132/2025: chiara, semplice, esaustiva. La forma scritta, prima dell'incarico, permette di dimostrare di averla data.
 5. **Sistemare i contratti a monte.** Nomina a responsabile del trattamento, garanzie sui trasferimenti extra-UE, verifica che il fornitore non usi gli input dello studio per addestrare i propri modelli.
 6. **Aggiornare registro e valutazioni.** Il registro dei trattamenti deve includere l'uso dell'IA. Dove il trattamento è rischioso, serve una DPIA.
 7. **Tenere traccia.** Chi ha usato cosa, su quali dati, con quale esito. La conformità non è uno stato: è una prova che si deve poter esibire.

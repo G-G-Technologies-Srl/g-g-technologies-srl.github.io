@@ -91,7 +91,7 @@ The third layer, for Italian professionals, is **Law no. 132 of 23 September 202
 1. AI may only be a **support tool**. It does not replace the intellectual work, the critical judgment or the direct responsibility of the professional.
 2. Information about the AI systems used must be **communicated to the client in clear, simple and exhaustive language**, to protect the relationship of trust.
 
-The law prescribes no particular form. Professional bodies, however, consistently recommend giving it **in writing and before the engagement**, as an addition to the engagement letter, specifying the type of tool and whether it operates in a closed system or online. Not because the law requires it, but because in a dispute it is the only version you can actually prove.
+The law prescribes no particular form. A written notice, for example in the engagement letter, makes it possible to show that it was given. It is also useful to state the type of tool and whether it processes the data locally or at an outside provider. For lawyers, the Italian National Bar Council has prepared a [model notice](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), in Italian.
 
 On top of all this, for members of a professional body, come client confidentiality and ethical rules. Those have no turnover threshold: they have disciplinary proceedings.
 
@@ -137,7 +137,7 @@ Watch out for a common trap: **removing the name is not enough**. "The minority 
 1. **Take stock of what is already in use.** Do not ask "do we use AI?". Ask each person which tools they open, under which account, and for which documents. The answers are almost always surprising.
 2. **Write a one-page policy.** Permitted tools, forbidden data, who authorises exceptions. One page that gets read beats twenty that get filed.
 3. **Support your people's AI literacy.** This is not best practice: it is Article 4 of the AI Act, applicable since February 2025 and rewritten by the Omnibus. In the version now in force it requires providers and deployers to *take measures to support* the AI literacy of anyone operating the systems on their behalf, calibrated to skills, context of use and the people involved. It no longer requires guaranteeing a specific level — but it remains an obligation, and what you do not document, you cannot demonstrate.
-4. **Update the client notice.** Article 13 of Law 132/2025: clear, simple, exhaustive. In writing and before the engagement, as professional bodies recommend.
+4. **Update the client notice.** Article 13 of Law 132/2025: clear, simple, exhaustive. A written notice, before the engagement, makes it possible to show that it was given.
 5. **Fix the contracts upstream.** Processor appointment, safeguards for non-EU transfers, confirmation that the provider does not use your inputs to train its models.
 6. **Update your records and assessments.** The record of processing activities must include AI use. Where processing is risky, you need a DPIA.
 7. **Keep a trail.** Who used what, on which data, with what outcome. Compliance is not a state: it is evidence you must be able to produce.

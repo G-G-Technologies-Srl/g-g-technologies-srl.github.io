@@ -125,7 +125,7 @@ For the GDPR, not yet: the part of the Digital Omnibus that would amend it is a 
 
 ### Do I have to tell my clients that I use AI in my work?
 
-In Italy, if you practise a liberal profession, yes. Article 13 of Law 132/2025 requires professionals to tell the client, in clear, simple and complete language, which artificial intelligence systems they use. The professional bodies recommend doing so in writing, in the letter of engagement.
+In Italy, if you practise a liberal profession, yes. Article 13 of Law 132/2025 requires professionals to tell the client, in clear, simple and complete language, which artificial intelligence systems they use. The law does not impose a form. A written notice, for example in the letter of engagement, makes it possible to show that it was given.
 
 ### What do I need to be able to show if there is an inspection?
 

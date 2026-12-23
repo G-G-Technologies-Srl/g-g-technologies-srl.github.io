@@ -137,7 +137,7 @@ AI Act · 7 August 2026
 
 What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-13 minute read · AI
+14 minute read · AI
 
 *How they are written*
 
