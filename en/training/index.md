@@ -63,7 +63,7 @@ He is a co-author of two peer-reviewed studies published in “Sensors”, descr
 
 *The courses*
 
-## Seven courses in two areas: foundations, and agents by business function.
+## The catalogue: foundation courses and courses by business function.
 
 ### Professional AI use
 
@@ -206,13 +206,13 @@ Yes. On-site courses are reserved for participants from the organisation that re
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 
-### [Planning a project that does not slip](https://ggtechnologies.sm/en/insights/project-planning/)
+### [Project estimates and planning](https://ggtechnologies.sm/en/insights/project-planning/)
 
 Why project estimates are almost always optimistic, what research has measured, and seven planning habits for small companies and professional firms.
 

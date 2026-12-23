@@ -27,7 +27,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Around the chief executive works a network of collaborators and technology partners across several countries: software architects, electronics designers, system engineers, chosen for the project in hand. It is how a small firm keeps electronics, robotics and artificial intelligence together: one skill at a time, picked for the project.
 
-What makes that possible is that we do not start from scratch each time. Data acquisition, running the models and machine control sit under every project, solved once, in [DigiSense®](https://ggtechnologies.sm/en/digisense/): our framework, a registered trademark. The work goes on your problem, not on the scaffolding.
+What makes that possible is that we do not start from scratch each time. Data acquisition, running the models and machine control sit under every project, solved once, in [DigiSense®](https://ggtechnologies.sm/en/digisense/): our framework, a registered trademark. The work can therefore focus on the specific needs of the project.
 
 #### Based in
 
@@ -51,17 +51,17 @@ Software designed and developed entirely in Europe.
 
 *What we do*
 
-## AI analyses and proposes. A person checks and decides.
+## Artificial intelligence solutions in which people take the decision.
 
 We design and build artificial intelligence solutions for companies and professional firms, and we see their adoption through from start to finish: training the people, choosing the architecture, development, integration into processes and compliance with the rules.
 
 *The first step*
 
-### Training, before any project.
+### Training for the people who will use the tools.
 
 Every project begins with the people who will use the tools. The courses are practical, with a fixed programme, for management, professionals and individual departments: professional use of AI, local AI models, software development, production and quality, customers and administration, contracts, website and SEO with an AI agent.
 
-Each course lasts four hours over two sessions, online or on site; the website course is online only. The programme is documented, and that is the evidence of the measures Article 4 of the AI Act asks of companies: building AI skills in the people who use it.
+Each course lasts four hours over two sessions, online or on site; the website course is online only. The programme is documented, and it helps to demonstrate the measures Article 4 of the AI Act asks of companies to develop the skills of the people who use AI.
 
 [The course catalogue →](https://ggtechnologies.sm/en/training/)
 
@@ -139,7 +139,7 @@ Head of information systems, tasked with putting the new ERP into production. Th
 
 ### 2002 – 2020 · Eighteen years at Gruppo Fontanot
 
-Project manager and software architect, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network, configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
+Project manager and software architect, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network, configurators. Among the things designed, machine learning systems in production since the early 2000s. The first watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
 
 03
 
@@ -183,7 +183,7 @@ San Marino is an independent state, outside the European Union. The practical qu
 
 ### Who answers if I write?
 
-The person who does the designing. The reply comes, within one working day, from the same person who signs the code, the quote and the scientific papers. The first conversation is about whether we are the right people for your problem: if we are not, saying so quickly is faster for everyone.
+The person who does the designing. The reply comes, within one working day, from the same person who signs the code, the quote and the scientific papers. The first conversation is there to establish whether the project falls within our expertise. If it does not, we say so straight away.
 
 ### Why are there no client logos?
 
@@ -203,7 +203,7 @@ It installs on your computer and puts AI agents to work on your documents. The f
 
 AI agents read your documents and query your systems; the criteria for judging them are agreed at the start.
 
-## Would you like to find out whether we are the right people?
+## Would you like to tell us about your project?
 
 Tell us the problem, even before the solution you have in mind. A person from the team answers within one working day.
 

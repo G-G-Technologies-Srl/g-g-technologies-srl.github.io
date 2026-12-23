@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il corso*
 
-## Un criterio comune, prima degli strumenti.
+## Regole comuni per usare gli assistenti AI in azienda.
 
 Gli assistenti AI sono già nelle aziende, spesso usati da ciascuno a modo proprio. Il corso stabilisce un criterio comune: cosa si può caricare, come si formula una richiesta, come si verifica una risposta.
 

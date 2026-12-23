@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The course*
 
-## A coding agent is managed like a colleague.
+## Instructions, permissions and review for a coding agent.
 
 Claude Code reads the project, proposes changes and runs commands. The course teaches how to give it the right context and how to decide what it may do without asking.
 

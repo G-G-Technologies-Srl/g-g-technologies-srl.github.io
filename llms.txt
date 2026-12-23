@@ -19,7 +19,7 @@ Contatti / Contact: info@ggtechnologies.sm
 ## Prodotti (italiano)
 
 - [DigiSense® — il framework di G&G Technologies](https://ggtechnologies.sm/digisense/index.md): DigiSense® è il framework registrato di G&G Technologies: la base tecnologica di ogni nostra implementazione con AI, sensori e robot.
-- [Podz.AI: l'AI che resta sul vostro computer](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio.
+- [Podz.AI: agenti AI per i vostri documenti](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio.
 - [Prodotti: Podz.AI, Titanium e app gratuite](https://ggtechnologies.sm/prodotti/index.md): I prodotti di G&G Technologies: Podz.AI per l'intelligenza artificiale sul vostro computer, le utility della suite Titanium e le app gratuite nel browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium è la suite di app desktop di G&G Technologies: la pagina dei download elenca l'ultima versione di ogni app ed è anche il canale di aggiornamento delle app.
 
@@ -53,13 +53,10 @@ Contatti / Contact: info@ggtechnologies.sm
 ## App (italiano)
 
 - [App gratuite con codice pubblico, nel browser](https://ggtechnologies.sm/app/index.md): App gratuite con il codice pubblico, che funzionano interamente nel browser. I file aperti restano sul vostro computer: non c'è un server a cui mandarli.
-- [AstroDroid — gioco vettoriale nel browser](https://ggtechnologies.sm/app/astrodroid/index.md): Asteroidi da spezzare e un punteggio da battere, nel browser. Gettone e classifica come in sala giochi, senza account e senza server.
 - [CSV Scope — leggere un CSV nel browser](https://ggtechnologies.sm/app/csv-scope/index.md): Apre un file CSV, lo mostra in tabella e ne disegna i canali numerici. Funziona nel browser: il file resta sul vostro computer.
 - [Installare le app e collegare una cartella](https://ggtechnologies.sm/app/installare/index.md): Come installare Invoice Scope, Plan Scope e le altre app G&G su computer, iPhone e Android, e come collegare una cartella per la copia automatica dei dati.
 - [Invoice Scope — fattura elettronica Italia e San Marino](https://ggtechnologies.sm/app/invoice-scope/index.md): Fattura elettronica gratuita per Italia e San Marino: fatture, note di credito e preventivi in XML. Funziona nel browser e i dati dei clienti restano in locale.
 - [Plan Scope — progetti e scadenze nel browser](https://ggtechnologies.sm/app/plan-scope/index.md): Per organizzare progetti, eventi e campagne: pagine scritte, attività e scadenze in un posto solo. Funziona nel browser e i dati restano sul vostro computer.
-- [Recinto — gioco vettoriale nel browser](https://ggtechnologies.sm/app/recinto/index.md): Un recinto da chiudere attorno al terreno da conquistare, lontano da quello che ci gira dentro. Gettone e classifica come in sala giochi, nel browser.
-- [SPRONIA — giostra in volo nel browser](https://ggtechnologies.sm/app/spronia/index.md): Si vola battendo le ali e vince chi al contatto è più in alto. Gira nel browser: niente account, niente server, la classifica resta su questo computer.
 - [Survey Scope — questionari NIS2 e maturità AI](https://ggtechnologies.sm/app/survey-scope/index.md): Questionari di autovalutazione su maturità AI e NIS2, da distribuire alle unità e raccogliere in un elenco. Funziona nel browser: le risposte restano in locale.
 
 ## Articoli (italiano)
@@ -71,12 +68,12 @@ Contatti / Contact: info@ggtechnologies.sm
 - [App nel browser: dove stanno i dati e come proteggerli](https://ggtechnologies.sm/insights/app-nel-browser-dati/index.md): Dove conservano i dati le app nel browser, che cosa può cancellarli, che cosa cambia installandole e come averne una copia in una cartella.
 - [Fatturazione elettronica interna a San Marino dal 2027](https://ggtechnologies.sm/insights/fattura-elettronica-san-marino/index.md): Dal 2027 la fatturazione elettronica interna è obbligatoria a San Marino sopra i 100.000 € di ricavi: chi, come, entro quando, e cosa preparare.
 - [Pianificazione dei progetti: perché le stime slittano](https://ggtechnologies.sm/insights/pianificazione-progetti/index.md): Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
-- [Un numero non è una misura: incertezza e schede tecniche](https://ggtechnologies.sm/insights/numero-o-misura/index.md): Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
-- [Il manuale d'impianto invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/index.md): Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un documento che regge: la procedura da una parte, i valori che scadono dall'altra.
-- [Prompt injection: prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/index.md): Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
-- [Lo smartphone come sensore in un progetto pilota](https://ggtechnologies.sm/insights/telefono-come-sensore/index.md): Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+- [Indicatore o misura: incertezza e schede tecniche](https://ggtechnologies.sm/insights/numero-o-misura/index.md): Che cosa distingue un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
+- [Come tenere aggiornato il manuale d'impianto](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/index.md): Perché un manuale d'impianto smette di essere corretto, e come si organizza: le procedure nel testo, i valori che cambiano in una tabella con la data.
+- [Prompt injection e accessi: agenti AI in azienda](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/index.md): Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
+- [Lo smartphone come sensore in un progetto pilota](https://ggtechnologies.sm/insights/telefono-come-sensore/index.md): Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 - [Ecodesign e diritto alla riparazione per l'hardware](https://ggtechnologies.sm/insights/durabilita-per-progetto/index.md): Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
-- [AI Act e GDPR: l'AI sui dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md): Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+- [AI Act e GDPR: l'AI sui dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md): Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ## Company (English)
 
@@ -87,7 +84,7 @@ Contatti / Contact: info@ggtechnologies.sm
 ## Products (English)
 
 - [DigiSense® — the G&G Technologies framework](https://ggtechnologies.sm/en/digisense/index.md): DigiSense® is the registered G&G Technologies framework: the technology base under every implementation we build with AI, sensors and robots.
-- [Podz.AI: the AI that stays on your computer](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI, the AI workstation by G&G Technologies: AI agents on your own computer, a local or cloud engine and personal data protected before it is sent.
+- [Podz.AI: AI agents for your documents](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI, the AI workstation by G&G Technologies: AI agents on your own computer, a local or cloud engine and personal data protected before it is sent.
 - [Products: Podz.AI, Titanium and free apps](https://ggtechnologies.sm/en/products/index.md): G&G Technologies products: Podz.AI for artificial intelligence on your own computer, the utilities of the Titanium suite and free apps in the browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium is the G&G Technologies desktop app suite: the download page lists the latest version of each app and is also the update channel for the apps.
 
@@ -121,13 +118,10 @@ Contatti / Contact: info@ggtechnologies.sm
 ## Apps (English)
 
 - [Free apps with public source, in the browser](https://ggtechnologies.sm/en/app/index.md): Free apps with public source code that run entirely in the browser. The files you open stay on your computer: there is no server to send them to.
-- [AstroDroid — a vector game in the browser](https://ggtechnologies.sm/en/app/astrodroid/index.md): Asteroids to break apart and a score to beat, in the browser. A token and a high score table as an arcade had them, with no account and no server.
 - [CSV Scope — read a CSV in the browser](https://ggtechnologies.sm/en/app/csv-scope/index.md): Open a CSV, read it as a table and plot the numeric columns. It runs in the browser: the file stays on your computer and is never uploaded anywhere.
 - [Install the apps and link a folder](https://ggtechnologies.sm/en/app/install/index.md): How to install Invoice Scope, Plan Scope and the other G&G apps on a computer, iPhone and Android, and how to link a folder for the automatic copy of the data.
 - [Invoice Scope — e-invoicing for Italy and San Marino](https://ggtechnologies.sm/en/app/invoice-scope/index.md): Free e-invoicing for Italy and San Marino: invoices, credit notes and quotes, with the FatturaPA XML file. Customer data stays on your computer.
 - [Plan Scope — projects and deadlines in the browser](https://ggtechnologies.sm/en/app/plan-scope/index.md): Organise projects, events and campaigns: written pages, tasks and deadlines in one place. It runs in the browser and the data stays on your computer.
-- [Recinto — a vector game in your browser](https://ggtechnologies.sm/en/app/recinto/index.md): Close the fence around what you want to keep, and stay away from what is moving inside it. A coin and a high score table as in an arcade, in the browser.
-- [SPRONIA — an aerial duel in the browser](https://ggtechnologies.sm/en/app/spronia/index.md): You fly by flapping, and on contact the higher rider wins. It runs in the browser: no account, no server, and the high score table stays on this computer.
 - [Survey Scope — NIS2 and AI maturity questionnaires](https://ggtechnologies.sm/en/app/survey-scope/index.md): Self-assessment questionnaires on AI maturity and NIS2, to hand to each unit and collect in one list. It runs in the browser: the answers stay local.
 
 ## Articles (English)
@@ -139,9 +133,9 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Browser apps: where the data lives and how to protect it](https://ggtechnologies.sm/en/insights/browser-apps-data/index.md): Where browser apps keep their data, what can delete it, what installing them changes and how to keep a second copy of it in a folder.
 - [Domestic e-invoicing in San Marino from 2027](https://ggtechnologies.sm/en/insights/san-marino-e-invoicing/index.md): From 2027 domestic e-invoicing is mandatory in San Marino above €100,000 in revenue: who, how, by when, and what to prepare.
 - [Project planning: why estimates slip](https://ggtechnologies.sm/en/insights/project-planning/index.md): Why project estimates are almost always optimistic, what research has measured, and seven planning habits for small companies and professional firms.
-- [A number is not a measurement: uncertainty and datasheets](https://ggtechnologies.sm/en/insights/number-or-measurement/index.md): What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
-- [A plant manual ages before the machine](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/index.md): Why a plant manual goes wrong in a single line, and how to assemble one that holds: the procedure on one side, the values that expire on the other.
-- [Prompt injection: before you give an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/index.md): To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
-- [Using a smartphone as a sensor in a pilot project](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/index.md): Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+- [Indicator or measurement: uncertainty and datasheets](https://ggtechnologies.sm/en/insights/number-or-measurement/index.md): What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
+- [How to keep a plant manual up to date](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/index.md): Why a plant manual stops being correct, and how to organise it: the procedures in the text, the values that change in a table with a date on it.
+- [Prompt injection and access: AI agents at work](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/index.md): To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
+- [Using a smartphone as a sensor in a pilot project](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/index.md): Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 - [Ecodesign and the right to repair for hardware](https://ggtechnologies.sm/en/insights/durability-by-design/index.md): Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
-- [AI Act and GDPR: using AI on client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md): What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+- [AI Act and GDPR: using AI on client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md): What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.

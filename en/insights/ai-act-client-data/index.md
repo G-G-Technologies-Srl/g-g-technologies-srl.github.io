@@ -1,6 +1,6 @@
 ---
 title: "AI Act and GDPR: using AI on client data — G&G Technologies"
-description: "What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now."
+description: "What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
@@ -11,19 +11,15 @@ translation: https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md
 tags: [ia]
 ---
 
-# What you really risk using AI without a shield on your data.
+# AI Act, GDPR and Italian Law 132/2025: the risks of using AI on client data.
 
-The AI Act deadlines, the penalties that are already in force and the three regimes stacking up. Then seven concrete things to do, in order.
+The AI Act deadlines, the penalties in force and the rules that apply together to anyone handling client data, with seven measures to adopt.
 
 *For law firms, accountants and companies handling confidential data.*
 
-2 August 2026 came and went, and in most firms nothing happened.
+New AI Act obligations have applied since 2 August 2026, while the deadlines for high-risk systems have been postponed to 2027 and 2028. The postponement has led to opposite interpretations: for some, anyone using ChatGPT risks a €35 million fine; for others, every obligation can wait until 2027. Both are inaccurate.
 
-That is not good news. It means a deadline was read as a formality, when in fact it changes how you answer a very concrete question: *where did my client's data go?*
-
-The facts are worth laying out, because there has been a lot of confusion lately — in both directions. Some say anyone who opens ChatGPT faces a €35 million fine. Others concluded that since the high-risk rules were postponed, everything can wait until 2027.
-
-Neither reading holds.
+This article sets out which obligations are already in force for anyone using artificial intelligence on client data, which penalties apply and which measures a firm or a company can take.
 
 ## What changed, and what did not
 
@@ -31,18 +27,16 @@ The AI Act — Regulation (EU) 2024/1689 — entered into force as a whole on 1 
 
 Already applicable:
 
-- Since **2 February 2025**: the prohibitions on banned practices (Art. 5) and the **AI literacy** obligation (Art. 4). The latter applies to anyone using AI systems in their organisation, regardless of risk level. Yes: including the three-person firm using a generative assistant to draft.
-- Since **2 August 2025**: obligations for general-purpose AI models (GPAI), national governance and — this is the point — the **penalty regime under Article 99**.
+- Since **2 February 2025**: the prohibitions on banned practices (Art. 5) and the **AI literacy** obligation (Art. 4). The latter applies to anyone using AI systems in their organisation, regardless of risk level. It therefore also applies to a three-person firm using a generative assistant for its drafts.
+- Since **2 August 2025**: obligations for general-purpose AI models (GPAI), national governance and the **penalty regime under Article 99**.
 
-New a few weeks ago: on 27 July 2026 **Regulation (EU) 2026/1744**, the *AI Omnibus*, entered into force, simplifying and in several places rewriting the AI Act. It pushed back the high-risk rules: Annex III systems now apply from **2 December 2027**, high-risk systems embedded in regulated products from **2 August 2028**.
+On 27 July 2026 **Regulation (EU) 2026/1744**, the *AI Omnibus*, entered into force, simplifying and in several places rewriting the AI Act. It pushed back the high-risk rules: Annex III systems now apply from **2 December 2027**, high-risk systems embedded in regulated products from **2 August 2028**.
 
-That is where the misunderstanding comes from. The delay made headlines, and many read it as "the AI Act has been postponed".
-
-It has not, for three reasons.
+The delay does not concern the whole regulation, for three reasons.
 
 First: the delay concerns one specific category of systems. The **transparency obligations still apply from 2 August 2026** — informing people when they interact with an AI system, flagging artificially generated or manipulated content. The only concession is technical: for generative systems already on the EU market before 2 August 2026, machine-readable marking of outputs shifts to 2 December 2026.
 
-Second: the Omnibus did not only postpone, it also **added**. From 2 December 2026 Article 5 will contain two new prohibitions — the generation of non-consensual intimate images and of child sexual abuse material — which fall into the highest penalty tier.
+Second: the Omnibus did not only postpone, it also **added**. From 2 December 2026 Article 5 contains two new prohibitions — the generation of non-consensual intimate images and of child sexual abuse material — which fall into the highest penalty tier.
 
 Third: the Article 99 penalties had already been operative for a year.
 
@@ -56,17 +50,15 @@ Article 99 of the AI Act sets three tiers.
 | Other obligations under the Regulation (providers, deployers, importers, distributors) | **€15 million** or **3%** |
 | Incorrect, incomplete or misleading information to authorities | **€7.5 million** or **1%** |
 
-The higher of the two applies. For SMEs and startups the opposite criterion applies: the **lower** of the fixed amount and the percentage. That is genuine proportionality, but it is not a free pass — 3% of a partnership's or an SME's turnover is still a number nobody wants on their books.
+The higher of the two applies. For SMEs and startups the opposite criterion applies: the **lower** of the fixed amount and the percentage. The rule protects smaller businesses, but 3% of a partnership's or an SME's turnover remains a significant amount.
 
 Providers of general-purpose AI models face a separate channel: the European Commission can fine up to **€15 million or 3%** (Art. 101). Unlike the rest, that power only became exercisable on 2 August 2026: Article 113 had expressly carved it out of the 2025 deadline.
 
-## The real risk is not the AI Act on its own
-
-Here is the point most articles miss, and the one that actually matters.
+## The GDPR and Law 132/2025 apply alongside the AI Act
 
 **Uploading a client's contract to a chatbot is not, in itself, an AI Act breach.** The AI Act regulates AI systems: how they are built, how they must be declared, who has to know what. It is not the law governing the processing of personal data.
 
-That is the **GDPR**. And that is where the serious problems start.
+Personal data is governed by the **GDPR**, which holds the most demanding obligations for anyone handling client data.
 
 When you paste a client's name, a medical report, unfiled accounts or a candidate's CV into a non-EU cloud service, you are processing personal data. You therefore need:
 
@@ -78,13 +70,9 @@ When you paste a client's name, a medical report, unfiled accounts or a candidat
 
 GDPR fines reach **€20 million or 4%** of worldwide turnover.
 
-And this is not theory — though the most-cited case teaches something different from how it gets retold.
+The most-cited case is OpenAI's. By decision no. 755 of 2 November 2024, made public on 20 December, the Italian Data Protection Authority fined OpenAI **€15 million** in relation to ChatGPT. In a judgment filed on **18 March 2026** the Court of Rome **annulled** the decision. The decision concerns jurisdiction, not the merits. Since February 2024 OpenAI has had a single establishment in the Union, in Ireland, and cross-border breaches are decided by the Irish lead authority through the one-stop-shop mechanism. The allegations — no legal basis for training, insufficient transparency, no age verification — were never examined by any court: the investigation continues in Ireland. In May 2025, by contrast, a **€5 million** fine went to Luka Inc. for Replika, on similar grounds.
 
-By decision no. 755 of 2 November 2024, made public on 20 December, the Italian Data Protection Authority fined OpenAI **€15 million** in relation to ChatGPT. In a judgment filed on **18 March 2026** the Court of Rome **annulled** the decision. Not on the merits: on jurisdiction. Since February 2024 OpenAI has had a single establishment in the Union, in Ireland, and cross-border breaches are decided by the Irish lead authority through the one-stop-shop mechanism. The allegations — no legal basis for training, insufficient transparency, no age verification — were never examined by any court: the investigation continues in Ireland. In May 2025, by contrast, a **€5 million** fine went to Luka Inc. for Replika, on similar grounds.
-
-Two things follow, both useful.
-
-First: the question is open, not settled in anyone's favour. Second, and more relevant to you: **those decisions concern providers**. Anyone using those services with their own clients' data answers for themselves, before their own national authority, with no one-stop-shop to shelter behind.
+Two indications follow. First: the question is still open. Second: **those decisions concern providers**. Anyone using those services with their own clients' data answers for themselves, before their own national authority, with no one-stop-shop to shelter behind.
 
 The third layer, for Italian professionals, is **Law no. 132 of 23 September 2025**, in force since 10 October 2025. Article 13 sets out two things:
 
@@ -93,25 +81,21 @@ The third layer, for Italian professionals, is **Law no. 132 of 23 September 202
 
 The law prescribes no particular form. A written notice, for example in the engagement letter, makes it possible to show that it was given. It is also useful to state the type of tool and whether it processes the data locally or at an outside provider. For lawyers, the Italian National Bar Council has prepared a [model notice](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), in Italian.
 
-On top of all this, for members of a professional body, come client confidentiality and ethical rules. Those have no turnover threshold: they have disciplinary proceedings.
+On top of all this, for members of a professional body, come client confidentiality and ethical rules. Breaching them may lead to disciplinary proceedings.
 
-**Three regimes stacking up.** None of them accepts "I didn't know the data was leaving" as a defence.
+**The three sets of rules apply together**, and not knowing that the data was leaving the firm does not exclude liability.
 
-## What actually happens inside firms
+## How the problem arises in firms
 
-It is almost never a deliberate decision. It is a habit that forms over three months.
+The use of AI assistants often begins without a decision. An associate pastes in a draft to have the wording reviewed and, given the result, next time pastes in the complete contract, with names, addresses and amounts. Without a written rule, they do not know what is allowed.
 
-An associate is in a hurry. They paste a draft into the chatbot to tidy up the wording. It works, it saves forty minutes, and next time they paste the whole contract — names, addresses, amounts. Nobody told them in writing not to. Nobody explained it.
-
-Six months later the firm no longer knows which documents left, when, to which provider, under which account — often a personal one.
-
-That is the fragile point: not the fine itself, but the **inability to reconstruct what happened**. When an access request, a complaint or an inspection arrives, the question is always the same: show us what you did and why it was lawful. A firm that cannot answer has already lost, before anyone discusses amounts.
+After a few months the firm can no longer say which documents left, when, to which provider and under which account, often a personal one. The main difficulty is therefore the **inability to reconstruct what happened**. When an access request, a complaint or an inspection arrives, the question is always the same: show us what you did and why it was lawful. Without a documented record, the firm cannot demonstrate it.
 
 ## What you can share — and what you cannot
 
 There is one practical rule: **before hitting send, ask whether that text allows anyone to identify a person.**
 
-Must not leave unshielded:
+Must not leave without masking:
 
 - names, tax codes, addresses, contact details of individuals;
 - health, criminal, biometric, trade-union data, or data on minors;
@@ -130,35 +114,31 @@ Safe to share:
 - aggregated data that cannot be traced back to an individual;
 - already public information: filed accounts, company records, registered deeds.
 
-Watch out for a common trap: **removing the name is not enough**. "The minority shareholder of the Serravalle transport cooperative who challenged the March resolution" identifies a person just as effectively as a tax code. True anonymisation is irreversible and requires removing every element that could lead back to the person. Replacing the data with placeholders and keeping the key is **pseudonymisation** instead: it reduces the risk, but for whoever holds the key the data remains personal.
+**Removing the name is not enough.** "The minority shareholder of the Serravalle transport cooperative who challenged the March resolution" identifies a person just as effectively as a tax code. True anonymisation is irreversible and requires removing every element that could lead back to the person. Replacing the data with placeholders and keeping the key is **pseudonymisation** instead: it reduces the risk, but for whoever holds the key the data remains personal.
 
 ## Seven things to do, in order
 
-1. **Take stock of what is already in use.** Do not ask "do we use AI?". Ask each person which tools they open, under which account, and for which documents. The answers are almost always surprising.
-2. **Write a one-page policy.** Permitted tools, forbidden data, who authorises exceptions. One page that gets read beats twenty that get filed.
-3. **Support your people's AI literacy.** This is not best practice: it is Article 4 of the AI Act, applicable since February 2025 and rewritten by the Omnibus. In the version now in force it requires providers and deployers to *take measures to support* the AI literacy of anyone operating the systems on their behalf, calibrated to skills, context of use and the people involved. It no longer requires guaranteeing a specific level — but it remains an obligation, and what you do not document, you cannot demonstrate.
+1. **Take stock of what is already in use.** Do not ask "do we use AI?". Ask each person which tools they open, under which account, and for which documents. Tools and accounts the firm did not know about often emerge.
+2. **Write a one-page policy.** Permitted tools, forbidden data, who authorises exceptions. A short text is more likely to be read and applied.
+3. **Support your people's AI literacy.** This is required by Article 4 of the AI Act, applicable since February 2025 and rewritten by the Omnibus. In the version now in force it requires providers and deployers to *take measures to support* the AI literacy of anyone operating the systems on their behalf, calibrated to skills, context of use and the people involved. It no longer requires guaranteeing a specific level — but it remains an obligation, and what you do not document, you cannot demonstrate.
 4. **Update the client notice.** Article 13 of Law 132/2025: clear, simple, exhaustive. A written notice, before the engagement, makes it possible to show that it was given.
 5. **Fix the contracts upstream.** Processor appointment, safeguards for non-EU transfers, confirmation that the provider does not use your inputs to train its models.
-6. **Update your records and assessments.** The record of processing activities must include AI use. Where processing is risky, you need a DPIA.
-7. **Keep a trail.** Who used what, on which data, with what outcome. Compliance is not a state: it is evidence you must be able to produce.
-
-None of these seven requires a meaningful budget. It requires a decision.
+6. **Update your records and assessments.** The record of processing activities must include AI use. Where processing is risky, you need a data protection impact assessment (DPIA).
+7. **Keep a trail.** Who used what, on which data, with what outcome. Compliance has to be demonstrated, and that takes documents.
 
 ## The technical problem behind the legal one
 
-So much for the law. But there is a technical reason these obligations are so hard to meet, and it should be said plainly.
+These obligations are also hard to meet for a technical reason.
 
-The most capable AI tools are cloud services. To use them, the text has to leave your computer. From that moment, compliance depends on contracts, notices and clauses — that is, on paper describing a behaviour, rather than a mechanism preventing it.
+The most capable AI tools are cloud services. To use them, the text has to leave your computer. From that moment, compliance depends on contracts, notices and clauses, which describe the provider's behaviour without technically preventing misuse.
 
-The choice the market has offered so far was binary: **powerful models with your data outside**, or **your data safe with less capable models**. Most professionals chose power and stopped asking the question.
+This is why it helps to act **before** the data is sent, on the computer of the person working: using a local model when the data must stay on site, or replacing personal data before it reaches a cloud service.
 
-That is not a moral failing. It is that nobody put the shield in the right place — **before** the data leaves, not afterwards, in a contract.
+## How Podz.AI protects data before it is sent
 
-## Podz.AI: the cloud, without your client's data
+To meet this need we developed **Podz.AI**, the AI workstation built on our DigiSense® framework.
 
-That is exactly the problem we set out to solve with **Podz.AI**, the personal AI workstation built on our DigiSense® framework.
-
-Podz is a single application you install on your computer — Windows, macOS, Linux. Conversations and documents stay there, in a folder you own, with an encrypted database. The cloud is not the default behaviour: it is a choice, every time.
+Podz.AI is a single application you install on your computer — Windows, macOS, Linux. Conversations and documents stay there, in a folder you own, with an encrypted database. The cloud is used only when it is chosen.
 
 You work with a local, private engine that runs even offline. When you need more capability, you switch on the **Cloud engine** with frontier models like **Claude** or **GPT**, using your own key: G&G does not resell the service and does not sit between you and the provider.
 
@@ -170,29 +150,23 @@ With a cloud engine, **data protection** steps in. Before the text leaves your c
 
 In the answer you read, the real data is restored automatically. Recognition, like any automatic procedure, may miss a name or an address. For data that carries a check code, such as the Italian tax code and the IBAN, an additional check blocks the request if one escapes the masking. For the most confidential documents the local engine is the right choice.
 
-Around this sit specialists you install with one click, like apps: **Legal Assistant** (reads contracts, flags risky clauses, masks personal data), **Web Researcher** (answers while always citing its sources, also available fully local), **CV Screening** (masks identifying data before the CVs are read).
+Around this sit specialists you install like apps: **Legal Assistant** (reads contracts, flags risky clauses, masks personal data), **Web Researcher** (answers while always citing its sources, also available fully local), **Office Assistant** (works on office documents).
 
-Recruitment calls for a warning. AI systems used to filter or evaluate applications fall among the **high-risk** systems of Annex III of the AI Act: the obligations apply from 2 December 2027 and include human oversight and information to candidates. Masking the data does not take the system out of this category, and evaluating the candidates is a person's task.
+Anyone considering AI for recruitment has a further obligation to take into account. AI systems used to filter or evaluate applications fall among the **high-risk** systems of Annex III of the AI Act: the obligations apply from 2 December 2027 and include human oversight and information to candidates. Masking the data does not take the system out of this category, and evaluating the candidates is a person's task.
 
-You only ever talk to Podz. It brings in the right specialist and shows you, in the chat, who worked and what was protected.
+You write to Podz.AI, which chooses the right specialist and shows in the chat who worked and what was protected.
 
-**One clarification we insist on, because it is the same one we put on the product site.** Masking is a security measure, not a legal guarantee. No software makes you automatically compliant with the AI Act, the GDPR or Law 132/2025: the compliance assessment remains yours, and it has to be done.
+**The compliance assessment stays with whoever uses the tool.** Masking is a security measure, not a legal guarantee. No software makes you automatically compliant with the AI Act, the GDPR or Law 132/2025: the compliance assessment remains yours, and it has to be done.
 
-What changes is the substance. If personal data stays on the computer, there is no transfer to an outside provider, and the assessment covers internal processing only.
+If personal data stays on the computer, there is no transfer to an outside provider, and the assessment covers internal processing only.
 
-Documents are not used to train any model. They sit in a folder you own: copy it and you have a backup, move it and you take everything with you. Podz is built in Europe. The trial is 30 days, full features, from first launch.
+Documents are not used to train any model. They sit in a folder you own: copy it and you have a backup, move it and you take everything with you. Podz.AI is built in Europe. The trial is 30 days, full features, from first launch.
 
-## A closing thought
+## Conclusion
 
-The question I hear most often is: *can we use AI with client data?*
+Artificial intelligence can be used with client data, on condition that you know **where the data ends up** and can demonstrate it.
 
-It is the wrong question. The right one is: **where does the data end up when we do?**
-
-If the answer is "I don't know", the problem is not the AI Act. The AI Act merely put a price on something that was already risky.
-
-The high-risk deadlines have moved to 2027 and 2028. There is time to get organised. But it is time to act, not to wait — because the AI literacy obligations, the transparency obligations, the rules on processing and the duty to inform the client are all already in force today.
-
-People who work with confidential data do not need less artificial intelligence. They need artificial intelligence that does not expose them.
+The high-risk deadlines have moved to 2027 and 2028, but the AI literacy obligations, the transparency obligations, the rules on processing and the duty to inform the client are already in force. It therefore makes sense to begin with an inventory of the tools in use.
 
 ## Sources
 

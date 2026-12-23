@@ -117,7 +117,7 @@ No. The method applies to the documents any management system produces: exports,
 
 ### May I upload real invoices?
 
-Only within the rules of the foundation course. The session uses practice documents.
+No. Claude Pro and ChatGPT Plus are personal plans, and the course uses practice documents only. Clients' invoices call for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/).
 
 ### How do I enrol?
 

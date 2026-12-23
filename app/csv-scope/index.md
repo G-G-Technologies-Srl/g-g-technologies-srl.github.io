@@ -115,13 +115,13 @@ Le preferenze restano, il file no: viene letto ogni volta da dove si trova. Per 
 
 Da sola, e lo segnala. Accanto al nome dell'app c'è la sua versione. Quando ne è pronta una nuova, la scritta mostra tutt'e due — quella installata e quella in arrivo — con un punto verde: toccandola, l'app si ricarica aggiornata e i vostri dati restano dove sono. Altrimenti la versione nuova entra comunque alla prossima apertura. Se l'app è stata installata prima che esistesse questo avviso, la prima volta va fatto a mano: si chiudono tutte le finestre dell'app e la si riapre; se accanto al nome la versione non compare ancora, si ricarica la pagina con Ctrl+F5, o ⌘⇧R su Mac. Da lì in poi provvede l'app.
 
-### E per toglierla?
+### Come si rimuove l'app?
 
 La rimozione la fa il sistema, non l'app: nessun sito può disinstallarsi da solo, ed è una buona regola. Dentro l'app installata, accanto al nome, c'è «Installata»: toccandolo, l'app indica dov'è il comando sul vostro sistema. Un punto da sapere: con Chrome, Edge e Android togliere l'app lascia i dati dove sono, e cancellare i dati lascia l'app dov'è; con Safari, su Mac, iPhone e iPad, l'app installata tiene dati propri, e rimuoverla può cancellarli. Se i dati non servono più, conviene esportare prima l'archivio.
 
 ## Vi serve la stessa cosa, su misura?
 
-Se avete un flusso di misure da leggere o da elaborare e questa app non basta, descriveteci il caso. Risponde una persona del team, non un messaggio automatico.
+Se avete un flusso di misure da leggere o da elaborare e questa app non basta, descriveteci il caso. Vi risponde una persona del team.
 
 - [Scriveteci](mailto:info@ggtechnologies.sm?subject=CSV%20Scope%20%E2%80%94%20strumenti%20su%20misura%20per%20i%20dati)
 - [Chiamateci](tel:+3780549900824)

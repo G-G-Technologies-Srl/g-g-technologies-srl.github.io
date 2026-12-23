@@ -5,24 +5,23 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-08-11
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/en/insights/durability-by-design/
 translation: https://ggtechnologies.sm/insights/durabilita-per-progetto/index.md
 tags: [wearable, robotica]
 ---
 
-# Hardware longevity is no longer a promise. It is a requirement with a date.
+# European requirements on the longevity of electronic devices.
 
-Three European rules converge on the same point, with numeric thresholds and deadlines. Then seven decisions to take at design time, not after.
+Ecodesign, the right to repair and batteries: what the rules ask for, with thresholds and deadlines, and seven decisions to take at design time.
 
 *For people designing electronic devices, or placing them on the EU market.*
 
-31 July 2026 has just passed, and for anyone designing hardware it changed one thing: how long a device lasts is no longer an ethical choice made by the manufacturer. It is a requirement with a date on it.
+In the European Union the longevity of an electronic device is now a design requirement, with numeric thresholds, deadlines and a repairability score on the label. The deadline for transposing the right to repair directive also passed on 31 July 2026.
 
-Until yesterday, "how long it lasts" was a commercial promise. It went in the brochure, it was implied by the price, and nobody checked it. From now on it is a design parameter, with numeric thresholds, deadlines and a score printed on the label.
+This article describes the rules on ecodesign, repair and batteries, and sets out the decisions hardware designers have to take before defining the product's architecture.
 
-It is worth setting out in order, because three separate rules are converging on this point, and each arrives from a different direction.
-
-## The numbers that are not in dispute
+## The figures on electronic waste
 
 The *Global E-Waste Monitor 2024* — the fourth edition, published by UNITAR and ITU on 20 March 2024 — measures how much electronic waste the world produces and how much of it comes back.
 
@@ -30,13 +29,11 @@ In 2022 the planet generated **62 million tonnes** of waste electrical and elect
 
 There is an economic figure too: roughly **US$62 billion** of recoverable raw materials is unaccounted for.
 
-These numbers get quoted often, usually to conclude that we should recycle more. That is the wrong conclusion, or rather the one that arrives too late. Recycling acts at end of life, when the product has already been designed, sold and thrown away. The lever that matters is at the start: how long that device stays useful.
+These numbers get quoted often, usually to conclude that we should recycle more. Recycling, however, acts only at end of life. The most recent European rules act earlier, on how long the device lasts, and settle it at design time.
 
-That is precisely where the European legislator stopped making recommendations and started writing requirements.
+## The rules and the dates they apply from
 
-## Three regimes, three dates
-
-It is not one rule, and that is what makes the subject slippery. Three separate acts converge on the same object, with obligations falling on different parties.
+There is more than one rule, and their obligations fall on different parties.
 
 | Rule | Applies from | What it requires |
 |---|---|---|
@@ -49,7 +46,7 @@ The first two are regulations: they apply directly and identically across the Un
 
 ## What ecodesign asks for, in practice
 
-Regulation 2023/1670 covers mobile phones, cordless phones and slate tablets. But the requirements it sets are the best available description of what the Union means by "a device designed to last", and they are worth reading even if your product falls outside those categories: this is the direction of travel, not the exception.
+Regulation 2023/1670 covers mobile phones, cordless phones and slate tablets. But the requirements it sets are the best available description of what the Union means by "a device designed to last", and they are worth reading even if your product falls outside those categories, because they show the direction of European legislation.
 
 The points that change the design:
 
@@ -59,11 +56,11 @@ The points that change the design:
 - **Professional repairers must have fair access** to the software and firmware a repair needs.
 - The device must resist drops, scratches, dust and water to defined thresholds.
 
-And then there is the part everyone sees: the energy label carries a **repairability score from A to E**, with A marking the most repairable product. It goes into the public EPREL database, so it is comparable.
+The energy label carries a **repairability score from A to E**, with A marking the most repairable product. It goes into the public EPREL database, so it is comparable.
 
-A public, comparable score is a different animal from a legal obligation. An obligation you either meet or you do not; a score puts you next to your competitors on a shelf, and the letter you get depends on decisions taken at design time, years earlier.
+The score therefore makes it possible to compare the product with those of competitors, and it depends on decisions taken at design time.
 
-## The constraint people underestimate is the software
+## Software updates for five years
 
 Of all the requirements, the one that weighs most on how you work is the least conspicuous: five years of updates after the last unit is sold.
 
@@ -73,21 +70,21 @@ It is a maintenance commitment, not a feature to be delivered. And it has an arc
 
 From which comes a design rule worth writing down before you start: **the device's essential function has to work without a network.** The cloud may add to it; it cannot be the premise. It is the same principle that leads us to run models on board or on site rather than on somebody else's servers — and it holds for longevity as much as for confidentiality.
 
-## The battery decides how long the product lives
+## A battery the user can replace
 
 18 February 2027 is the nearest of the dates still open, and it is the one that bears most directly on the mechanical design.
 
-Under Regulation (EU) 2023/1542, portable batteries must be **easily removable and replaceable by the end user**, without special tools, solvents, heat or professional skills. Anyone designing a glued enclosure has a little over a year to change approach.
+Under Regulation (EU) 2023/1542, portable batteries must be **easily removable and replaceable by the end user**, without special tools, solvents, heat or professional skills. The deadline also concerns products already being designed: a glued enclosure has to be revised before that date.
 
-This is not only a compliance question. In most portable devices the battery is the first component to run out: long before the processor, the display or the sensors. A product whose battery cannot be changed has a useful life equal to that of its cell, whatever the rest of the datasheet says.
+The choice also affects how long the product lasts. In most portable devices the battery is the first component to run out: long before the processor, the display or the sensors. A product whose battery cannot be changed has a useful life equal to that of its cell, whatever the rest of the datasheet says.
 
 In wearable medical devices this tangles with other constraints — water resistance, sterilisation, size — that pull the other way. It is a genuine engineering trade-off, and it has no off-the-shelf answer: it has to be settled up front, knowing what is being traded for what.
 
 ## What the directive does not cover
 
-Honesty is needed here, because more enthusiasm circulates around the right to repair than the text warrants.
+The right to repair directive has a narrower scope than is often reported.
 
-The guarantee extension — **twelve additional months** when you choose repair rather than replacement — applies to consumer goods generally. That part is broad.
+The guarantee extension — **twelve additional months** when you choose repair rather than replacement — applies to consumer goods generally.
 
 The manufacturer's duty to repair within reasonable time and cost, on the other hand, **applies only to products already covered by European repairability requirements**, listed in Annex II to the directive. Today these include, among others, washing machines and washer-dryers, dishwashers, refrigerators, electronic displays, servers and data storage products, mobile and cordless phones, tablets, tumble dryers. Batteries for e-bikes and e-scooters join from 18 February 2027.
 
@@ -97,15 +94,15 @@ Three limits worth knowing before you build a strategy on top:
 2. **Transposition is uneven.** As of 30 July 2026 only a minority of Member States had notified the Commission that transposition was complete. Anyone selling across several countries will face different obligations in each, for a while.
 3. **The supporting machinery comes later.** The European repair platform is due to have its common interface by 31 July 2027 and to be fully operational from 1 January 2028. National incentive measures must be notified by 31 July 2029.
 
-## San Marino, and why it changes nothing
+## The rules for anyone designing from San Marino
 
-We design from the Republic of San Marino, which is not a Member State of the Union. We get asked often whether that changes anything. It does not, and the reason is straightforward.
+We design from the Republic of San Marino, which is not a Member State of the Union. The obligations for products destined for the European market remain the same.
 
-European product law applies according to **where the product is placed on the market**, not where it was drawn. A device destined for a customer in Italy, Germany or France has to meet those requirements regardless of where the people who designed it sit. Reasoning the other way round is a mistake you pay for at the end, when the product is finished and changing the enclosure costs as much as starting again.
+European product law applies according to **where the product is placed on the market**, not where it was drawn. A device destined for a customer in Italy, Germany or France has to meet those requirements regardless of where the people who designed it sit.
 
 ## Seven decisions to take at design time
 
-These are not boxes to tick downstream. They are choices that, taken late, cost a redesign.
+Taken once the design is finished, these decisions mean revising the product.
 
 1. **Decide the product's useful life before the architecture**, and write it down. Battery, spare parts, updates and maintenance cost all follow from that number.
 2. **Make the battery replaceable**, or accept knowingly that the product's life is the cell's life. If the constraint is real — sealing, size, sterilisation — record it alongside what it costs you.
@@ -117,11 +114,11 @@ These are not boxes to tick downstream. They are choices that, taken late, cost 
 
 ## What this means for how we work
 
-We have no shortcut to sell on this. Compliance with these rules is not a form to fill in: it is the result of decisions taken in the first weeks of a project, while it still feels as though there is time for everything.
+Compliance with these rules depends on decisions taken in the first weeks of a project, which is why we address them at the start.
 
-What we can say is how we approach it. DigiSense®, the framework we build our sensor, AI and robotics implementations on, keeps data acquisition, processing and machine control separate. It was not born for durability — it was born because three distinct layers can be updated independently. But the effect is the same: a module that changes does not drag the others with it, and a product that has to stay current for eight years gains from that.
+DigiSense®, the framework we build our sensor, AI and robotics implementations on, keeps data acquisition, processing and machine control separate. The three layers are updated independently: a module can be replaced without changing the others, which makes it easier to maintain a product that has to stay current for years.
 
-If you are designing a device, or you have one on the catalogue that will fall under these rules, the useful conversation happens early and on paper: what useful life you are promising, and what in the current design contradicts it.
+If you are designing a device, or you have one on the catalogue that will fall under these rules, we can examine together the intended useful life and the parts of the design that need adapting.
 
 ## Sources
 

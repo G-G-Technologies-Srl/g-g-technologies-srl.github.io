@@ -22,11 +22,11 @@ It installs as an application and, on Chrome or Edge on a computer, keeps a copy
 
 *The starting point*
 
-## A self-assessment measures how you describe the company.
+## How the self-assessment questions are built.
 
-There is no shortage of self-assessment questionnaires, and nearly all of them hand back a level. The difficulty is well known to the people who write them: the company answering is the company being assessed, so the number depends on how it chooses to describe itself. A questionnaire that pretends otherwise promises a measurement and delivers an impression.
+There is no shortage of self-assessment questionnaires, and nearly all of them hand back a level. The difficulty is well known to the people who write them: the company answering is the company being assessed, so the number depends on how it chooses to describe itself. The result should therefore be read as a self-assessment, not as a measurement.
 
-Survey Scope says so in the first line of the report, and then works to make it matter less. Every question asks for something that happened rather than something that persists: not «do you have a procedure», but «the last time something went wrong, who noticed first». An event either happened or it did not, and the person answering can tell which while they answer.
+Survey Scope states this in the first line of the report, and reduces the effect through the way it asks the questions. Every question asks for something that happened rather than something that persists: not «do you have a procedure», but «the last time something went wrong, who noticed first». An event either happened or it did not, and the person answering can tell which while they answer.
 
 You can read every question: they are JSON files inside the app, one folder per questionnaire, under Apache-2.0. The ones about AI went through three rewrites and three measurements. The same idea underneath our work on [artificial intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/) — whoever decides has to be able to check what they are deciding on.
 
@@ -75,7 +75,7 @@ Two of ours — AI maturity and NIS2 — plus the ones you load yourself. You pi
 
 #### Compliance
 
-One list per questionnaire, each row with the date the obligation applies from and a link to the source. Verified in August 2026; once the verification expires, the app says so.
+One list per questionnaire, each row with the date the obligation applies from and a link to the source. Verified on 23 December 2026; once the verification expires, the app says so.
 
 #### Export
 
@@ -109,7 +109,7 @@ PolyForm Shield 1.0.0 for the code: a competing product needs a commercial licen
 
 It is a self-assessment. It is not a certification, it is not legal advice, and it does not replace your advisers.
 
-**Version** 1.34.1 · **Updated** 1 December 2026 · **Licence** PolyForm-Shield-1.0.0 · [Source code](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/survey-scope)
+**Version** 1.34.2 · **Updated** 23 December 2026 · **Licence** PolyForm-Shield-1.0.0 · [Source code](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/survey-scope)
 
 *FAQ*
 
@@ -151,7 +151,7 @@ Because «do you have a procedure» gets a yes even when the procedure is a file
 
 On its own, and it tells you. Next to the app's name is its version. When a new one is ready the line shows both — the one you have and the one coming — with a green dot: tap it, the app reloads updated and your data stays where it is. If you do not tap it, the new version comes in at the next opening anyway. If you installed the app before this notice existed, the first time is by hand: close every window of the app and open it again; if the version still does not show next to the name, reload the page with Ctrl+F5, or ⌘⇧R on a Mac. From then on the app takes care of it.
 
-### And to remove it?
+### How is the app removed?
 
 Removing it is the system's job, not the app's: no website can uninstall itself, and that is a good rule. Inside the installed app, next to its name, there is «Installed»: tap it and it tells you where the command is on your system. One point worth knowing: with Chrome, Edge and Android removing the app leaves the data where it is, and deleting the data leaves the app where it is; with Safari, on Mac, iPhone and iPad, the installed app keeps data of its own, and removing it may delete them. If you no longer need the data, export the archive first.
 

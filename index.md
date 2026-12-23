@@ -40,7 +40,7 @@ Strumenti e metodo per usare l'AI sui dati personali nel rispetto del GDPR e del
 
 ### IA sovrana ed europea
 
-Il motore AI si sceglie compito per compito: locale, di un fornitore europeo o extra-UE con i dati mascherati, Claude e ChatGPT compresi.
+Il motore AI si sceglie compito per compito: locale, di un fornitore europeo o extra-UE con i dati mascherati, compresi Claude e i modelli GPT.
 
 - Modelli eseguiti in sede
 - Fornitori con sede nell'UE
@@ -82,7 +82,7 @@ DigiSense® è il framework registrato che sta sotto ogni implementazione con AI
 
 ### Il vostro processo
 
-Prima capiamo come lavorate, poi scegliamo la tecnologia. A volte la risposta è un robot, a volte una riga di codice, a volte è non fare niente.
+Analizziamo come lavorate e poi scegliamo la tecnologia: un robot, un'applicazione, una modifica ai sistemi che avete già. Se un intervento non è necessario, ve lo diciamo.
 
 04
 
@@ -121,7 +121,7 @@ Conversazioni e documenti restano sulla vostra macchina, in un database cifrato.
 
 Verso il cloud, i dati personali vengono sostituiti con segnaposto prima dell'invio.
 
-#### Specialisti con un clic
+#### Specialisti da installare
 
 Assistente Legale, Ricercatore Web, Assistente Office: competenze pronte, come le app.
 
@@ -133,7 +133,7 @@ Assistente Legale, Ricercatore Web, Assistente Office: competenze pronte, come l
 
 Su base **Reachy Mini**, con la voce e un modello eseguito a bordo: il robot vede e sente, ma quello che riconosce resta in casa. Telecamera, microfono, temperatura e umidità, con i flussi che restano nella macchina.
 
-Ci lavoriamo perché è il banco di prova più severo che **DigiSense®** possa avere: sensori, modello e voce sulla stessa macchina, dentro una casa vera. Il prototipo funziona — modello linguistico a bordo, microfono, telecamera, temperatura — e la pagina del progetto descrive cosa fa oggi, cosa stiamo aggiungendo e con chi vorremmo provarlo.
+Il progetto mette alla prova **DigiSense®** in un ambiente domestico, con sensori, modello e voce sulla stessa macchina. Il prototipo funziona — modello linguistico a bordo, microfono, telecamera, temperatura — e la pagina del progetto descrive cosa fa oggi, cosa stiamo aggiungendo e con chi vorremmo provarlo.
 
 [Il progetto nel dettaglio →](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/)
 
@@ -143,11 +143,11 @@ Ci lavoriamo perché è il banco di prova più severo che **DigiSense®** possa 
 
 *Chi siamo*
 
-## Un team che tiene insieme elettronica, robotica e AI.
+## Competenze di elettronica, robotica e intelligenza artificiale.
 
 **G&G Technologies Srl** progetta e realizza tecnologia dalla Repubblica di San Marino. Alla guida c'è **Gian Angelo Geminiani**, che fa questo mestiere dal 1997. Attorno, una rete di collaboratori e partner tecnologici in più paesi: architetti software, progettisti elettronici, sistemisti, scelti in base al progetto. È il modo in cui una struttura piccola tiene insieme elettronica, robotica e AI: una competenza per volta, scelta sul progetto.
 
-Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — quasi tutto prima che l'insegna esistesse, e dall'interno delle aziende, non come fornitori. Tutto poggia sul nostro framework **DigiSense®**, ed è su quello che abbiamo costruito **Podz.AI**, la postazione di lavoro con intelligenza artificiale per chi tratta dati riservati.
+Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — in gran parte prima del 2022, anno di fondazione della società, lavorando all'interno delle aziende. Tutto poggia sul nostro framework **DigiSense®**, ed è su quello che abbiamo costruito **Podz.AI**, la postazione di lavoro con intelligenza artificiale per chi tratta dati riservati.
 
 Il lavoro sui wearable è entrato in due [studi con revisione paritaria](https://ggtechnologies.sm/servizi/wearable-medicale/) su «Sensors». Quello del 2024, firmato con il CNR e quattro università, ha seguito novecento operatori dell'emergenza per dodici mesi.
 
@@ -197,7 +197,7 @@ Responsabile dei sistemi informativi in Silcea Group, con l'incarico di mettere 
 
 ### Diciotto anni in Gruppo Fontanot
 
-Dal 2002 project manager e architetto software in Albini & Fontanot Informatica, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
+Dal 2002 project manager e architetto software in Albini & Fontanot Informatica, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, sistemi di machine learning in produzione dai primi anni Duemila. Il primo sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
 
 2007 – 2008
 

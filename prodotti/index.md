@@ -117,6 +117,6 @@ Gratuita · Nel browser · Codice pubblico
 
 - [Scheda di Plan Scope](https://ggtechnologies.sm/app/plan-scope/)
 
-Le app si possono installare come le altre applicazioni del computer e, dopo il primo caricamento, funzionano anche senza connessione. La pagina delle app le elenca tutte, compresi i giochi.
+Le app si possono installare come le altre applicazioni del computer e, dopo il primo caricamento, funzionano anche senza connessione. La pagina delle app le elenca tutte.
 
 [Tutte le app gratuite →](https://ggtechnologies.sm/app/) [Come si installano le app →](https://ggtechnologies.sm/app/installare/)

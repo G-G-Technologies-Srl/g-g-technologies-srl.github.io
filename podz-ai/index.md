@@ -1,5 +1,5 @@
 ---
-title: "Podz.AI: l'AI che resta sul vostro computer — G&G Technologies"
+title: "Podz.AI: agenti AI per i vostri documenti — G&G Technologies"
 description: "Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio."
 publisher: "G&G Technologies"
 lang: it
@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/podz-ai/
 translation: https://ggtechnologies.sm/en/podz-ai/index.md
 ---
 
-# Podz.AI — l'AI che resta sul vostro computer.
+# Podz.AI, agenti AI per lavorare sui vostri documenti.
 
 *Podz.AI*
 
@@ -76,7 +76,7 @@ Il motore AI, in gergo il modello, può essere locale, di un fornitore europeo o
 - Fornitori europei con interfaccia compatibile con OpenAI
 - Claude e modelli GPT con la vostra chiave API
 
-### Specialisti con un clic
+### Specialisti da installare
 
 Competenze verticali che si installano come le app: Assistente Legale, Ricercatore Web, Assistente Office.
 
@@ -146,9 +146,9 @@ Sì: oltre al prodotto progettiamo su misura. Se serve uno specialista costruito
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 

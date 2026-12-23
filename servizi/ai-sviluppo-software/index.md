@@ -47,7 +47,7 @@ Software progettato e sviluppato interamente in Europa.
 
 *La prova · quello che si può leggere*
 
-### Il metodo è pubblico, e anche il codice.
+### Il codice e il metodo che potete consultare.
 
 Le applicazioni che pubblichiamo gratuitamente su questo sito hanno il codice pubblico, con i test che le accompagnano: si leggono, si scaricano e si provano senza chiedere niente a nessuno. [Il catalogo delle app](https://ggtechnologies.sm/app/).
 
@@ -57,7 +57,7 @@ Sono due cose che si controllano prima di firmare un contratto: il codice che sc
 
 *Cosa mettiamo in piedi*
 
-## Quattro passaggi per portare un agente dentro un processo di sviluppo.
+## Come si inserisce un agente nel processo di sviluppo.
 
 Il corso di quattro ore su Claude Code sta nel [catalogo della formazione](https://ggtechnologies.sm/formazione/); se il codice non può uscire, la scelta è l'[AI on-premise](https://ggtechnologies.sm/servizi/ai-on-premise/).
 
@@ -149,11 +149,11 @@ Sì, ed è uno degli usi in cui rende di più: leggere un codice che nessuno gua
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 
-### [Pianificare un progetto che non slitta](https://ggtechnologies.sm/insights/pianificazione-progetti/)
+### [Stime e pianificazione dei progetti](https://ggtechnologies.sm/insights/pianificazione-progetti/)
 
 Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
 
@@ -177,7 +177,7 @@ La scelta fra installazione locale, ibrida o in cloud si fa partendo dai vostri 
 
 ## Volete provare un agente sul vostro codice?
 
-Raccontateci come lavora il team oggi e dove si perde tempo. Si parte da un compito reale, non da una dimostrazione.
+Descriveteci come lavora oggi il team e dove si perde tempo. Si comincia da un compito reale.
 
 - [Scriveteci](mailto:info@ggtechnologies.sm?subject=AI%20nello%20sviluppo%20software)
 - [Chiamateci](tel:+3780549900824)

@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il corso*
 
-## Dove vanno i dati, e a quale legge rispondono.
+## Il luogo del trattamento dei dati e la legge applicabile.
 
 La scelta di un modello non riguarda solo la qualità delle risposte. Conta l'ordinamento a cui rispondono i dati, la licenza e la possibilità di eseguire il modello all'interno dell'azienda.
 

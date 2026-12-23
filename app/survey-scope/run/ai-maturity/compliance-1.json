@@ -1,8 +1,8 @@
 {
   "edition": 1,
   "status": "draft",
-  "verified_on": "2026-11-10",
-  "valid_until": "2026-12-01",
+  "verified_on": "2026-12-23",
+  "valid_until": "2027-02-28",
   "warn_days": 30,
   "note": "Compliance checklist, edition 1, rewritten after the adversarial review of 2026-08-27 which found two rows outright false. Rules: no row ever states whether the reader is compliant — it names the obligation, the date it starts and the source, and leaves the verb to whoever can answer; every row carries applies_from; a row with a known future change carries changes_on, and valid_until must not outlive the earliest of them. Field names and keys are English like everywhere else; only text under it/en is content. Sources: for the AI Act, the article pages of the Commission service desk and of artificialintelligenceact.eu, which quote the enacted text; for the GDPR, the consolidated text on EUR-Lex with the article named in the label, because EUR-Lex has no stable per-article anchor.",
   "scope": {
@@ -44,14 +44,13 @@
       "id": "c001",
       "applies_from": "2025-02-02",
       "enforced_from": "2025-08-02",
-      "changes_on": "2026-12-02",
       "question": {
         "it": "Qualcuno ha verificato che nessuno dei vostri usi dell'AI rientri fra le pratiche vietate?",
         "en": "Has anybody checked that none of your uses of AI falls among the prohibited practices?"
       },
       "obligation": {
-        "it": "L'AI Act vieta alcuni usi in assoluto: fra questi dedurre le emozioni delle persone sul posto di lavoro, attribuire un punteggio sociale, e il riconoscimento biometrico per dedurre caratteristiche protette. Il divieto vale dal 2 febbraio 2025; le sanzioni nazionali e le autorità che le applicano sono operative dal 2 agosto 2025. Dal 2 dicembre 2026 si aggiungono due divieti su immagini intime non consensuali e materiale pedopornografico.",
-        "en": "The AI Act prohibits some uses outright: among them inferring people's emotions in the workplace, social scoring, and biometric recognition to infer protected characteristics. The prohibition applies from 2 February 2025; the national penalties and the authorities that apply them have been in place since 2 August 2025. From 2 December 2026 two further prohibitions are added, on non-consensual intimate images and child sexual abuse material."
+        "it": "L'AI Act vieta alcuni usi in assoluto: fra questi dedurre le emozioni delle persone sul posto di lavoro, attribuire un punteggio sociale, e il riconoscimento biometrico per dedurre caratteristiche protette. Il divieto vale dal 2 febbraio 2025; le sanzioni nazionali e le autorità che le applicano sono operative dal 2 agosto 2025. Dal 2 dicembre 2026 sono vietati anche i sistemi che generano immagini intime realistiche di una persona identificabile senza il suo consenso, o materiale pedopornografico.",
+        "en": "The AI Act prohibits some uses outright: among them inferring people's emotions in the workplace, social scoring, and biometric recognition to infer protected characteristics. The prohibition applies from 2 February 2025; the national penalties and the authorities that apply them have been in place since 2 August 2025. Since 2 December 2026 systems that generate realistic intimate images of an identifiable person without their consent, or child sexual abuse material, are prohibited as well."
       },
       "source": {
         "label": "AI Act, art. 5 e art. 99",
@@ -115,8 +114,8 @@
         "en": "Is the content you publish that was generated or altered with AI — images of people, video, text on matters of public interest — declared as such?"
       },
       "obligation": {
-        "it": "È un obbligo di chi usa il sistema, non del fornitore, e si applica dal 2 agosto 2026 senza periodo transitorio: i deepfake vanno dichiarati, e così i testi pubblicati per informare il pubblico su temi di interesse generale quando non c'è stata una revisione umana. La proroga al 2 dicembre 2026 di cui si parla altrove riguarda un'altra cosa — vedi la voce successiva — e non questa.",
-        "en": "This is an obligation of whoever uses the system, not of the provider, and it applies from 2 August 2026 with no transitional period: deepfakes must be declared, and so must text published to inform the public on matters of general interest where there has been no human review. The extension to 2 December 2026 mentioned elsewhere concerns something else — see the next row — and not this."
+        "it": "È un obbligo di chi usa il sistema, non del fornitore, e si applica dal 2 agosto 2026 senza periodo transitorio: i deepfake vanno dichiarati, e così i testi pubblicati per informare il pubblico su temi di interesse generale quando non c'è stata una revisione umana. Il periodo transitorio terminato il 2 dicembre 2026 riguardava un'altra cosa — vedi la voce successiva — e non questa.",
+        "en": "This is an obligation of whoever uses the system, not of the provider, and it applies from 2 August 2026 with no transitional period: deepfakes must be declared, and so must text published to inform the public on matters of general interest where there has been no human review. The transitional period that ended on 2 December 2026 concerned something else — see the next row — and not this."
       },
       "source": {
         "label": "AI Act, art. 50(4)",
@@ -130,14 +129,13 @@
     {
       "id": "c005",
       "applies_from": "2026-08-02",
-      "changes_on": "2026-12-02",
       "question": {
         "it": "Se costruite e distribuite voi uno strumento che genera testi, immagini o audio, le sue uscite sono marcate in modo che una macchina le riconosca?",
         "en": "If you build and distribute a tool that generates text, images or audio, are its outputs marked so that a machine can recognise them?"
       },
       "obligation": {
-        "it": "La marcatura leggibile da una macchina è obbligo di chi fornisce il sistema generativo. Per i sistemi già sul mercato prima del 2 agosto 2026 c'è tempo fino al 2 dicembre 2026. Se acquistate lo strumento da altri, l'obbligo è del fornitore: la domanda utile diventa se il vostro contratto ve lo garantisce.",
-        "en": "Machine-readable marking is an obligation of whoever provides the generative system. For systems already on the market before 2 August 2026 there is time until 2 December 2026. If you buy the tool from somebody else, the obligation is theirs: the useful question becomes whether your contract guarantees it to you."
+        "it": "La marcatura leggibile da una macchina è obbligo di chi fornisce il sistema generativo. Si applica dal 2 agosto 2026 e, dal 2 dicembre 2026, anche ai sistemi che erano già sul mercato prima di agosto: il periodo transitorio è terminato. Se acquistate lo strumento da altri, l'obbligo è del fornitore: la domanda utile diventa se il vostro contratto ve lo garantisce.",
+        "en": "Machine-readable marking is an obligation of whoever provides the generative system. It has applied since 2 August 2026 and, since 2 December 2026, also to systems that were already on the market before August: the transitional period is over. If you buy the tool from somebody else, the obligation is theirs: the useful question becomes whether your contract guarantees it to you."
       },
       "source": {
         "label": "AI Act, art. 50(2); proroga dal Reg. (UE) 2026/1744",
@@ -294,8 +292,8 @@
         "en": "Is there a written list of the AI tools you use, of who uses them and on what data?"
       },
       "obligation": {
-        "it": "Il registro dei trattamenti dell'art. 30 è un obbligo, e l'esenzione sotto i 250 dipendenti quasi mai si applica, perché vale solo per trattamenti occasionali e senza dati particolari. Un elenco degli strumenti AI in uso non coincide con quel registro, ma è la cosa da cui si parte: senza, non si può classificare il rischio, né dire a un cliente cosa tocca i suoi dati, né accorgersi di uno strumento entrato per conto suo. Una riforma concordata nel giugno 2026 alzerebbe la soglia dell'esenzione a 1.000 dipendenti: finché non è approvata ed entrata in vigore, vale il testo attuale.",
-        "en": "The record of processing activities under Article 30 is an obligation, and the exemption below 250 employees almost never applies, because it holds only for occasional processing without special categories of data. A list of the AI tools in use is not the same as that record, but it is where you start: without it you cannot classify the risk, nor tell a customer what touches their data, nor notice a tool that came in on its own. A reform agreed in June 2026 would raise the exemption threshold to 1,000 employees: until it is adopted and in force, the current text applies."
+        "it": "Il registro dei trattamenti dell'art. 30 è un obbligo, e l'esenzione sotto i 250 dipendenti quasi mai si applica, perché vale solo per trattamenti occasionali e senza dati particolari. Un elenco degli strumenti AI in uso non coincide con quel registro, ma è la cosa da cui si parte: senza, non si può classificare il rischio, né dire a un cliente cosa tocca i suoi dati, né accorgersi di uno strumento entrato per conto suo. Una riforma approvata in via definitiva l'11 dicembre 2026 porta la soglia a 1.000 dipendenti: sotto quel numero il registro resterà obbligatorio per i trattamenti a rischio elevato e per le attività principali che richiedono un responsabile della protezione dei dati. Si applica dal ventesimo giorno dopo la pubblicazione nella Gazzetta ufficiale dell'Unione europea; fino ad allora vale il testo attuale.",
+        "en": "The record of processing activities under Article 30 is an obligation, and the exemption below 250 employees almost never applies, because it holds only for occasional processing without special categories of data. A list of the AI tools in use is not the same as that record, but it is where you start: without it you cannot classify the risk, nor tell a customer what touches their data, nor notice a tool that came in on its own. A reform finally adopted on 11 December 2026 raises the threshold to 1,000 employees: below that number the record will remain compulsory for high-risk processing and for core activities that require a data protection officer. It applies from the twentieth day after publication in the Official Journal of the European Union; until then the current text applies."
       },
       "source": {
         "label": "GDPR, art. 30 (testo consolidato)",
@@ -328,8 +326,8 @@
     }
   ],
   "disclaimer": {
-    "it": "Questa non è una consulenza legale, e nessuna riga qui sopra dice se la vostra azienda sia in regola: dicono quale obbligo esiste, da quando, e dove leggerlo. Quello che compare accanto a ogni voce è la risposta che avete dato voi, non un giudizio nostro. Le norme sono state verificate il 10 novembre 2026; l'AI Act è in evoluzione e alcune date sono già cambiate una volta.",
-    "en": "This is not legal advice, and no row above says whether your company complies: they say which obligation exists, from when, and where to read it. What you see next to each row is the answer you gave, not a judgement of ours. The rules were verified on 10 November 2026; the AI Act is still moving, and some dates have already changed once."
+    "it": "Questa non è una consulenza legale, e nessuna riga qui sopra dice se la vostra azienda sia in regola: dicono quale obbligo esiste, da quando, e dove leggerlo. Quello che compare accanto a ogni voce è la risposta che avete dato voi, non un giudizio nostro. Le norme sono state verificate il 23 dicembre 2026; l'AI Act è in evoluzione e alcune date sono già cambiate una volta.",
+    "en": "This is not legal advice, and no row above says whether your company complies: they say which obligation exists, from when, and where to read it. What you see next to each row is the answer you gave, not a judgement of ours. The rules were verified on 23 December 2026; the AI Act is still moving, and some dates have already changed once."
   },
   "disclaimer_for_distributors": {
     "it": "Chi distribuisce questo strumento alle imprese che segue tenga presente che le voci qui dentro hanno una data di verifica e una di scadenza, e che dopo quella data il report lo dichiara. Non sono un parere legale né una certificazione, e la rilettura periodica resta a chi le distribuisce, insieme a chi lo assiste.",

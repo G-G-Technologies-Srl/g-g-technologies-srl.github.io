@@ -22,15 +22,15 @@ Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copi
 
 *Il punto di partenza*
 
-## Chi organizza un evento tiene tutto in quattro posti diversi.
+## Pagine, attività e scadenze di un progetto in un solo posto.
 
-Un foglio di calcolo per le scadenze, la posta per i fornitori, un documento per la scaletta, i foglietti per il resto. Ogni pezzo sta in un posto che va bene per quel pezzo, e non esiste un punto da cui si vede a che punto è il lavoro.
+Chi organizza un evento o una commessa usa spesso un foglio di calcolo per le scadenze, la posta per i fornitori e un documento per gli appunti. Con le informazioni divise fra più strumenti è difficile sapere a che punto è il lavoro.
 
-Plan Scope tiene le quattro cose insieme: le pagine scritte, le attività con le loro date, l'avanzamento e le scadenze della settimana. Dopo il caricamento della pagina l'app non fa più una richiesta di rete: è possibile verificarlo dagli strumenti per sviluppatori del browser.
+Plan Scope riunisce queste informazioni: le pagine scritte, le attività con le loro date, l'avanzamento e le scadenze della settimana. Dopo il caricamento della pagina l'app non fa più una richiesta di rete: è possibile verificarlo dagli strumenti per sviluppatori del browser.
 
-Il rovescio è dichiarato, e conviene saperlo prima: senza un server, i dati vivono nel browser di chi li scrive. Per questo l'esportazione è una funzione principale e non una voce di menu — un progetto esce in un file solo, che si rimette dentro identico.
+Questa scelta ha un limite: senza un server, i dati si trovano soltanto nel browser di chi li scrive. Per questo l'esportazione è una funzione principale e non una voce di menu — un progetto esce in un file solo, che si rimette dentro identico.
 
-Lavorare in due passa da una cartella, non da un account. Si sceglie una cartella dentro Dropbox, OneDrive o Google Drive: i progetti condivisi vengono scritti lì come file di testo, un file per pagina, e riletti quando un collega li cambia. È la cartella a viaggiare; l'app continua a non mandare niente a nessuno.
+Lavorare in due passa da una cartella, non da un account. Si sceglie una cartella dentro Dropbox, OneDrive o Google Drive: i progetti condivisi vengono scritti lì come file di testo, un file per pagina, e riletti quando un collega li cambia. La sincronizzazione la esegue il servizio che ospita la cartella; l'app non trasmette i dati.
 
 ![Il progetto in una schermata: cosa serve adesso, il piano, le prossime settimane, gli incontri, le decisioni e chi ci lavora.](https://ggtechnologies.sm/assets/shot-plan-scope-it.png)
 
@@ -141,7 +141,7 @@ PolyForm Shield 1.0.0. Il codice è pubblico: si legge, si modifica e si usa anc
 
 #### Stato
 
-In uso e aggiornata: il numero di versione qui sotto è quello vero, e si gira a ogni modifica. Dentro l'app c'è una Guida, come progetto da leggere nell'editor stesso, con la prova da fare in due prima di fidarsi.
+In uso e aggiornata: il numero di versione qui sotto è quello corrente e cambia a ogni modifica. Dentro l'app c'è una Guida, come progetto da leggere nell'editor stesso, con la prova da fare in due prima di fidarsi.
 
 **Versione** 4.63.1 · **Aggiornata il** 1 dicembre 2026 · **Licenza** PolyForm-Shield-1.0.0 · [Codice sorgente](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/plan-scope)
 
@@ -163,7 +163,7 @@ Sì, attraverso una cartella. Si sceglie una cartella dentro Dropbox, OneDrive o
 
 ### Che succede se la stessa pagina viene cambiata da due persone?
 
-Nessuno perde niente. La vostra versione resta com'è, quella del collega arriva accanto con il suo nome nel titolo — «Scaletta (copia di Marco)» — e le confrontate voi. Per le attività vince chi ha scritto per ultimo: sono piccole, e si sistemano guardandole.
+Entrambe le versioni vengono conservate. La vostra versione resta com'è, quella del collega arriva accanto con il suo nome nel titolo — «Scaletta (copia di Marco)» — e le confrontate voi. Per le attività vince chi ha scritto per ultimo: sono piccole, e si sistemano guardandole.
 
 ### Posso aprire le pagine con Obsidian?
 
@@ -193,13 +193,13 @@ Con Chrome o Edge sul computer si preme l'icona di installazione nella barra deg
 
 Da sola, e lo segnala. Accanto al nome dell'app c'è la sua versione. Quando ne è pronta una nuova, la scritta mostra tutt'e due — quella installata e quella in arrivo — con un punto verde: toccandola, l'app si ricarica aggiornata e i vostri dati restano dove sono. Altrimenti la versione nuova entra comunque alla prossima apertura. Se l'app è stata installata prima che esistesse questo avviso, la prima volta va fatto a mano: si chiudono tutte le finestre dell'app e la si riapre; se accanto al nome la versione non compare ancora, si ricarica la pagina con Ctrl+F5, o ⌘⇧R su Mac. Da lì in poi provvede l'app.
 
-### E per toglierla?
+### Come si rimuove l'app?
 
 La rimozione la fa il sistema, non l'app: nessun sito può disinstallarsi da solo, ed è una buona regola. Dentro l'app installata, accanto al nome, c'è «Installata»: toccandolo, l'app indica dov'è il comando sul vostro sistema. Un punto da sapere: con Chrome, Edge e Android togliere l'app lascia i dati dove sono, e cancellare i dati lascia l'app dov'è; con Safari, su Mac, iPhone e iPad, l'app installata tiene dati propri, e rimuoverla può cancellarli. Se i dati non servono più, conviene esportare prima l'archivio.
 
 ## Vi serve la stessa cosa, su misura?
 
-Se avete un processo da organizzare e questa app non basta, descriveteci il caso. Risponde una persona del team, non un messaggio automatico.
+Se avete un processo da organizzare e questa app non basta, descriveteci il caso. Vi risponde una persona del team.
 
 - [Scriveteci](mailto:info@ggtechnologies.sm?subject=Plan%20Scope%20%E2%80%94%20strumenti%20su%20misura%20per%20organizzare%20il%20lavoro)
 - [Chiamateci](tel:+3780549900824)

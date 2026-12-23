@@ -596,42 +596,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ggtechnologies.sm/app/astrodroid/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/astrodroid/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/astrodroid/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/astrodroid/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ggtechnologies.sm/en/app/astrodroid/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/astrodroid/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/astrodroid/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/astrodroid/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ggtechnologies.sm/app/spronia/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/spronia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/spronia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/spronia/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ggtechnologies.sm/en/app/spronia/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/spronia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/spronia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/spronia/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://ggtechnologies.sm/app/invoice-scope/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/invoice-scope/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/invoice-scope/"/>
@@ -645,24 +609,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/invoice-scope/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/invoice-scope/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/invoice-scope/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ggtechnologies.sm/app/recinto/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/recinto/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/recinto/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/recinto/"/>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ggtechnologies.sm/en/app/recinto/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/app/recinto/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/en/app/recinto/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/app/recinto/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

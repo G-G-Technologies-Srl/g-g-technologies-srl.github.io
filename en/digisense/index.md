@@ -23,11 +23,11 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Why it exists*
 
-## The same problems kept coming back in different sectors.
+## A common base for sensors, AI models and machines.
 
 Everything we deliver — a medical wearable, a robotic cell, an AI that reads documents — sits on the same layer of technology. That layer has a name: **DigiSense®**, our framework, a registered trademark of G&G Technologies S.r.l.
 
-We built it because the same problems kept coming back in different sectors: take a reading from a sensor, clean it, let a model read it, make a machine act on it. Solved once and properly, they can be reused anywhere.
+We built it because the same problems kept coming back in different sectors: take a reading from a sensor, clean it, let a model read it, make a machine act on it. Solutions that have already been proven are reused in later projects.
 
 #### Trademark
 
@@ -95,33 +95,33 @@ Our product: the personal AI workstation, built entirely on DigiSense®.
 
 ### Is DigiSense® a product I can buy?
 
-No. DigiSense® is the framework we build with, not an off-the-shelf package. The product built on DigiSense® is Podz.AI, and that is downloaded from the product site.
+No. DigiSense® is the framework we build projects with, and it is not sold separately. The product built on DigiSense® is Podz.AI, and that is downloaded from the product site.
 
 ### What does it mean for my project?
 
-You do not start from scratch. Data acquisition, running the models and machine control are already built and proven. The work focuses on your problem, not on the plumbing underneath.
+You do not start from scratch. Data acquisition, running the models and machine control are already built and proven. The work can therefore focus on the specific needs of the project.
 
 ### Why your own framework instead of off-the-shelf tools?
 
-Because the three layers — sensors, data, models — have to talk to each other in our sectors. Keeping them in-house lets us work on the whole chain, instead of stopping at the boundary of somebody else's product.
+Because the three layers — sensors, data, models — have to talk to each other in our sectors. Developing them in-house lets us work on every part of the system.
 
 ### Can we build something together on DigiSense®?
 
-Yes. If you have a problem that touches sensors, data and automation, write to us: the first conversation is about finding out whether there is common ground.
+Yes. If you have a problem that touches sensors, data and automation, write to us: the first conversation is there to establish whether the project falls within our expertise.
 
 *Insights*
 
 ## Technical analysis on the same subject.
 
-### [The phone you already own is your first sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
+### [The smartphone as a sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
 
-Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 
-### [A number is not a measurement](https://ggtechnologies.sm/en/insights/number-or-measurement/)
+### [Indicators and measurements](https://ggtechnologies.sm/en/insights/number-or-measurement/)
 
-What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
+What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
 
-### [Hardware longevity has become a requirement](https://ggtechnologies.sm/en/insights/durability-by-design/)
+### [Device longevity: the European requirements](https://ggtechnologies.sm/en/insights/durability-by-design/)
 
 Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
 

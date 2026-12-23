@@ -5,6 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-12-04
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/insights/cambiare-account-claude/
 translation: https://ggtechnologies.sm/en/insights/switching-claude-accounts/index.md
 tags: [software, ia]
@@ -16,29 +17,25 @@ Il cambio di account costa attenzione, riservatezza e ordine. Una giornata con u
 
 *Per chi usa Claude con più di un account e vuole passare dall'uno all'altro mantenendo il filo del lavoro.*
 
-## Il momento in cui l'account è quello sbagliato
+## I problemi di più account nella stessa finestra
 
-La scena è familiare a chi usa Claude per lavoro. È metà mattina, il contratto di un cliente è aperto e Claude ne sta riassumendo le clausole. A metà della risposta, il nome nella finestra rivela l'account: è quello personale. Il documento del cliente è appena entrato in un account che lo studio non gestisce.
+Chi usa Claude con un account aziendale e uno personale va incontro a due problemi. Il primo è l'errore di account: il documento di un cliente viene caricato nell'account personale, che lo studio non gestisce. Il secondo è l'interruzione: per passare da un account all'altro si esce, si rientra e si attende il codice di accesso nella posta.
 
-La seconda scena è più quieta, e più frequente. Per dieci minuti serve l'account personale. Si esce, si rientra, si attende il codice nella posta e si ritrova una finestra vuota. Al ritorno sull'account aziendale, il ragionamento che si stava seguendo si è interrotto.
-
-Presi da soli, i due episodi sono piccoli. Ripetuti ogni giorno, consumano attenzione e lasciano aperto un rischio che nessuno ha scelto di correre.
+Questo articolo mostra come tenere aperti più account con Titanium Profiles, con esempi per quattro professioni.
 
 ## Il cambio di account costa attenzione, riservatezza e ordine
 
-Cambiare account di Claude richiede pochi minuti. Il prezzo vero si paga altrove, in tre modi.
+Ogni cambio di account richiede alcuni minuti e ha tre conseguenze.
 
-**L'attenzione.** Ogni uscita e ogni nuovo accesso interrompono il lavoro proprio quando è avviato. Ritrovare il punto in cui ci si era fermati richiede uno sforzo che l'orologio non registra, e che si ripete a ogni cambio.
+**L'attenzione.** Ogni uscita e ogni nuovo accesso interrompono il lavoro proprio quando è avviato. Ritrovare il punto in cui ci si era fermati richiede altro tempo, a ogni cambio.
 
-**La riservatezza.** Quando gli account si alternano nella stessa finestra, la scelta dell'account giusto è affidata alla memoria, proprio nelle giornate in cui la memoria è occupata da altro. I documenti di un cliente devono restare nell'account dell'organizzazione che ne risponde, sempre, anche alle sette di sera.
+**La riservatezza.** Quando gli account si alternano nella stessa finestra, la scelta dell'account giusto è affidata alla memoria di chi lavora. I documenti di un cliente devono invece restare sempre nell'account dell'organizzazione che ne risponde.
 
 **L'ordine.** Ogni account ha i propri progetti, la propria cronologia e i propri collegamenti ad altri servizi. Se gli account si alternano nello stesso posto, si alternano anche le impostazioni, e a ogni cambio qualcosa va ricollegato.
 
-Claude Desktop, l'applicazione di Anthropic per Mac e Windows, consente un solo accesso alla volta. Finché gli account condividono una finestra, il confine fra un lavoro e l'altro dipende dalla prontezza di chi lavora. Quel confine merita una garanzia più solida.
+Claude Desktop, l'applicazione di Anthropic per Mac e Windows, consente un solo accesso alla volta. Con una sola finestra, la separazione fra un lavoro e l'altro dipende dall'attenzione di chi lo usa.
 
 ## Con Titanium Profiles ogni account ha la sua finestra
-
-Chi usa più account ha un lavoro con più identità: lo studio e la persona, il primo cliente e il secondo, l'azienda e il progetto del tempo libero. Questi confini esistono già nei contratti, nelle responsabilità e nelle fatture. Titanium Profiles li porta sullo schermo.
 
 [Titanium Profiles](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/) è un'applicazione gratuita per macOS e Windows, sviluppata da G&G Technologies. Assegna a ogni profilo una cartella di dati propria e avvia per ciascuno un Claude Desktop separato, con il proprio accesso. Tutti i profili restano aperti insieme, ognuno nella sua finestra, con il nome, il colore e l'icona scelti da chi li usa. Cambiare account di Claude diventa una scorciatoia da tastiera.
 
@@ -78,7 +75,7 @@ Ogni profilo può avere una cartella di Claude Code propria. Le regole dell'azie
 
 Una professionista ha configurato con cura i server MCP del proprio profilo di lavoro. MCP, cioè Model Context Protocol, è lo standard aperto con cui Claude si collega a strumenti esterni, come una cartella di documenti o un sistema di ticket.
 
-Quando un nuovo cliente le assegna un account, il profilo nuovo parte con gli strumenti già pronti. L'app copia i server MCP da un profilo all'altro: prima mostra quali server verranno copiati, nasconde chiavi e token e salva una copia di sicurezza della configurazione di destinazione. Allo stesso modo si copiano le skill. Il primo giorno per il nuovo cliente comincia dal lavoro, con la configurazione già fatta.
+Quando un nuovo cliente le assegna un account, il profilo nuovo parte con gli strumenti già pronti. L'app copia i server MCP da un profilo all'altro: prima mostra quali server verranno copiati, nasconde chiavi e token e salva una copia di sicurezza della configurazione di destinazione. Allo stesso modo si copiano le skill. Il profilo del nuovo cliente è quindi pronto all'uso dal primo giorno.
 
 ## Il formatore che proietta Claude davanti a un'aula
 
@@ -109,17 +106,15 @@ Titanium Profiles è gratuito, anche nelle versioni future.
 **È uno strumento ufficiale di Anthropic?**
 No. È uno strumento non ufficiale, non affiliato ad Anthropic, e si basa su un comportamento di Claude Desktop che un aggiornamento potrebbe cambiare. Ha anche alcuni limiti dichiarati. Il primo accesso di un profilo nuovo si esegue con «Continue with email» e con il codice digitato nella sua finestra, perché l'accesso con Google arriva sempre all'istanza principale. Tutte le istanze condividono la stessa icona nel Dock o nella barra delle applicazioni.
 
-## Il primo passo è un secondo profilo
+## Come iniziare con un secondo profilo
 
-Il momento giusto per cominciare è il prossimo cambio di account. Si parte da un profilo solo, accanto all'account già in uso.
+Per cominciare è sufficiente un nuovo profilo, accanto all'account già in uso.
 
 1. Scaricare Titanium Profiles dalla [pagina dell'app](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/). Richiede macOS, oppure Windows 10 o 11, e Claude Desktop già installato.
 2. Lasciare il profilo standard all'account già in uso: resta com'è.
 3. Creare un secondo profilo per l'altro account, con un nome e un colore riconoscibili, ed eseguire l'accesso nella sua finestra con «Continue with email».
 4. Assegnare una scorciatoia da tastiera a ciascuno dei due profili.
 5. Dopo una settimana di lavoro, aprire la panoramica e leggere, profilo per profilo, i limiti del piano e il costo stimato di Claude Code.
-
-Dopo pochi giorni il gesto diventa automatico: una scorciatoia, la finestra giusta, il colore che conferma la scelta. L'attenzione torna dove serve, sul contratto, sul codice, sul cliente. I confini del lavoro restano quelli di sempre, e da quel momento li rispetta anche il computer.
 
 Gli esempi dedicati a studi legali, segreterie e titolari, e la lettura della stima dei costi, sono nell'articolo [Più account di Claude sullo stesso computer](/insights/piu-account-claude/).
 

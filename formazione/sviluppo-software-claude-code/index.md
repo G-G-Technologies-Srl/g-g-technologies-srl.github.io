@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il corso*
 
-## Un agente che scrive codice va governato come un collaboratore.
+## Istruzioni, permessi e revisione per un agente che scrive codice.
 
 Claude Code legge il progetto, propone modifiche ed esegue comandi. Il corso insegna a dargli il contesto giusto e a stabilire cosa può fare senza chiedere.
 
@@ -49,7 +49,7 @@ Da 100 € a persona, IVA esclusa; in sede più 800 €. Pagamento anticipato. [
 
 ### Il perimetro di un agente, per scritto.
 
-Il ragionamento sui permessi di un agente è pubblicato nell'articolo [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/), con la vulnerabilità CVE-2025-32711 e le fonti.
+Il ragionamento sui permessi di un agente è pubblicato nell'articolo [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/), con la vulnerabilità CVE-2025-32711 e le fonti.
 
 *Il programma*
 

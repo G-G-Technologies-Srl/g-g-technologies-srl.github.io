@@ -46,7 +46,7 @@
       document.documentElement.classList.add('js');
     })();
   </script>
-  <link rel="stylesheet" href="../../../assets/site.css?v=032.f56d6ffa">
+  <link rel="stylesheet" href="../../../assets/site.css?v=033.f6160d3d">
   <script type="application/ld+json">
 [
   {
@@ -82,7 +82,7 @@
     "description": "Switching Claude accounts with a shortcut: a working day with one profile for each job, examples of use and the plan limits for each profile.",
     "inLanguage": "en",
     "datePublished": "2026-12-04",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-23",
     "image": "https://ggtechnologies.sm/assets/og-cambiare-account-claude-en.jpg",
     "author": {
       "@id": "https://ggtechnologies.sm/chi-siamo/#person",
@@ -176,7 +176,7 @@
         </figure>
         <p class="article-meta">
           <strong><a href="/en/about/">Gian Angelo Geminiani</a></strong> · 4 December 2026 ·
-          9 minute read<br>
+          8 minute read<br>
           For people who use Claude with more than one account and want to move between them while keeping the thread of their work.<br>
           Innovation manager, EITCA/AI certified, co-author of two studies in “Sensors”.
         </p>
@@ -185,18 +185,16 @@
              whole article as one block means the page looks empty until it fills the screen.
              The animation belongs to cards and to the banner, not to the body copy. -->
         <div class="prose">
-          <h2>The moment the account is the wrong one</h2>
-          <p>The scene is familiar to anyone who uses Claude for work. It is mid-morning, a client's contract is open and Claude is summarising its clauses. Halfway through the answer, the name in the window gives the account away: it is the personal one. That document has just entered an account that the firm does not manage.</p>
-          <p>The second scene is quieter, and more frequent. The personal account is needed for ten minutes. One signs out, signs back in, waits for the code in the mailbox and finds an empty window. Back on the company account, the line of reasoning that was being followed has broken off.</p>
-          <p>Taken alone, the two episodes are small. Repeated every day, they consume attention and leave open a risk that nobody chose to take.</p>
+          <h2>The problems of several accounts in one window</h2>
+          <p>Anyone using Claude with a company account and a personal one meets two problems. The first is using the wrong account: a client document is uploaded to the personal account, which the firm does not manage. The second is interruption: switching from one account to the other means signing out, signing back in and waiting for the access code in the mailbox.</p>
+          <p>This article shows how to keep several accounts open with Titanium Profiles, with examples for four professions.</p>
           <h2>Switching accounts costs attention, confidentiality and order</h2>
-          <p>Switching Claude accounts takes a few minutes. The real price is paid elsewhere, in three ways.</p>
-          <p><strong>Attention.</strong> Every sign-out and every new sign-in interrupts the work just when it is under way. Finding the point where one had stopped takes an effort that the clock does not record, and that is repeated at every switch.</p>
-          <p><strong>Confidentiality.</strong> When accounts alternate in the same window, choosing the right account is left to memory, precisely on the days when memory is busy with other things. A client's documents must stay in the account of the organisation that is responsible for them, always, even at seven in the evening.</p>
+          <p>Every switch between Claude accounts takes a few minutes and has three consequences.</p>
+          <p><strong>Attention.</strong> Every sign-out and every new sign-in interrupts the work just when it is under way. Finding the point where one had stopped takes more time, at every switch.</p>
+          <p><strong>Confidentiality.</strong> When accounts alternate in the same window, choosing the right account is left to the memory of the person working. A client's documents must instead always stay in the account of the organisation that is responsible for them.</p>
           <p><strong>Order.</strong> Each account has its own projects, its own history and its own connections to other services. If the accounts alternate in the same place, the settings alternate too, and at every switch something has to be connected again.</p>
-          <p>Claude Desktop, Anthropic's application for Mac and Windows, allows one sign-in at a time. As long as the accounts share a window, the boundary between one job and another depends on the alertness of the person working. That boundary deserves a firmer guarantee.</p>
+          <p>Claude Desktop, Anthropic's application for Mac and Windows, allows one sign-in at a time. With a single window, the separation between one job and another depends on the attention of the person using it.</p>
           <h2>With Titanium Profiles each account has its own window</h2>
-          <p>People who use several accounts have work with several identities: the firm and the person, the first client and the second, the company and the spare-time project. These boundaries already exist in contracts, in responsibilities and in invoices. Titanium Profiles brings them onto the screen.</p>
           <p><a href="https://ggtechnologies.sm/gg-releases/titanium-profiles/" rel="noopener">Titanium Profiles</a> is a free application for macOS and Windows, developed by G&amp;G Technologies. It gives each profile its own data folder and starts a separate Claude Desktop for each one, with its own sign-in. All the profiles stay open together, each in its own window, with the name, colour and icon chosen by the person who uses them. Switching Claude accounts becomes a keyboard shortcut.</p>
           <h2>A working day with every account open</h2>
           <p>This is how an ordinary day goes with Titanium Profiles.</p>
@@ -222,7 +220,7 @@
           </figure>
           <h2>The professional who adds the account of a new client</h2>
           <p>A professional has carefully configured the MCP servers of her work profile. MCP, the Model Context Protocol, is the open standard through which Claude connects to external tools, such as a folder of documents or a ticketing system.</p>
-          <p>When a new client gives her an account, the new profile starts with the tools already in place. The app copies MCP servers from one profile to another: first it shows which servers will be copied, hides keys and tokens and saves a backup of the destination configuration. Skills are copied in the same way. The first day for the new client starts with the work, with the configuration already done.</p>
+          <p>When a new client gives her an account, the new profile starts with the tools already in place. The app copies MCP servers from one profile to another: first it shows which servers will be copied, hides keys and tokens and saves a backup of the destination configuration. Skills are copied in the same way. The new client's profile is therefore ready to use from the first day.</p>
           <h2>The trainer who projects Claude in front of a class</h2>
           <p>A trainer uses Claude during a course, with the screen projected in the room. Their work account contains conversations with clients that the class must not see.</p>
           <p>With a dedicated ‘Course’ profile, the projected window contains only the course material. The profile's colour confirms, before the screen is shared, which window is in front. Participants see examples prepared for the occasion, and the clients' confidentiality stays intact.</p>
@@ -234,10 +232,9 @@
           <p><strong>If I stop using it, do I find Claude Desktop as it was?</strong> Yes. The standard profile uses the sign-in already on the computer and leaves every file where it is. Whoever stops using Titanium Profiles finds Claude Desktop exactly as it was.</p>
           <p><strong>What does it cost?</strong> Titanium Profiles is free, including future versions.</p>
           <p><strong>Is it an official Anthropic tool?</strong> No. It is an unofficial tool, not affiliated with Anthropic, and it relies on a behaviour of Claude Desktop that an update could change. It also has some declared limits. The first sign-in of a new profile is done with ‘Continue with email’ and the code typed into its window, because signing in with Google always reaches the main instance. All instances share the same icon in the Dock or in the taskbar.</p>
-          <h2>The first step is a second profile</h2>
-          <p>The right moment to start is the next account switch. One begins with a single profile, next to the account already in use.</p>
+          <h2>How to start with a second profile</h2>
+          <p>To start, one new profile next to the account already in use is sufficient.</p>
           <ol><li>Download Titanium Profiles from the <a href="https://ggtechnologies.sm/gg-releases/titanium-profiles/" rel="noopener">app's page</a>. It requires macOS, or Windows 10 or 11, and Claude Desktop already installed.</li><li>Leave the standard profile to the account already in use: it stays as it is.</li><li>Create a second profile for the other account, with a recognisable name and colour, and sign in from its window with ‘Continue with email’.</li><li>Assign a keyboard shortcut to each of the two profiles.</li><li>After a week of work, open the overview and read, profile by profile, the plan limits and the estimated cost of Claude Code.</li></ol>
-          <p>After a few days the gesture becomes automatic: a shortcut, the right window, the colour that confirms the choice. Attention goes back where it is needed, to the contract, the code, the client. The boundaries of the work stay where they always were, and from that moment the computer respects them too.</p>
           <p>The examples for law firms, assistants and business owners, and how to read the cost estimate, are in the article <a href="/en/insights/multiple-claude-accounts/">Several Claude accounts on one computer</a>.</p>
           <h2>Sources</h2>
           <ul><li><a href="https://ggtechnologies.sm/gg-releases/titanium-profiles/" rel="noopener">Titanium Profiles — app page</a></li><li><a href="https://modelcontextprotocol.io/docs/getting-started/intro" rel="noopener">What is the Model Context Protocol (MCP)? — modelcontextprotocol.io</a></li><li><a href="https://code.claude.com/docs/en/costs" rel="noopener">Manage costs effectively — Claude Code documentation</a></li></ul>
@@ -279,7 +276,7 @@
     <section class="cta-band">
       <div class="container reveal">
         <h2>Do you need a tool built for the way your company uses artificial intelligence?</h2>
-        <p class="section-intro">Tell us which tools you use and what you want to keep an eye on. A person from the team answers, not a form.</p>
+        <p class="section-intro">Tell us which tools you use and what you want to keep an eye on. A person from the team will answer.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="mailto:info@ggtechnologies.sm?subject=Information%20request">Talk to us</a>
         </div>

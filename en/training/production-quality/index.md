@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The course*
 
-## The shop-floor data is already there. The course teaches how to read it.
+## How to read and use shop-floor data.
 
 Machine exports, logs and department sheets hold information that is rarely read in full. The course shows how to organise it, analyse it and turn it into a repeatable report.
 
@@ -113,7 +113,7 @@ It opens by reviewing that application and continues with the second module. At 
 
 ### Do I need data from my own company?
 
-No. The exercises use production files provided in the session; participants who wish can apply the method to their own data within the rules of the foundation course.
+No. The exercises use production files provided in the session; participants who wish can apply the method to data of their own, provided it contains no personal data or confidential information.
 
 ### Do I need to know a programming language?
 

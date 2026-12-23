@@ -40,7 +40,7 @@ Tools and a method for using AI on personal data in line with the GDPR and the A
 
 ### Sovereign and European AI
 
-The AI engine is chosen task by task: local, from a European provider or from a non-EU one with the data masked, Claude and ChatGPT included.
+The AI engine is chosen task by task: local, from a European provider or from a non-EU one with the data masked, including Claude and the GPT models.
 
 - Models run on the premises
 - Providers based in the EU
@@ -82,7 +82,7 @@ DigiSense® is the registered framework under every implementation with AI, sens
 
 ### Your process
 
-First we understand how you work, then we choose the technology. Sometimes the answer is a robot, sometimes a line of code, sometimes doing nothing.
+We analyse how you work and then choose the technology: a robot, an application, a change to the systems you already have. If no action is needed, we say so.
 
 04
 
@@ -121,7 +121,7 @@ Conversations and documents stay on your machine, in an encrypted database.
 
 Towards the cloud, personal data is replaced with placeholders before it is sent.
 
-#### One-click specialists
+#### Specialists to install
 
 Legal Assistant, Web Researcher, Office Assistant: ready-made expertise, like apps.
 
@@ -133,7 +133,7 @@ Legal Assistant, Web Researcher, Office Assistant: ready-made expertise, like ap
 
 On a **Reachy Mini** base, with voice and a model running on board: the robot sees and hears, but what it recognises stays in the house. Camera, microphone, temperature and humidity, with the streams staying on the machine.
 
-We work on it because it is the hardest test **DigiSense®** can face: sensors, model and voice on one machine, inside a real home. The prototype works — a language model on board, microphone, camera, temperature — and the project page says what it does today, what we are adding, and who we would like to try it with.
+The project puts **DigiSense®** to the test in a home environment, with sensors, model and voice on one machine. The prototype works — a language model on board, microphone, camera, temperature — and the project page says what it does today, what we are adding, and who we would like to try it with.
 
 [See the project →](https://ggtechnologies.sm/en/projects/home-care-robot/)
 
@@ -143,11 +143,11 @@ We work on it because it is the hardest test **DigiSense®** can face: sensors, 
 
 *About us*
 
-## A team that keeps electronics, robotics and AI together.
+## Expertise in electronics, robotics and artificial intelligence.
 
 **G&G Technologies Srl** designs and builds technology from the Republic of San Marino. It is led by **Gian Angelo Geminiani**, who has worked in this trade since 1997. Around him, a network of collaborators and technology partners across several countries: software architects, electronics designers, system engineers, chosen for the project in hand. It is how a small firm keeps electronics, robotics and AI together: one skill at a time, picked for the project.
 
-This group of people has digitalised sales processes, automated factories and designed wearable solutions for vital-signs monitoring in healthcare and sport — most of it before the name on the door existed, and from inside those companies rather than as suppliers. It all sits on our **DigiSense®** framework, and that is what we built **Podz.AI** on: the personal AI workstation that brings artificial intelligence to the computers of people who work with confidential data.
+This group of people has digitalised sales processes, automated factories and designed wearable solutions for vital-signs monitoring in healthcare and sport — largely before 2022, the year the company was founded, working inside those companies. It all sits on our **DigiSense®** framework, and that is what we built **Podz.AI** on: the personal AI workstation that brings artificial intelligence to the computers of people who work with confidential data.
 
 The wearable work went into two [peer-reviewed studies](https://ggtechnologies.sm/en/services/medical-wearables/) in “Sensors”. The 2024 one, written with the Italian National Research Council and four universities, followed nine hundred emergency workers for twelve months.
 
@@ -197,7 +197,7 @@ Head of information systems at Silcea Group, tasked with putting the new ERP int
 
 ### Eighteen years at Gruppo Fontanot
 
-From 2002 project manager and software architect at Albini & Fontanot Informatica, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network management, product configurators. Among the things designed, machine learning in production before it was called AI. The first dates from the early 2000s and watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
+From 2002 project manager and software architect at Albini & Fontanot Informatica, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network management, product configurators. Among the things designed, machine learning systems in production since the early 2000s. The first watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
 
 2007 – 2008
 

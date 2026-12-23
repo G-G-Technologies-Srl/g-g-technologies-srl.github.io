@@ -23,11 +23,11 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Perché esiste*
 
-## Gli stessi problemi tornavano in settori diversi.
+## Una base comune per sensori, modelli AI e macchine.
 
 Ogni cosa che consegniamo — un wearable medicale, una cella robotizzata, un'AI che legge documenti — poggia sullo stesso strato di tecnologia. Quello strato ha un nome: **DigiSense®**, il nostro framework, marchio registrato di G&G Technologies S.r.l.
 
-Lo usiamo per costruire il vostro progetto. È nato perché gli stessi problemi tornavano in settori diversi: prendere un dato da un sensore, ripulirlo, farlo leggere a un modello, far agire una macchina. Risolti una volta e bene, si riusano ovunque.
+Lo usiamo per costruire il vostro progetto. È nato perché gli stessi problemi tornavano in settori diversi: prendere un dato da un sensore, ripulirlo, farlo leggere a un modello, far agire una macchina. Le soluzioni già collaudate si riutilizzano nei progetti successivi.
 
 #### Marchio
 
@@ -95,33 +95,33 @@ Il nostro prodotto: la postazione di lavoro con intelligenza artificiale, costru
 
 ### DigiSense® è un prodotto che posso comprare?
 
-No. DigiSense® è il framework con cui costruiamo, non un pacchetto a scaffale. Il prodotto costruito su DigiSense® è Podz.AI, e quello si scarica dal sito di prodotto.
+No. DigiSense® è il framework con cui realizziamo i progetti, e non si vende separatamente. Il prodotto costruito su DigiSense® è Podz.AI, e quello si scarica dal sito di prodotto.
 
 ### Che vantaggio ha per il mio progetto?
 
-Che non si parte da zero. Acquisizione dei dati, esecuzione dei modelli e controllo macchina sono già risolti e collaudati: il lavoro si concentra sul problema specifico, non sull'impalcatura sotto.
+Che non si parte da zero. Acquisizione dei dati, esecuzione dei modelli e controllo macchina sono già risolti e collaudati: il lavoro si concentra così sulle esigenze specifiche del progetto.
 
 ### Perché un framework vostro invece di soluzioni di mercato?
 
-Perché nei nostri settori i tre strati — sensori, dati, modelli — devono parlarsi. Tenerli in casa ci permette di intervenire su tutta la catena, invece di fermarci al confine di un prodotto di qualcun altro.
+Perché nei nostri settori i tre strati — sensori, dati, modelli — devono parlarsi. Svilupparli internamente ci permette di intervenire su ogni parte del sistema.
 
 ### Si può costruire qualcosa insieme su DigiSense®?
 
-Sì. Se il vostro problema tocca sensori, dati e automazione, scriveteci: la prima conversazione serve a capire se siamo le persone giuste.
+Sì. Se il vostro problema tocca sensori, dati e automazione, scriveteci: la prima conversazione serve a capire se il progetto rientra nelle nostre competenze.
 
 *Insights*
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+### [Lo smartphone come sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
-Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 
-### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
+### [Indicatori e misure](https://ggtechnologies.sm/insights/numero-o-misura/)
 
-Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
+Che cosa distingue un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
 
-### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
+### [Durata dei dispositivi: i requisiti europei](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
 
 Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
 

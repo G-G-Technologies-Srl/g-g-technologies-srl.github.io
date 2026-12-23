@@ -1,28 +1,27 @@
 ---
 title: "Lo smartphone come sensore in un progetto pilota — G&G"
-description: "Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare."
+description: "Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-08-11
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/insights/telefono-come-sensore/
 translation: https://ggtechnologies.sm/en/insights/phone-as-a-sensor/index.md
 tags: [robotica, automazione]
 ---
 
-# Prima di comprare hardware, conviene aprire il cassetto dei telefoni.
+# Usare uno smartphone dismesso come sensore in un progetto pilota.
 
-Un telefono dismesso ha già i sensori, la rete e il calcolo per dire se il dato che serve esiste. E cinque confini oltre i quali diventa un errore.
+Un telefono dismesso ha già i sensori, la rete e il calcolo per verificare se il dato che serve esiste. L'articolo indica anche i cinque limiti oltre i quali serve un dispositivo dedicato.
 
 *Per chi deve validare un'idea IoT prima di stanziare un budget.*
 
-Prima di comprare hardware per un progetto pilota, conviene aprire il cassetto dei telefoni dismessi. Dentro ci sono un accelerometro, un giroscopio, un magnetometro, un ricevitore satellitare, una o più fotocamere, un sensore di luce, spesso un barometro, Wi-Fi, Bluetooth, un modem cellulare, una batteria, uno schermo e un processore.
+Uno smartphone dismesso può servire come sensore nella prima fase di un progetto pilota. Contiene un accelerometro, un giroscopio, un magnetometro, un ricevitore satellitare, una o più fotocamere, un sensore di luce, spesso un barometro, Wi-Fi, Bluetooth, un modem cellulare, una batteria, uno schermo e un processore.
 
-È l'hardware più sottovalutato che un'azienda possieda. L'ha comprato, l'ha ammortizzato, e adesso lo tiene in un cassetto perché lo schermo è crepato.
+Permette di rispondere in tempi brevi e con costi ridotti a una domanda preliminare di molti progetti con sensori collegati in rete (IoT): **il dato che serve esiste, ed è abbastanza buono?**
 
-Non è una proposta di riciclo virtuoso. È un modo per rispondere in fretta, e quasi senza spendere, alla domanda che blocca la maggior parte dei progetti IoT: **il dato che serve esiste, ed è abbastanza buono?**
-
-Ci sono però dei confini oltre i quali questa strada diventa un errore. Contano più della strada stessa, e sono descritti più avanti.
+L'articolo descrive i sensori disponibili, i vantaggi per il pilota e i limiti oltre i quali serve un dispositivo dedicato.
 
 ## Che cosa c'è già a bordo
 
@@ -44,11 +43,9 @@ Poi c'è la parte che di solito costa più dei sensori: la connessione di rete, 
 
 Su una scheda a microcontrollore, mettere insieme le stesse cose vuol dire una decina di componenti da scegliere e un mese di lavoro per farli parlare fra loro.
 
-## Il vantaggio non è il risparmio
+## Il vantaggio è il tempo
 
-È il fraintendimento più comune. Il punto non è avere sensori gratis: i moduli MEMS costano pochi euro, e su un progetto vero quel risparmio non si nota.
-
-Il vantaggio è **quanto tempo serve per avere il primo dato**.
+I moduli MEMS costano pochi euro, quindi il risparmio sui sensori è marginale. Il vantaggio principale è **quanto tempo serve per avere il primo dato**.
 
 Con un telefono passano poche ore fra l'idea e la prima misura vera. Si può mettere il dispositivo dove servirà davvero — sul macchinario, sul mezzo, addosso alla persona — e guardare i numeri prima di aver deciso qualsiasi cosa sull'architettura.
 
@@ -61,15 +58,15 @@ In quelle ore si risponde alle domande che decidono il progetto:
 
 Un pilota che risponde «no, quel segnale non c'è» in tre giorni vale molto più di uno che ci arriva in sei mesi, con l'hardware definitivo già ordinato.
 
-## Dove smette di bastare
+## I limiti dello smartphone
 
-Questa è la parte che conta, ed è quella che di solito nessuno dice. Un telefono è un ottimo strumento per capire, e un pessimo prodotto finito. I confini sono cinque, e sono netti.
+Uno smartphone è adatto a verificare un'idea, non a diventare il prodotto definitivo. I limiti principali sono cinque.
 
-**La batteria.** In un dispositivo che deve restare acceso per anni, la cella al litio è il primo componente ad arrivare a fine vita, e in un telefono non si cambia senza aprirlo. Una batteria che si gonfia dentro un quadro elettrico, o addosso a una persona, non è un fastidio: è un pericolo. Se il pilota diventa definitivo, l'alimentazione va rifatta da capo.
+**La batteria.** In un dispositivo che deve restare acceso per anni, la cella al litio è il primo componente ad arrivare a fine vita, e in un telefono non si cambia senza aprirlo. Una batteria che si gonfia dentro un quadro elettrico, o addosso a una persona, è un pericolo. Se il pilota diventa definitivo, l'alimentazione va rifatta da capo.
 
-**L'ambiente.** Un telefono non è pensato per stare a 60 °C dentro un armadio elettrico, sotto vibrazione continua, nell'umidità o nella polvere. Resiste molto più di quanto ci si aspetti, e per questo inganna: funziona per settimane e poi smette, di solito proprio quando si è cominciato a contarci.
+**L'ambiente.** Un telefono non è pensato per stare a 60 °C dentro un armadio elettrico, sotto vibrazione continua, nell'umidità o nella polvere. Può funzionare per settimane e poi guastarsi.
 
-**Gli aggiornamenti.** È il vincolo che si sottovaluta di più. Un telefono che non riceve più aggiornamenti di sicurezza è un computer collegato alla rete aziendale di cui nessuno corregge più i difetti. I numeri sono questi: i Pixel dal modello 8 in poi e i Galaxy dalla serie S24 in poi ricevono **sette anni** di aggiornamenti di sistema e di sicurezza dall'uscita del modello; sui modelli precedenti gli aggiornamenti di sicurezza si fermano a cinque anni. Un telefono usato ha già consumato parte di quel periodo. E quando gli aggiornamenti finiscono il telefono non diventa lento: diventa il punto da cui si entra nella rete aziendale.
+**Gli aggiornamenti.** È il vincolo che si sottovaluta di più. Un telefono che non riceve più aggiornamenti di sicurezza è un computer collegato alla rete aziendale di cui nessuno corregge più i difetti. I numeri sono questi: i Pixel dal modello 8 in poi e i Galaxy dalla serie S24 in poi ricevono **sette anni** di aggiornamenti di sistema e di sicurezza dall'uscita del modello; sui modelli precedenti gli aggiornamenti di sicurezza si fermano a cinque anni. Un telefono usato ha già consumato parte di quel periodo. Quando gli aggiornamenti finiscono, il telefono può diventare un punto di accesso alla rete aziendale.
 
 **La misura che ha valore legale.** Se il dato serve a fatturare, a certificare, a far scattare una manutenzione obbligatoria o a documentare un collaudo, non basta che sia accurato. Deve essere **riferibile a un campione**: cioè confrontabile, attraverso una catena documentata di tarature, con il campione nazionale di quella grandezza. La calibrazione di fabbrica di uno smartphone non lo è, e nessuna procedura software la rende tale.
 
@@ -95,7 +92,7 @@ In alcuni casi non è un passaggio verso altro: è la scelta giusta anche alla f
 | Rete di sensori temporanea, per una campagna di misura | il dispositivo si toglie alla fine, quindi la durata non è un problema |
 | Raccolta di dati per addestrare un modello | qui serve varietà di esempi, non una misura riferibile |
 
-L'ultima riga è la più utile, e la meno sfruttata. Un modello di visione o di classificazione ha bisogno di molti esempi raccolti nel posto giusto. Dieci telefoni dismessi, montati per due settimane su dieci macchine diverse, danno una quantità di dati che nessun prototipo singolo sul banco può dare. E fanno scoprire una cosa scomoda ma utile: che le dieci macchine non si comportano allo stesso modo.
+L'ultimo caso merita attenzione. Un modello di visione o di classificazione ha bisogno di molti esempi raccolti nel posto giusto. Dieci telefoni dismessi, montati per due settimane su dieci macchine diverse, danno una quantità di dati che nessun prototipo singolo sul banco può dare. Mostrano inoltre se le macchine si comportano allo stesso modo.
 
 ## Cosa fare, in ordine
 
@@ -113,9 +110,9 @@ Progettiamo dispositivi, e questo è il modo in cui riduciamo il rischio di prog
 
 Il riuso dei telefoni ha anche un libro, scritto da chi firma questo articolo: [*Come trasformare telefoni dimenticati in strumenti straordinari*](https://www.lulu.com/shop/gian-angelo-geminiani/come-trasformare-telefoni-dimenticati-in-strumenti-straordinari/paperback/product-kv6zk47.html) (2026), con ventiquattro progetti spiegati passo per passo.
 
-DigiSense®, il framework su cui costruiamo le implementazioni con sensori, AI e robot, tiene separati l'acquisizione dei dati, l'elaborazione e il controllo della macchina. È questa separazione che permette a un pilota di diventare un prodotto: la sorgente dei dati cambia — da un telefono a una scheda dedicata — e quello che ci sta sopra non si riscrive. Cambia l'hardware, non il ragionamento.
+DigiSense®, il framework su cui costruiamo le implementazioni con sensori, AI e robot, tiene separati l'acquisizione dei dati, l'elaborazione e il controllo della macchina. È questa separazione che permette a un pilota di diventare un prodotto: la sorgente dei dati cambia — da un telefono a una scheda dedicata — e quello che ci sta sopra non si riscrive.
 
-Se avete un'idea che dipende da una misura che nessuno ha ancora fatto, si parte da lì: quale sarebbe quella misura, e come ottenerla la settimana prossima invece che fra sei mesi.
+Se avete un'idea che dipende da una misura che nessuno ha ancora fatto, possiamo valutare insieme quale misura serve e come ottenere i primi dati.
 
 ## Fonti
 

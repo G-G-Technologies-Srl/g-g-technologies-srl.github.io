@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/formazione/sito-web-agente-ai/
 translation: https://ggtechnologies.sm/en/training/website-ai-agent/index.md
 ---
 
-# Il vostro sito online in due incontri, e un gruppo di agenti che lo cura.
+# Creare e gestire il sito aziendale con un gruppo di agenti AI.
 
 *Corso · Agenti per funzione*
 
@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Cosa vi resta*
 
-## Alla fine del corso, il sito è vostro e funziona.
+## I risultati che restano al termine del corso.
 
 Ogni incontro si chiude con un risultato che si vede, e tutto resta sui vostri account: GitHub, Google, Claude. Con i materiali del corso — brief, guida ai servizi, liste di controllo — ogni passaggio si può ripetere in autonomia.
 
@@ -59,13 +59,13 @@ Il piano editoriale del trimestre, il primo articolo pubblicato e un controllo s
 
 *Il gruppo di lavoro*
 
-## Quattro ruoli al lavoro sul sito, una persona che decide.
+## I ruoli degli agenti che lavorano sul sito.
 
 Ogni ruolo è una skill di Claude: istruzioni scritte che l'agente segue a ogni sessione. Restano vostre e si affinano nel tempo, perché una correzione chiesta due volte diventa una regola.
 
 *Il responsabile*
 
-### Voi decidete, gli agenti eseguono.
+### Le decisioni e la pubblicazione restano a voi.
 
 Gli agenti propongono, preparano e verificano; voi rileggete e pubblicate con GitHub Desktop. Le credenziali di pubblicazione restano sul vostro computer, e ogni modifica è registrata nella cronologia del sito.
 
@@ -89,15 +89,15 @@ Sceglie una ricerca per ogni pagina, cura dati strutturati e Search Console, pia
 
 *Il corso*
 
-## Un sito web vostro, aggiornato da voi, a costi quasi nulli.
+## Un sito aziendale che gestite in autonomia.
 
 Il corso insegna a impostare in Claude Cowork un gruppo di agenti che costruisce il sito web, lo aggiorna e lo posiziona secondo regole scritte. Il sito è statico, cioè composto da pagine già pronte, e si pubblica su GitHub Pages: alla fine del primo incontro è già online.
 
-**Risparmio.** Hosting e statistiche gratuiti; una pagina nuova o un articolo non richiedono interventi esterni a pagamento. Restano l'abbonamento Claude Pro e, se lo desiderate, il dominio.
+**Costi di gestione.** Hosting e statistiche gratuiti; una pagina nuova o un articolo non richiedono interventi esterni a pagamento. Restano l'abbonamento Claude Pro e, se lo desiderate, il dominio.
 
-**Rapidità.** Una modifica si chiede e va online nella stessa ora.
+**Tempi di modifica.** Una modifica semplice, come un orario o un testo, si richiede all'agente, si controlla in anteprima e si pubblica.
 
-**Precisione.** La modifica la descrive chi conosce l'azienda, e arriva sul sito così come è stata pensata.
+**Controllo dei contenuti.** I contenuti li decide chi conosce l'azienda, che li rilegge prima della pubblicazione.
 
 **A chi è rivolto.** Titolari, professionisti e responsabili della comunicazione. Non è richiesta esperienza di programmazione.
 

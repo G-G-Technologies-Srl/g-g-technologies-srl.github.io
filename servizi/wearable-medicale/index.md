@@ -25,7 +25,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Sensore, firmware e piattaforma si progettano insieme.
 
-Il firmware è il programma che fa funzionare l'elettronica del dispositivo. Insieme al sensore e alla piattaforma forma una catena, che finisce quando un medico o un allenatore agisce sul dato. Se un anello è debole — la durata della batteria, la qualità del segnale, il modo in cui i dati arrivano a chi li deve leggere — il dispositivo finisce nel cassetto.
+Il firmware è il programma che fa funzionare l'elettronica del dispositivo. Insieme al sensore e alla piattaforma forma una catena, che finisce quando un medico o un allenatore agisce sul dato. Se un anello è debole — la durata della batteria, la qualità del segnale, il modo in cui i dati arrivano a chi li deve leggere — il dispositivo smette di essere usato.
 
 Progettiamo l'intera catena. L'elettronica e il firmware da una parte, la piattaforma che raccoglie ed elabora i dati dall'altra. Abbiamo realizzato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo.
 
@@ -45,7 +45,7 @@ Il nostro framework [DigiSense®](https://ggtechnologies.sm/digisense/) è la ba
 
 *La ricerca dietro*
 
-### Novecento operatori dell'emergenza, dodici mesi di misure.
+### Lo studio su «Sensors» con 900 operatori dell'emergenza.
 
 Questa pagina descrive un metodo. Il metodo è stato messo alla prova in uno studio pubblicato su «Sensors», rivista con revisione paritaria: un'architettura cloud che segue in continuo l'elettrocardiogramma e il respiro di paramedici e operatori sanitari mentre lavorano, e porta gli allarmi a una centrale in tempo reale.
 
@@ -137,7 +137,7 @@ Messa in produzione, manutenzione ed evoluzione nel tempo.
 
 ### Seguite anche la parte hardware, o solo il software?
 
-Entrambe. Progettiamo elettronica custom e firmware, e la piattaforma che raccoglie ed elabora i dati. Sono due metà dello stesso progetto: separarle è il modo più veloce per ottenere un dispositivo che nessuno usa.
+Entrambe. Progettiamo elettronica custom e firmware, e la piattaforma che raccoglie ed elabora i dati. Progettarle insieme evita incompatibilità fra il dispositivo e la piattaforma.
 
 ### Che differenza c'è tra un wearable medicale e uno sportivo?
 
@@ -149,7 +149,7 @@ Sì. Capita spesso che l'hardware ci sia già e manchi la piattaforma che rende 
 
 ### Il dispositivo diventa un dispositivo medico certificato?
 
-La marcatura la firma un organismo notificato, e il percorso comincia dalla classe del dispositivo. Progettiamo elettronica, firmware e piattaforma dentro quel percorso: classificazione, documentazione, sviluppo software secondo la norma di settore. La prima cosa che vi indichiamo è in che classe ricade il vostro caso — spesso resta fuori dal perimetro medico, e il preventivo cambia di conseguenza.
+La marcatura CE la appone il fabbricante, che risponde della conformità del dispositivo. Dalla classe di rischio IIa in su serve anche il certificato di un organismo notificato, cioè di un ente indipendente designato dallo Stato. Progettiamo elettronica, firmware e piattaforma dentro quel percorso: classificazione, documentazione, sviluppo software secondo la norma di settore. La prima cosa che vi indichiamo è in che classe ricade il vostro caso — spesso resta fuori dal perimetro medico, e il preventivo cambia di conseguenza.
 
 ### I dati dei pazienti dove finiscono?
 
@@ -159,17 +159,17 @@ Dove decidete voi. Realizziamo anche architetture in cui l'elaborazione resta su
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
+### [Indicatori e misure](https://ggtechnologies.sm/insights/numero-o-misura/)
 
-Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
+Che cosa distingue un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
 
-### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
+### [Durata dei dispositivi: i requisiti europei](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
 
 Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
 
-### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+### [Lo smartphone come sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
-Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 
 ## Per approfondire
 

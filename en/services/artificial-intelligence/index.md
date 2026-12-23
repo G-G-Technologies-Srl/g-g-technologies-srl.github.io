@@ -153,17 +153,17 @@ You pick the measure first: hours saved, errors avoided, response times. If the 
 
 ## Technical analysis on the same subject.
 
-### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-### [The manual ages before the machine](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
+### [Keeping machine manuals up to date](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
 
-Why a plant manual goes wrong in a single line, and how to assemble one that holds: the procedure on one side, the values that expire on the other.
+Why a plant manual stops being correct, and how to organise it: the procedures in the text, the values that change in a table with a date on it.
 
 ## Where to go next
 

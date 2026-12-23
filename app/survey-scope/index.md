@@ -22,11 +22,11 @@ Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copi
 
 *Il punto di partenza*
 
-## Un'autovalutazione misura come l'azienda si racconta.
+## Come sono costruite le domande di autovalutazione.
 
-Di questionari di autovalutazione ne esistono molti, e quasi tutti restituiscono un livello. Il problema è noto a chi li scrive: l'azienda che risponde è la stessa che viene valutata, quindi il numero dipende da come sceglie di raccontarsi. Un questionario che finge di non saperlo promette una misura e consegna un'impressione.
+Di questionari di autovalutazione ne esistono molti, e quasi tutti restituiscono un livello. Il problema è noto a chi li scrive: l'azienda che risponde è la stessa che viene valutata, quindi il numero dipende da come sceglie di raccontarsi. Il risultato va quindi letto come un'autovalutazione, non come una misura.
 
-Survey Scope lo dice nella prima riga del report, e poi lavora perché conti meno. Ogni domanda chiede un fatto accaduto invece di uno stato che dura: non «avete una procedura», ma «l'ultima volta che è andato storto qualcosa, chi se n'è accorto per primo». Un fatto o c'è stato o no, e chi risponde se ne accorge mentre risponde.
+Survey Scope lo dichiara nella prima riga del report, e riduce questo effetto con il modo in cui pone le domande. Ogni domanda chiede un fatto accaduto invece di uno stato che dura: non «avete una procedura», ma «l'ultima volta che è andato storto qualcosa, chi se n'è accorto per primo». Un fatto o c'è stato o no, e chi risponde se ne accorge mentre risponde.
 
 Le domande sono tutte leggibili: sono file JSON dentro l'app, una cartella per questionario, con licenza Apache-2.0. Quelle sull'AI hanno attraversato tre riscritture e tre misure. La stessa idea che sta sotto al nostro lavoro sull'[intelligenza artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/) — chi decide deve poter controllare su cosa sta decidendo.
 
@@ -75,7 +75,7 @@ Due nostri — maturità sull'AI e NIS2 — più quelli caricati da voi. Si sceg
 
 #### Conformità
 
-Un elenco per questionario, con la data da cui l'obbligo vale e il collegamento alla fonte. Verificato ad agosto 2026; dopo la scadenza l'app lo dichiara.
+Un elenco per questionario, con la data da cui l'obbligo vale e il collegamento alla fonte. Verificato il 23 dicembre 2026; dopo la scadenza l'app lo dichiara.
 
 #### Esportazione
 
@@ -109,7 +109,7 @@ PolyForm Shield 1.0.0 per il codice: un prodotto concorrente richiede una licenz
 
 È un'autovalutazione. Non è una certificazione, non è un parere legale e non sostituisce i vostri consulenti.
 
-**Versione** 1.34.1 · **Aggiornata il** 1 dicembre 2026 · **Licenza** PolyForm-Shield-1.0.0 · [Codice sorgente](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/survey-scope)
+**Versione** 1.34.2 · **Aggiornata il** 23 dicembre 2026 · **Licenza** PolyForm-Shield-1.0.0 · [Codice sorgente](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/survey-scope)
 
 *FAQ*
 
@@ -151,7 +151,7 @@ Perché a «avete una procedura» si risponde di sì anche quando la procedura �
 
 Da sola, e lo segnala. Accanto al nome dell'app c'è la sua versione. Quando ne è pronta una nuova, la scritta mostra tutt'e due — quella installata e quella in arrivo — con un punto verde: toccandola, l'app si ricarica aggiornata e i vostri dati restano dove sono. Altrimenti la versione nuova entra comunque alla prossima apertura. Se l'app è stata installata prima che esistesse questo avviso, la prima volta va fatto a mano: si chiudono tutte le finestre dell'app e la si riapre; se accanto al nome la versione non compare ancora, si ricarica la pagina con Ctrl+F5, o ⌘⇧R su Mac. Da lì in poi provvede l'app.
 
-### E per toglierla?
+### Come si rimuove l'app?
 
 La rimozione la fa il sistema, non l'app: nessun sito può disinstallarsi da solo, ed è una buona regola. Dentro l'app installata, accanto al nome, c'è «Installata»: toccandolo, l'app indica dov'è il comando sul vostro sistema. Un punto da sapere: con Chrome, Edge e Android togliere l'app lascia i dati dove sono, e cancellare i dati lascia l'app dov'è; con Safari, su Mac, iPhone e iPad, l'app installata tiene dati propri, e rimuoverla può cancellarli. Se i dati non servono più, conviene esportare prima l'archivio.
 

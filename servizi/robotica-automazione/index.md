@@ -29,7 +29,7 @@ Quando l'acquisto precede l'analisi, si rischia di installare un'isola robotizza
 
 Nell'automazione industriale cominciamo quindi dall'analisi. Guardiamo dove si perde tempo, dove si sbaglia e dove un dato esiste già ma nessuno lo legge. Poi scegliamo cosa automatizzare — e cosa no.
 
-Lo sappiamo perché l'abbiamo fatto dall'interno, non come fornitori: anni nei sistemi informativi di due gruppi manifatturieri. Uno schedulatore di processo che arriva fino al bordo macchina. Un magazzino automatico dove una luce si accende sull'ubicazione giusta, invece di mandare l'operatore a cercare il codice su un elenco. Il monitoraggio della produzione preso dalle macchine. E un sistema che seguiva le manovie — i trasportatori aerei su cui i pezzi viaggiano appesi lungo la linea — per organizzare le commesse.
+Questo metodo viene dall'esperienza nei sistemi informativi di due gruppi manifatturieri, dove abbiamo realizzato diversi sistemi. Uno schedulatore di processo che arriva fino al bordo macchina. Un magazzino automatico dove una luce si accende sull'ubicazione giusta, invece di mandare l'operatore a cercare il codice su un elenco. Il monitoraggio della produzione preso dalle macchine. E un sistema che seguiva le manovie — i trasportatori aerei su cui i pezzi viaggiano appesi lungo la linea — per organizzare le commesse.
 
 #### Esperienza
 
@@ -37,7 +37,7 @@ Software e automazione per la manifattura dal 1997.
 
 #### Manifattura
 
-Anni dentro la produzione, non un progetto occasionale: schedulazione a bordo macchina, magazzini automatici, monitoraggio dei processi.
+Esperienza pluriennale nei sistemi di produzione: schedulazione a bordo macchina, magazzini automatici, monitoraggio dei processi.
 
 #### Tecnologia
 
@@ -45,11 +45,11 @@ Controllo macchina e raccolta dati poggiano sul nostro framework [DigiSense®](h
 
 *Un caso · Brighi Infissi, 2010*
 
-### Il preventivo con la trasmittanza dentro, in pochi click.
+### Un configuratore di infissi con dati tecnici e preventivo.
 
 Vendere un infisso vuol dire tenere insieme due linguaggi. Quello tecnico — la trasmittanza termica, gli strati di cui è fatto il vetro, le prestazioni — e quello commerciale, il prezzo. Chi sta davanti al cliente deve rispondere su tutti e due, e spesso deve chiamare l'ufficio tecnico e richiamare il giorno dopo.
 
-Per **Brighi Infissi** abbiamo costruito un configuratore di prodotto per la rete vendita. Era il 2010, dodici anni prima che G&G Technologies esistesse: lo stesso gruppo di persone, senza ancora questa insegna. Si scelgono le caratteristiche del serramento e ne esce un preventivo grafico: il disegno dell'infisso, i dati tecnici e le condizioni commerciali, insieme. In pochi click, davanti al cliente.
+Per **Brighi Infissi** abbiamo costruito un configuratore di prodotto per la rete vendita. Era il 2010, dodici anni prima della fondazione di G&G Technologies: il gruppo di persone era lo stesso. Si scelgono le caratteristiche del serramento e ne esce un preventivo grafico: il disegno dell'infisso, i dati tecnici e le condizioni commerciali. Il venditore lo prepara davanti al cliente.
 
 > Il Sig. Geminiani lo conosco da diversi anni; è prima di tutto una splendida persona; grandissimo conoscitore del mondo informatico e un vero artigiano nel suo campo. Geniale e visionario […]. Ogni conversazione con lui ti lascia sempre con qualcosa in più e per questo, e per la sua umanità, lo consiglio e lo stimo.
 
@@ -87,11 +87,11 @@ Misurare prima di intervenire: dove sono davvero i fermi, gli scarti e i tempi m
 
 ### Robotica di servizio e assistenza domiciliare
 
-Robot che stanno in casa, non in fabbrica: progettati per assistere persone fragili e anziane, e comandati a voce invece che da un pannello.
+Robot per l'ambiente domestico, progettati per assistere persone fragili e anziane, e comandati a voce invece che da un pannello.
 
 - Si comanda parlando, a voce
 - Integrazione con i sensori ambientali di casa
-- Progettazione elettronica e firmware in casa nostra
+- Progettazione interna di elettronica e firmware
 
 *Come lavoriamo*
 
@@ -139,7 +139,7 @@ Che la macchina è al servizio della persona che ci lavora, non il contrario: au
 
 ### Chi risponde della sicurezza della macchina?
 
-Il costruttore, o chi la mette sul mercato: la valutazione dei rischi e la marcatura sono sue. Noi facciamo il controllo, l'integrazione e i dati, e le logiche le scriviamo su quello che la valutazione ha stabilito, insieme a chi la firma. È così che la macchina resta conforme anche dopo che l'abbiamo automatizzata.
+Il costruttore, o chi la mette sul mercato: la valutazione dei rischi e la marcatura sono sue. Noi facciamo il controllo, l'integrazione e i dati, e le logiche le scriviamo su quello che la valutazione ha stabilito, insieme a chi la firma. Se l'automazione modifica la macchina in modo sostanziale, la valutazione va rifatta: lo si stabilisce prima di cominciare.
 
 ### Di chi è il codice a fine progetto?
 
@@ -151,21 +151,21 @@ Quasi tutti i lavori sono coperti da accordi di riservatezza, e li rispettiamo, 
 
 ### Quanto dura un intervento del genere?
 
-Dipende dal processo, e una stima a scatola chiusa non varrebbe niente. L'analisi è la prima fase, ha una durata concordata prima di partire e finisce con un documento: cosa automatizzare, in che ordine e con che spesa. Da lì il preventivo è sul vostro processo, non su una media.
+Dipende dal processo, e senza un'analisi una stima non sarebbe attendibile. L'analisi è la prima fase, ha una durata concordata prima di partire e finisce con un documento: cosa automatizzare, in che ordine e con che spesa. Il preventivo si basa su quel documento.
 
 *Insights*
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
+### [Manuali di macchina sempre aggiornati](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
 
-Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un documento che regge: la procedura da una parte, i valori che scadono dall'altra.
+Perché un manuale d'impianto smette di essere corretto, e come si organizza: le procedure nel testo, i valori che cambiano in una tabella con la data.
 
-### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+### [Lo smartphone come sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
-Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 
-### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
+### [Durata dei dispositivi: i requisiti europei](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
 
 Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
 

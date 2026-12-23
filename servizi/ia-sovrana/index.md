@@ -113,7 +113,7 @@ Non sempre. Un fornitore con sede negli Stati Uniti resta soggetto alla legge st
 
 ### Posso usare Claude o ChatGPT in un'architettura sovrana?
 
-Sì, per i compiti in cui i dati personali vengono sostituiti con segnaposto prima dell'invio. Per i compiti su dati che devono restare in sede si usa un motore locale. Podz.AI consente di scegliere il motore per ciascun agente.
+Solo in parte. I due fornitori hanno sede negli Stati Uniti e restano soggetti a quella legge: si usano per i compiti in cui i dati personali vengono sostituiti con segnaposto prima dell'invio. Per gli altri si usa un motore locale o un fornitore europeo. Podz.AI consente di scegliere il motore per ciascun agente.
 
 ### Dove sviluppate il vostro software?
 
@@ -125,7 +125,7 @@ Nella Repubblica di San Marino, dove G&G Technologies ha sede. Con un'architettu
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
 ### [Dove stanno i dati di un'app nel browser](https://ggtechnologies.sm/insights/app-nel-browser-dati/)
 

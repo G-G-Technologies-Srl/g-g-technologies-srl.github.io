@@ -5,24 +5,23 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-08-11
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/insights/durabilita-per-progetto/
 translation: https://ggtechnologies.sm/en/insights/durability-by-design/index.md
 tags: [wearable, robotica]
 ---
 
-# La durata dell'hardware non è più una promessa. È un requisito con una data.
+# I requisiti europei sulla durata dei dispositivi elettronici.
 
-Tre norme europee convergono sullo stesso punto, con soglie numeriche e scadenze. Poi sette decisioni da prendere in fase di progetto, non dopo.
+Ecodesign, diritto alla riparazione e batterie: che cosa chiedono le norme, con soglie e scadenze, e sette decisioni da prendere in fase di progetto.
 
 *Per chi progetta dispositivi elettronici, o li mette sul mercato europeo.*
 
-Il 31 luglio 2026 è passato da poco, e per chi progetta hardware ha cambiato una cosa: la durata di un dispositivo non è più una scelta etica del produttore. È un requisito con una data.
+Nell'Unione europea la durata di un dispositivo elettronico è ormai un requisito di progetto, con soglie numeriche, scadenze e un punteggio di riparabilità sull'etichetta. Il 31 luglio 2026 è scaduto anche il termine per recepire la direttiva sul diritto alla riparazione.
 
-Fino a ieri, «quanto dura» era una promessa commerciale. Si scriveva nella brochure, si sottintendeva nel prezzo, e nessuno la verificava. Da adesso è un parametro di progetto, con soglie numeriche, scadenze e un punteggio stampato sull'etichetta.
+Questo articolo descrive le norme su ecodesign, riparazione e batterie, e indica le decisioni che chi progetta hardware deve prendere prima di definire l'architettura del prodotto.
 
-Vale la pena metterlo in fila, perché tre norme diverse si stanno sovrapponendo su questo punto, e ciascuna arriva da una direzione differente.
-
-## I numeri che non si discutono
+## I dati sui rifiuti elettronici
 
 Il *Global E-Waste Monitor 2024* — la quarta edizione, pubblicata da UNITAR e ITU il 20 marzo 2024 — misura quanto rifiuto elettronico il mondo produce e quanto ne recupera.
 
@@ -30,13 +29,11 @@ Nel 2022 il pianeta ha generato **62 milioni di tonnellate** di rifiuti da appar
 
 C'è anche una cifra economica: circa **62 miliardi di dollari** di materie prime recuperabili non risultano contabilizzati.
 
-Sono numeri che si citano spesso, di solito per concludere che bisogna riciclare di più. È la conclusione sbagliata, o meglio, quella che arriva troppo tardi. Il riciclo agisce a fine vita, quando il prodotto è già stato progettato, venduto e buttato. La leva che conta sta all'inizio: quanto a lungo quel dispositivo resta utile.
+Sono numeri che si citano spesso, di solito per concludere che bisogna riciclare di più. Il riciclo però interviene solo a fine vita. Le norme europee più recenti agiscono prima, sulla durata del dispositivo, e la stabiliscono in fase di progetto.
 
-È esattamente il punto su cui il legislatore europeo ha smesso di fare raccomandazioni e ha iniziato a scrivere requisiti.
+## Le norme e le date di applicazione
 
-## Tre regimi, tre date
-
-Non è una norma sola, ed è questo che rende la materia scivolosa. Tre atti diversi convergono sullo stesso oggetto, con obblighi che ricadono su soggetti diversi.
+Le norme sono più d'una, e i loro obblighi ricadono su soggetti diversi.
 
 | Norma | Da quando si applica | Che cosa impone |
 |---|---|---|
@@ -49,7 +46,7 @@ I primi due sono regolamenti: si applicano direttamente, uguali in tutta l'Union
 
 ## Cosa chiede l'ecodesign, in concreto
 
-Il Regolamento 2023/1670 riguarda telefoni cellulari, telefoni cordless e tablet. Ma i requisiti che stabilisce sono la migliore descrizione disponibile di che cosa l'Unione intende per «dispositivo progettato per durare», e vale la pena leggerli anche per un prodotto che non rientra in quelle categorie: è la direzione, non l'eccezione.
+Il Regolamento 2023/1670 riguarda telefoni cellulari, telefoni cordless e tablet. Ma i requisiti che stabilisce sono la migliore descrizione disponibile di che cosa l'Unione intende per «dispositivo progettato per durare», e vale la pena leggerli anche per un prodotto che non rientra in quelle categorie, perché indicano la direzione della normativa europea.
 
 I punti che cambiano il progetto:
 
@@ -59,11 +56,11 @@ I punti che cambiano il progetto:
 - **I riparatori professionali devono avere accesso equo** al software e al firmware necessari alla riparazione.
 - Il dispositivo deve resistere a cadute, graffi, polvere e acqua secondo soglie definite.
 
-E poi c'è la parte che si vede: sull'etichetta energetica compare un **punteggio di riparabilità da A a E**, con A che indica il prodotto più riparabile. Finisce nella banca dati pubblica EPREL, quindi è confrontabile.
+Sull'etichetta energetica compare un **punteggio di riparabilità da A a E**, con A che indica il prodotto più riparabile. Finisce nella banca dati pubblica EPREL, quindi è confrontabile.
 
-Un punteggio confrontabile e pubblico è una cosa diversa da un obbligo di legge. Un obbligo si rispetta o no; un punteggio mette il prodotto accanto ai concorrenti su uno scaffale, e la lettera che ottiene dipende da decisioni prese in fase di progetto, anni prima.
+Il punteggio permette quindi di confrontare il prodotto con quelli dei concorrenti, e dipende da decisioni prese in fase di progetto.
 
-## Il vincolo che si sottovaluta è il software
+## Gli aggiornamenti software per cinque anni
 
 Fra tutti i requisiti, quello che pesa di più sul modo di lavorare è il meno appariscente: cinque anni di aggiornamenti dopo l'ultima unità venduta.
 
@@ -73,21 +70,21 @@ Se un modello resta a catalogo tre anni, quell'obbligo copre otto anni dal lanci
 
 Da qui una regola di progetto che vale la pena scrivere prima di iniziare: **la funzione essenziale del dispositivo deve funzionare senza rete.** Il cloud può aggiungere, non può essere il presupposto. È lo stesso principio che ci porta a far girare i modelli a bordo o in sede invece che su server di altri — e vale per la durata quanto per la riservatezza.
 
-## La batteria decide quanto vive il prodotto
+## La batteria sostituibile dall'utente
 
 Il 18 febbraio 2027 è la data più vicina fra quelle ancora aperte, ed è quella che tocca più direttamente il disegno meccanico.
 
-Dal Regolamento (UE) 2023/1542, le batterie portatili devono essere **facilmente rimovibili e sostituibili dall'utente finale**, senza strumenti speciali, solventi, calore o competenze professionali. Chi progetta un involucro incollato ha poco più di un anno per cambiare approccio.
+Dal Regolamento (UE) 2023/1542, le batterie portatili devono essere **facilmente rimovibili e sostituibili dall'utente finale**, senza strumenti speciali, solventi, calore o competenze professionali. Il termine riguarda anche i prodotti già in progettazione: un involucro incollato va rivisto prima di quella data.
 
-Non è una questione di conformità e basta. Nella maggior parte dei dispositivi portatili la batteria è il primo componente a esaurirsi: molto prima del processore, dello schermo o dei sensori. Un prodotto in cui la batteria non si cambia ha una vita utile pari a quella della sua cella, qualunque cosa dica il resto della scheda tecnica.
+La scelta incide anche sulla durata del prodotto. Nella maggior parte dei dispositivi portatili la batteria è il primo componente a esaurirsi: molto prima del processore, dello schermo o dei sensori. Un prodotto in cui la batteria non si cambia ha una vita utile pari a quella della sua cella, qualunque cosa dica il resto della scheda tecnica.
 
 Nei dispositivi indossabili in ambito medicale questo si intreccia con altri vincoli — tenuta all'acqua, sterilizzabilità, dimensioni — che spingono nella direzione opposta. È un compromesso ingegneristico vero, e non ha una soluzione di catalogo: va deciso a monte, sapendo che cosa si sta scambiando con cosa.
 
 ## Cosa la direttiva non copre
 
-Qui serve onestà, perché intorno al diritto alla riparazione circola più entusiasmo di quanto il testo giustifichi.
+La direttiva sul diritto alla riparazione ha un campo di applicazione più limitato di quanto spesso si legga.
 
-L'estensione di garanzia — **dodici mesi in più** quando si sceglie la riparazione invece della sostituzione — si applica ai beni di consumo in generale. Quella è larga.
+L'estensione di garanzia — **dodici mesi in più** quando si sceglie la riparazione invece della sostituzione — si applica ai beni di consumo in generale.
 
 L'obbligo del produttore di riparare in tempi e a costi ragionevoli, invece, **vale solo per i prodotti già coperti da requisiti di riparabilità europei**, elencati nell'Allegato II della direttiva. Oggi sono, fra gli altri, lavatrici e lavasciuga, lavastoviglie, frigoriferi, display elettronici, server e prodotti per l'archiviazione dati, telefoni cellulari e cordless, tablet, asciugatrici. Le batterie di biciclette e monopattini elettrici entrano dal 18 febbraio 2027.
 
@@ -97,15 +94,15 @@ Tre limiti che è meglio conoscere prima di costruirci sopra una strategia:
 2. **Il recepimento è disomogeneo.** Al 30 luglio 2026 solo una minoranza di Stati membri aveva notificato alla Commissione di aver completato il recepimento. Chi vende in più paesi, per un po', avrà obblighi diversi in ciascuno.
 3. **Gli strumenti di supporto arrivano dopo.** La piattaforma europea per la riparazione avrà l'interfaccia comune entro il 31 luglio 2027 e sarà pienamente operativa dal 1° gennaio 2028. Le misure nazionali di incentivo vanno notificate entro il 31 luglio 2029.
 
-## San Marino, e perché non cambia niente
+## Le regole per chi progetta da San Marino
 
-Progettiamo dalla Repubblica di San Marino, che non è uno Stato membro dell'Unione. Ci viene chiesto spesso se questo cambi qualcosa. Non lo cambia, e la ragione è semplice.
+Progettiamo dalla Repubblica di San Marino, che non è uno Stato membro dell'Unione. Gli obblighi per i prodotti destinati al mercato europeo restano gli stessi.
 
-La normativa di prodotto europea si applica in base a **dove il prodotto viene immesso sul mercato**, non a dove è stato disegnato. Un dispositivo destinato a un cliente in Italia, in Germania o in Francia deve rispettare quei requisiti a prescindere dalla sede di chi l'ha progettato. Ragionare al contrario è un errore che si paga alla fine, quando il prodotto è finito e cambiare l'involucro costa quanto rifarlo.
+La normativa di prodotto europea si applica in base a **dove il prodotto viene immesso sul mercato**, non a dove è stato disegnato. Un dispositivo destinato a un cliente in Italia, in Germania o in Francia deve rispettare quei requisiti a prescindere dalla sede di chi l'ha progettato.
 
 ## Sette decisioni da prendere in fase di progetto
 
-Non sono adempimenti da spuntare a valle. Sono scelte che, se prese dopo, costano un riprogetto.
+Prese a progetto concluso, queste decisioni richiedono di rivedere il prodotto.
 
 1. **Decidere la vita utile del prodotto prima dell'architettura**, e scriverla. Da quel numero discendono batteria, ricambi, aggiornamenti e costo di manutenzione.
 2. **Rendere la batteria sostituibile**, o accettare consapevolmente che la vita del prodotto sia quella della cella. Se il vincolo è reale — tenuta, dimensioni, sterilizzazione — va messo per iscritto insieme a ciò che costa.
@@ -117,11 +114,11 @@ Non sono adempimenti da spuntare a valle. Sono scelte che, se prese dopo, costan
 
 ## Cosa significa per come lavoriamo
 
-Non abbiamo una scorciatoia da vendere su questo. La conformità a queste norme non è un modulo da compilare: è il risultato di decisioni prese nelle prime settimane di un progetto, quando ancora sembra che ci sia tempo per tutto.
+La conformità a queste norme dipende da decisioni prese nelle prime settimane di un progetto, e per questo le affrontiamo all'inizio.
 
-Quello che possiamo dire è come lo affrontiamo. DigiSense®, il framework su cui costruiamo le implementazioni con sensori, AI e robot, tiene separati l'acquisizione dei dati, l'elaborazione e il controllo della macchina. Non è nato per la durabilità — è nato perché tre livelli distinti si aggiornano indipendentemente. Ma l'effetto è quello: un modulo che cambia non trascina con sé gli altri, e un prodotto che deve restare aggiornato per otto anni ne guadagna.
+DigiSense®, il framework su cui costruiamo le implementazioni con sensori, AI e robot, tiene separati l'acquisizione dei dati, l'elaborazione e il controllo della macchina. I tre livelli si aggiornano in modo indipendente: un modulo si può sostituire senza modificare gli altri, e questo facilita la manutenzione di un prodotto che deve restare aggiornato per anni.
 
-Se state progettando un dispositivo, o ne avete uno a catalogo che dovrà rientrare in queste regole, la conversazione utile è presto e su carta: quale vita utile state promettendo, e che cosa nel progetto attuale la contraddice.
+Se state progettando un dispositivo, o ne avete uno a catalogo che dovrà rientrare in queste regole, possiamo esaminare insieme la vita utile prevista e le parti del progetto da adeguare.
 
 ## Fonti
 

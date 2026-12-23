@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il corso*
 
-## I dati di reparto ci sono già. Il corso insegna a leggerli.
+## Come leggere e usare i dati di reparto.
 
 Esportazioni delle macchine, registri e fogli di reparto contengono informazioni che raramente vengono lette per intero. Il corso mostra come ordinarle, analizzarle e trasformarle in un rapporto ripetibile.
 
@@ -113,7 +113,7 @@ Si apre con la verifica dell'applicazione e prosegue con il secondo modulo. Al t
 
 ### Servono dati della mia azienda?
 
-No. Le esercitazioni si svolgono su file di produzione forniti in aula; chi desidera può applicare il metodo ai propri dati nel rispetto dei criteri del corso di base.
+No. Le esercitazioni si svolgono su file di produzione forniti in aula; chi desidera può applicare il metodo a dati propri, purché privi di dati personali e di informazioni riservate.
 
 ### Serve conoscere un linguaggio di programmazione?
 

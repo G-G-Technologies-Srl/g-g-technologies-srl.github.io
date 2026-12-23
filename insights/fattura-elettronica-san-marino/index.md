@@ -18,7 +18,7 @@ Chi è obbligato, com'è fatto il file, i termini e le sanzioni, dal decreto e d
 
 Dal 1° ottobre 2026 un'azienda sammarinese può emettere la fattura elettronica anche verso un cliente sammarinese: è la fatturazione elettronica interna. Dal 1° gennaio 2027, per chi ha dichiarato almeno 100.000 € di ricavi, diventa un obbligo. Con l'Italia la fattura elettronica esiste dal 2021: ora arriva anche nelle operazioni interne alla Repubblica.
 
-Il cambiamento è più grande di quanto sembri. Una fattura scartata dal sistema si considera non emessa. Il termine per trasmetterla si conta da un fatto preciso: la consegna dei beni, la fine del servizio o il pagamento. E il cliente che non la riceve ha un obbligo suo.
+Le nuove regole hanno conseguenze pratiche. Una fattura scartata dal sistema si considera non emessa. Il termine per trasmetterla si conta da un fatto preciso: la consegna dei beni, la fine del servizio o il pagamento. E il cliente che non la riceve ha un obbligo suo.
 
 Questo articolo ricostruisce cosa dicono il Decreto Delegato 133/2026 e le regole tecniche dell'Ufficio Tributario, e chiude con le cose da preparare entro dicembre. Le regole citate vengono dai testi ufficiali, elencati in fondo.
 
@@ -145,9 +145,9 @@ G&G Technologies è un'azienda sammarinese, e queste regole le abbiamo lette per
 
 Per la fatturazione elettronica interna fa il lavoro descritto in questo articolo. Sceglie le regole del file dalla coppia dei paesi, scrive il codice destinatario a sette zeri, la natura N4 e il nome del file con il COE a cinque cifre, e un nome già usato non torna. Chiede il tipo merce una volta per documento, quindi beni e servizi non finiscono nella stessa fattura. Calcola il termine di trasmissione e lo mostra accanto al documento. Dagli acquisti rileva la fattura di un fornitore sammarinese che non arriva, e prepara la bozza dell'autofattura. Verso un paese senza formato elettronico non produce un file, e lo dice.
 
-I limiti sono dichiarati nella sua scheda. L'applicazione non trasmette: il file si carica su TribWeb, come per le fatture verso l'Italia. Non si occupa della conservazione e non firma digitalmente. Gira nel browser, e i dati dei clienti restano sul computer di chi la usa.
+I limiti sono dichiarati nella sua scheda. L'applicazione non trasmette: il file si carica su TribWeb, come per le fatture verso l'Italia. Non si occupa della conservazione e non firma digitalmente. Funziona nel browser, e i dati dei clienti restano sul computer di chi la usa.
 
-Se il gestionale che usate già deve essere adeguato alle nuove regole, o avete un flusso che l'app non copre, si parte da lì: progettiamo e realizziamo anche software su misura.
+Se il gestionale che usate già deve essere adeguato alle nuove regole, o avete un flusso che l'app non copre, scriveteci: progettiamo e realizziamo anche software su misura.
 
 ## Fonti
 

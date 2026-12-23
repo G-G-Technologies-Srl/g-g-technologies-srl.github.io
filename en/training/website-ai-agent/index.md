@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/training/website-ai-agent/
 translation: https://ggtechnologies.sm/formazione/sito-web-agente-ai/index.md
 ---
 
-# Your website online in two sessions, and a group of agents to look after it.
+# Creating and running the company website with a group of AI agents.
 
 *Course · Agents by function*
 
@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *What you keep*
 
-## At the end of the course, the website is yours and it works.
+## The results you keep at the end of the course.
 
 Every session ends with a result you can see, and everything stays on your own accounts: GitHub, Google, Claude. With the course materials — brief, service guide, checklists — every step can be repeated independently.
 
@@ -59,13 +59,13 @@ The editorial plan for the quarter, the first article published and a scheduled 
 
 *The working group*
 
-## Four roles working on the website, one person who decides.
+## The roles of the agents that work on the website.
 
 Each role is a Claude skill: written instructions the agent follows in every session. They remain yours and improve over time, because a correction requested twice becomes a rule.
 
 *The person in charge*
 
-### You decide, the agents carry out.
+### Decisions and publication stay with you.
 
 The agents propose, prepare and check; you review and publish with GitHub Desktop. Publishing credentials stay on your computer, and every change is recorded in the history of the website.
 
@@ -89,15 +89,15 @@ Chooses one search for each page, looks after structured data and Search Console
 
 *The course*
 
-## A website of your own, updated by you, at almost no cost.
+## A company website you run independently.
 
 The course teaches how to set up, in Claude Cowork, a group of agents that builds the website, updates it and positions it according to written rules. The site is static, that is, made of ready-made pages, and is published on GitHub Pages: by the end of the first session it is already online.
 
-**Savings.** Hosting and statistics are free; a new page or an article needs no paid outside work. What remains is the Claude Pro subscription and, if you wish, the domain.
+**Running costs.** Hosting and statistics are free; a new page or an article needs no paid outside work. What remains is the Claude Pro subscription and, if you wish, the domain.
 
-**Speed.** A change is requested and goes live within the same hour.
+**Making changes.** A simple change, such as opening hours or a text, is requested from the agent, checked in preview and published.
 
-**Precision.** The change is described by the person who knows the business, and reaches the website exactly as it was intended.
+**Control over content.** The content is decided by the person who knows the business, who reviews it before publication.
 
 **Who it is for.** Owners, professionals and communication managers. No programming experience is required.
 

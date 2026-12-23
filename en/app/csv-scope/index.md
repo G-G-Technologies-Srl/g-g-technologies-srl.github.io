@@ -115,13 +115,13 @@ It is the same way of building, on a small case. Processing on the machine of wh
 
 On its own, and it tells you. Next to the app's name is its version. When a new one is ready the line shows both — the one you have and the one coming — with a green dot: tap it, the app reloads updated and your data stays where it is. If you do not tap it, the new version comes in at the next opening anyway. If you installed the app before this notice existed, the first time is by hand: close every window of the app and open it again; if the version still does not show next to the name, reload the page with Ctrl+F5, or ⌘⇧R on a Mac. From then on the app takes care of it.
 
-### And to remove it?
+### How is the app removed?
 
 Removing it is the system's job, not the app's: no website can uninstall itself, and that is a good rule. Inside the installed app, next to its name, there is «Installed»: tap it and it tells you where the command is on your system. One point worth knowing: with Chrome, Edge and Android removing the app leaves the data where it is, and deleting the data leaves the app where it is; with Safari, on Mac, iPhone and iPad, the installed app keeps data of its own, and removing it may delete them. If you no longer need the data, export the archive first.
 
 ## Need the same thing, built for you?
 
-If you have a stream of measurements to read or process and this app is not enough, describe the case to us. A person from the team answers, not an automated reply.
+If you have a stream of measurements to read or process and this app is not enough, describe the case to us. A person from the team will answer.
 
 - [Email us](mailto:info@ggtechnologies.sm?subject=CSV%20Scope%20%E2%80%94%20custom%20tooling%20for%20measurement%20data)
 - [Call us](tel:+3780549900824)

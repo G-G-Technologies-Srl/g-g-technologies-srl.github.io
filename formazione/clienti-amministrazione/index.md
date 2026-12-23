@@ -117,7 +117,7 @@ No. Il metodo si applica ai documenti che qualunque gestionale produce: esportaz
 
 ### Posso caricare fatture reali?
 
-Solo nel rispetto dei criteri del corso di base. In aula si lavora su documenti di esercitazione.
+No. Claude Pro e ChatGPT Plus sono piani personali, e nel corso si usano solo documenti di esercitazione. Per le fatture dei clienti servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/).
 
 ### Come mi iscrivo?
 

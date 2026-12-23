@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The course*
 
-## The assistant reads and compares. Signing stays with the accountable person.
+## Analysing and comparing contracts with an AI assistant.
 
 A contract spreads obligations, deadlines and risks over many pages. The course teaches how to extract them, compare them with the organisation's own terms and prepare a draft for review.
 
@@ -127,7 +127,7 @@ By writing to info@ggtechnologies.sm with the format and the number of participa
 
 ### [Website, SEO and blog with AI](https://ggtechnologies.sm/en/training/website-ai-agent/)
 
-A group of AI agents for website, SEO and blog, at almost no running cost.
+A group of AI agents to create and run website, SEO and blog, with free hosting.
 
 ### [Training](https://ggtechnologies.sm/en/training/)
 

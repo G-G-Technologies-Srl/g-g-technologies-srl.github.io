@@ -29,7 +29,7 @@ When the purchase comes before the analysis, the risk is a robotic island that w
 
 In industrial robotics we therefore start with the analysis. We look at where time is lost, where mistakes happen, and where a piece of data already exists but nobody reads it. Then we decide what to automate — and what to leave alone.
 
-We know because we did it from the inside, not as suppliers: years inside the information systems of two manufacturing groups. A process scheduler that reached down to the machine itself. An automated warehouse where a light comes on at the right location, instead of sending somebody to look a code up on a list. Production monitoring taken from the machines. And a system that followed the overhead conveyors — the lines parts travel along, hanging — to organise the work orders.
+This method comes from experience in the information systems of two manufacturing groups, where we built several systems. A process scheduler that reached down to the machine itself. An automated warehouse where a light comes on at the right location, instead of sending somebody to look a code up on a list. Production monitoring taken from the machines. And a system that followed the overhead conveyors — the lines parts travel along, hanging — to organise the work orders.
 
 #### Experience
 
@@ -37,7 +37,7 @@ Software and automation for manufacturers since 1997.
 
 #### Manufacturing
 
-Years inside production, not the occasional project: scheduling at the machine, automated warehouses, process monitoring.
+Many years of experience in production systems: scheduling at the machine, automated warehouses, process monitoring.
 
 #### Technology
 
@@ -45,11 +45,11 @@ Machine control and data collection sit on our [DigiSense®](https://ggtechnolog
 
 *A case · Brighi Infissi, 2010*
 
-### The quote with the thermal figures in it, in a few clicks.
+### A window configurator with technical data and quotation.
 
 Selling a window means holding two languages together. The technical one — thermal transmittance, the layers the glazing is made of, performance — and the commercial one, the price. Whoever is sitting in front of the customer has to answer on both, and often has to call the technical office and come back the next day.
 
-For **Brighi Infissi** we built a product configurator for the sales network. That was 2010, twelve years before G&G Technologies existed: the same group of people, without this name on the door. You pick the features of the window and out comes a graphical quote: the drawing, the technical figures and the commercial terms, together. In a few clicks, in front of the customer.
+For **Brighi Infissi** we built a product configurator for the sales network. That was 2010, twelve years before G&G Technologies was founded: the group of people was the same. You pick the features of the window and out comes a graphical quote: the drawing, the technical figures and the commercial terms. The salesperson prepares it in front of the customer.
 
 > I have known Mr Geminiani for several years; above all he is a wonderful person; someone who knows the world of IT inside out and a true craftsman in his field. Brilliant and visionary […]. Every conversation with him leaves you with something more, and for that, and for his humanity, I recommend and respect him.
 
@@ -87,7 +87,7 @@ Measure before acting: where the stoppages, scrap and idle time actually are.
 
 ### Service robots and home care
 
-Robots that live in a house, not in a factory: designed to assist frail and elderly people, and driven by voice rather than by a control panel.
+Robots for the home, designed to assist frail and elderly people, and driven by voice rather than by a control panel.
 
 - Driven by voice, spoken aloud
 - Integration with the home's ambient sensors
@@ -139,7 +139,7 @@ That the machine serves the person working with it, not the other way round: aut
 
 ### Who answers for the machine's safety?
 
-The builder, or whoever places it on the market: the risk assessment and the marking are theirs. We do the control, the integration and the data, and we write the logic on what the assessment established, alongside whoever signs it. That is how the machine stays compliant once we have automated it.
+The builder, or whoever places it on the market: the risk assessment and the marking are theirs. We do the control, the integration and the data, and we write the logic on what the assessment established, alongside whoever signs it. If the automation changes the machine substantially, the assessment has to be repeated: this is settled before work starts.
 
 ### Who owns the code at the end of the project?
 
@@ -151,21 +151,21 @@ Our work sits under confidentiality agreements and we keep them, as we will keep
 
 ### How long does a typical project take?
 
-It depends on the process, and an estimate made sight unseen would be worth nothing. Process analysis is the first phase, its duration is agreed before we start, and it ends with a document: what to automate, in what order and at what cost. From there the quote is about your process, not about an average.
+It depends on the process, and without an analysis an estimate would not be reliable. Process analysis is the first phase, its duration is agreed before we start, and it ends with a document: what to automate, in what order and at what cost. The quote is based on that document.
 
 *Insights*
 
 ## Technical analysis on the same subject.
 
-### [The manual ages before the machine](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
+### [Keeping machine manuals up to date](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
 
-Why a plant manual goes wrong in a single line, and how to assemble one that holds: the procedure on one side, the values that expire on the other.
+Why a plant manual stops being correct, and how to organise it: the procedures in the text, the values that change in a table with a date on it.
 
-### [The phone you already own is your first sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
+### [The smartphone as a sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
 
-Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 
-### [Hardware longevity has become a requirement](https://ggtechnologies.sm/en/insights/durability-by-design/)
+### [Device longevity: the European requirements](https://ggtechnologies.sm/en/insights/durability-by-design/)
 
 Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
 

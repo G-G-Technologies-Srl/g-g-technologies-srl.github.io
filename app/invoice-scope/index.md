@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/app/invoice-scope/
 translation: https://ggtechnologies.sm/en/app/invoice-scope/index.md
 ---
 
-# Le fatture restano sul vostro computer.
+# Fatture elettroniche preparate sul vostro computer.
 
 *App gratuita, codice pubblico*
 
@@ -22,7 +22,7 @@ Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copi
 
 *Il punto di partenza*
 
-## I dati dei clienti sono quelli da tenere in casa.
+## Fatturazione elettronica con i dati dei clienti in azienda.
 
 Per emettere una fattura elettronica si usa di solito un servizio online: l'anagrafica dei clienti, i prezzi praticati e lo storico delle vendite vengono caricati sui server di chi offre il servizio.
 
@@ -203,7 +203,7 @@ Si aggiorna da sola: quando è pronta una versione nuova, accanto al nome compar
 
 ## Vi serve la stessa cosa, su misura?
 
-Se avete un flusso di documenti da emettere o da controllare e questa app non basta, descriveteci il caso. Risponde una persona del team, non un messaggio automatico.
+Se avete un flusso di documenti da emettere o da controllare e questa app non basta, descriveteci il caso. Vi risponde una persona del team.
 
 - [Scriveteci](mailto:info@ggtechnologies.sm?subject=Invoice%20Scope%20%E2%80%94%20strumenti%20su%20misura%20per%20i%20documenti%20fiscali)
 - [Chiamateci](tel:+3780549900824)

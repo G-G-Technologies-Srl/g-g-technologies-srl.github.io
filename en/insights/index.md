@@ -23,7 +23,7 @@ Software · 4 December 2026
 
 Switching accounts costs attention, confidentiality and order. A day with one profile for each activity shows how to win them back, and where to start.
 
-Gian Angelo Geminiani · 9 minute read
+Gian Angelo Geminiani · 8 minute read
 
 Software · AI
 
@@ -81,7 +81,7 @@ From 2027 domestic e-invoicing is mandatory in San Marino above €100,000 in re
 
 Organisation · 18 September 2026
 
-#### [Planning a project that does not slip](https://ggtechnologies.sm/en/insights/project-planning/)
+#### [Project estimates and planning](https://ggtechnologies.sm/en/insights/project-planning/)
 
 Why project estimates are almost always optimistic, what research has measured, and seven planning habits for small companies and professional firms.
 
@@ -93,51 +93,51 @@ Why project estimates are almost always optimistic, what research has measured, 
 
 Measurement · 12 August 2026
 
-#### [A number is not a measurement](https://ggtechnologies.sm/en/insights/number-or-measurement/)
+#### [Indicators and measurements](https://ggtechnologies.sm/en/insights/number-or-measurement/)
 
-What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
+What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
 
-21 minute read · Wearables · AI
+20 minute read · Wearables · AI
 
 Design · 11 August 2026
 
-#### [The manual ages before the machine](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
+#### [Keeping machine manuals up to date](https://ggtechnologies.sm/en/insights/documentation-that-ages-well/)
 
-Why a plant manual goes wrong in a single line, and how to assemble one that holds: the procedure on one side, the values that expire on the other.
+Why a plant manual stops being correct, and how to organise it: the procedures in the text, the values that change in a table with a date on it.
 
-10 minute read · Automation · Robotics
+9 minute read · Automation · Robotics
 
 Autonomous agents · 11 August 2026
 
-#### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+#### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 
-10 minute read · AI · Automation
+8 minute read · AI · Automation
 
 Design · 11 August 2026
 
-#### [The phone you already own is your first sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
+#### [The smartphone as a sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
 
-Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 
-10 minute read · Robotics · Automation
+9 minute read · Robotics · Automation
 
 Design · 11 August 2026
 
-#### [Hardware longevity has become a requirement](https://ggtechnologies.sm/en/insights/durability-by-design/)
+#### [Device longevity: the European requirements](https://ggtechnologies.sm/en/insights/durability-by-design/)
 
 Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
 
-10 minute read · Wearables · Robotics
+9 minute read · Wearables · Robotics
 
 AI Act · 7 August 2026
 
 #### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-14 minute read · AI
+12 minute read · AI
 
 *How they are written*
 

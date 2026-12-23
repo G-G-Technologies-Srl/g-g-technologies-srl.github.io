@@ -23,9 +23,9 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il punto di partenza*
 
-## I dati su cui servirebbe l'AI sono quelli che non possono uscire.
+## Usare l'AI sui dati che devono restare in azienda.
 
-Molte aziende si fermano davanti all'AI per un motivo solo: i dati su cui servirebbe usarla sono proprio quelli che non possono uscire. Cartelle cliniche, contratti, progetti, dati di clienti e fornitori.
+Molte aziende rinunciano all'AI perché i dati su cui sarebbe utile devono restare in sede: cartelle cliniche, contratti, progetti, dati di clienti e fornitori.
 
 La soluzione è un modello linguistico (in inglese LLM) eseguito dentro la vostra infrastruttura, da cui i documenti non escono: è questo il significato di *on-premise* e di *self-hosted*. È il principio su cui è costruito Podz.AI, ed è lo stesso che applichiamo nei progetti su misura. Per il GDPR la conseguenza è pratica: il trasferimento verso un fornitore esterno non avviene, e la valutazione dei rischi si semplifica.
 
@@ -43,13 +43,13 @@ Podz.AI, la postazione di lavoro con intelligenza artificiale; Titanium AI, in a
 
 *La prova · Podz.AI*
 
-### Il metodo descritto in questa pagina è un programma da provare.
+### Podz.AI applica il metodo descritto in questa pagina.
 
 Tutto quello che sta scritto qui sopra — il modello eseguito dentro la vostra infrastruttura, i documenti che non la lasciano, i dati personali mascherati quando serve il cloud — è già dentro un programma che potete installare.
 
-Si chiama **Podz.AI**, è il nostro prodotto, e la prova dura trenta giorni. Si scarica, gli si affidano i documenti e si osserva cosa fa. Se qualcuno vi presenta l'AI on-premise, provare quello che ha costruito è il modo più rapido di capire se sa costruirla.
+Si chiama **Podz.AI**, è il nostro prodotto, e la prova dura trenta giorni. La prova vi permette di valutare il nostro lavoro sui vostri documenti, prima di affidarci un progetto.
 
-Anche lo [storico delle versioni](https://github.com/G-G-Technologies-Srl/digisense-releases/releases) è pubblico, insieme al listino. Da lì si vede da quanto tempo lo manteniamo, che è una cosa che un preventivo non dice.
+Anche lo [storico delle versioni](https://github.com/G-G-Technologies-Srl/digisense-releases/releases) è pubblico, insieme al listino. Lo storico mostra da quanto tempo il prodotto viene mantenuto.
 
 *Come si fa, in concreto*
 
@@ -81,7 +81,7 @@ L'AI legge i documenti e i gestionali dove stanno già, e lì restano.
 
 *Come lavoriamo*
 
-## La scelta fra locale, ibrido e cloud si fa a partire dai dati, non dalla tecnologia.
+## La scelta fra locale, ibrido e cloud si fa in base al tipo di dati.
 
 01
 
@@ -129,7 +129,7 @@ Sì, è la configurazione più comune. Si parte con tutto on-premise e si apre a
 
 ### Il mascheramento dei dati è sufficiente per la conformità?
 
-Da sola no, ed è una distinzione tecnica: ai fini del GDPR la valutazione di conformità è del titolare del trattamento, cioè di chi decide perché e come quei dati vengono usati. Quello che serve per farla lo documentiamo noi: quali campi vengono mascherati, cosa esce davvero e come verificarlo.
+Da solo no. Ai fini del GDPR la valutazione di conformità spetta al titolare del trattamento, cioè di chi decide perché e come quei dati vengono usati. Quello che serve per farla lo documentiamo noi: quali campi vengono mascherati, cosa esce davvero e come verificarlo.
 
 ### Dove vengono elaborati i miei dati, se siete a San Marino?
 
@@ -141,9 +141,9 @@ Sui vostri server. In un'architettura on-premise il modello viene eseguito nella
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 

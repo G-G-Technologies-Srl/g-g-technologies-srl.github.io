@@ -1,6 +1,6 @@
 ---
 title: "AI Act e GDPR: l'AI sui dati dei clienti — G&G Technologies"
-description: "Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito."
+description: "Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
@@ -11,19 +11,15 @@ translation: https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md
 tags: [ia]
 ---
 
-# Cosa si rischia davvero usando l'AI senza uno scudo sui dati.
+# AI Act, GDPR e legge 132/2025: i rischi dell'AI sui dati dei clienti.
 
-Le scadenze dell'AI Act, le sanzioni che sono già operative e i tre regimi che si sommano. Poi sette cose concrete da fare, in ordine.
+Le scadenze dell'AI Act, le sanzioni in vigore e le norme che si applicano insieme a chi tratta dati di clienti, con sette misure da adottare.
 
 *Per studi legali, commercialisti e aziende che trattano dati riservati.*
 
-Il 2 agosto 2026 è passato, e nella maggior parte degli studi non è successo niente.
+Dal 2 agosto 2026 si applicano nuovi obblighi dell'AI Act, mentre le scadenze per i sistemi ad alto rischio sono state rinviate al 2027 e al 2028. Il rinvio ha generato interpretazioni opposte: per alcuni chiunque usi ChatGPT rischia sanzioni da 35 milioni di euro, per altri ogni adempimento può attendere il 2027. Entrambe sono inesatte.
 
-Non è una buona notizia. È il segnale che una scadenza è stata letta come un adempimento formale, quando invece cambia il modo in cui si risponde a una domanda molto concreta: *dove sono finiti i dati del mio cliente?*
-
-Vale la pena mettere in fila i fatti, perché in queste settimane ho letto molta confusione — in entrambe le direzioni. C'è chi racconta multe da 35 milioni per chiunque apra ChatGPT, e chi ha concluso che, visto il rinvio delle regole sull'alto rischio, si può rimandare tutto al 2027.
-
-Nessuna delle due letture regge.
+Questo articolo indica quali obblighi sono già in vigore per chi usa l'intelligenza artificiale sui dati dei clienti, quali sanzioni sono previste e quali misure può adottare uno studio o un'azienda.
 
 ## Che cosa è cambiato, e che cosa no
 
@@ -31,18 +27,16 @@ L'AI Act — il Regolamento (UE) 2024/1689 — è entrato in vigore in blocco il
 
 Già applicabili da tempo:
 
-- Dal **2 febbraio 2025**: i divieti sulle pratiche vietate (art. 5) e l'obbligo in materia di **alfabetizzazione sull'IA** (art. 4). Quest'ultimo riguarda chiunque usi sistemi di IA nella propria organizzazione, a prescindere dal livello di rischio. Sì: anche lo studio di tre persone che usa un assistente generativo per le bozze.
-- Dal **2 agosto 2025**: gli obblighi per i modelli per finalità generali (GPAI), la governance nazionale e — questo è il punto — il **regime sanzionatorio dell'articolo 99**.
+- Dal **2 febbraio 2025**: i divieti sulle pratiche vietate (art. 5) e l'obbligo in materia di **alfabetizzazione sull'AI** (art. 4). Quest'ultimo riguarda chiunque usi sistemi di AI nella propria organizzazione, a prescindere dal livello di rischio. Vale quindi anche per uno studio di tre persone che usa un assistente generativo per le bozze.
+- Dal **2 agosto 2025**: gli obblighi per i modelli per finalità generali (GPAI), la governance nazionale e il **regime sanzionatorio dell'articolo 99**.
 
-Novità di poche settimane fa: il 27 luglio 2026 è entrato in vigore il **Regolamento (UE) 2026/1744**, l'*AI Omnibus*, che semplifica e in più punti riscrive l'AI Act. Ha spostato in avanti le regole sui sistemi ad alto rischio: quelli dell'Allegato III passano al **2 dicembre 2027**, quelli incorporati in prodotti già regolamentati al **2 agosto 2028**.
+Il 27 luglio 2026 è entrato in vigore il **Regolamento (UE) 2026/1744**, l'*AI Omnibus*, che semplifica e in più punti riscrive l'AI Act. Ha spostato in avanti le regole sui sistemi ad alto rischio: quelli dell'Allegato III passano al **2 dicembre 2027**, quelli incorporati in prodotti già regolamentati al **2 agosto 2028**.
 
-Da qui nasce l'equivoco. Il rinvio ha fatto titolo, e molti hanno letto "AI Act rimandato".
+Il rinvio non riguarda l'intero regolamento, per tre ragioni.
 
-Non è così, per tre ragioni.
+La prima: il rinvio riguarda una categoria specifica di sistemi. Gli **obblighi di trasparenza restano applicabili dal 2 agosto 2026** — informare le persone quando interagiscono con un sistema di AI, segnalare i contenuti generati o manipolati artificialmente. L'unica concessione è tecnica: per i sistemi generativi già sul mercato UE prima del 2 agosto 2026, la marcatura degli output leggibile da macchina slitta al 2 dicembre 2026.
 
-La prima: il rinvio riguarda una categoria specifica di sistemi. Gli **obblighi di trasparenza restano applicabili dal 2 agosto 2026** — informare le persone quando interagiscono con un sistema di IA, segnalare i contenuti generati o manipolati artificialmente. L'unica concessione è tecnica: per i sistemi generativi già sul mercato UE prima del 2 agosto 2026, la marcatura degli output leggibile da macchina slitta al 2 dicembre 2026.
-
-La seconda: l'Omnibus non ha solo rinviato, ha anche **aggiunto**. Dal 2 dicembre 2026 l'articolo 5 conterrà due nuovi divieti — la generazione di immagini intime non consensuali e di materiale pedopornografico — che ricadono nella fascia sanzionatoria più alta.
+La seconda: l'Omnibus non ha solo rinviato, ha anche **aggiunto**. Dal 2 dicembre 2026 l'articolo 5 contiene due nuovi divieti — la generazione di immagini intime non consensuali e di materiale pedopornografico — che ricadono nella fascia sanzionatoria più alta.
 
 La terza: le sanzioni dell'articolo 99 erano già operative da un anno.
 
@@ -52,21 +46,19 @@ L'articolo 99 dell'AI Act costruisce tre fasce.
 
 | Violazione | Massimo |
 |---|---|
-| Pratiche di IA vietate (art. 5) | **35 milioni di euro** o **7%** del fatturato mondiale annuo |
+| Pratiche di AI vietate (art. 5) | **35 milioni di euro** o **7%** del fatturato mondiale annuo |
 | Altri obblighi del regolamento (fornitori, deployer, importatori, distributori) | **15 milioni** o **3%** |
 | Informazioni inesatte, incomplete o fuorvianti alle autorità | **7,5 milioni** o **1%** |
 
-Si applica l'importo più alto tra i due. Per PMI e startup vale il criterio opposto: si applica il **minore** tra la cifra fissa e la percentuale. È una proporzionalità reale, ma non è un salvacondotto — il 3% del fatturato di uno studio associato o di una PMI resta una cifra che nessuno vuole scrivere in bilancio.
+Si applica l'importo più alto tra i due. Per PMI e startup vale il criterio opposto: si applica il **minore** tra la cifra fissa e la percentuale. La regola tutela le imprese più piccole, ma il 3% del fatturato di uno studio associato o di una PMI resta un importo rilevante.
 
 Ai fornitori di modelli per finalità generali si applica un canale separato: la Commissione europea può sanzionare fino a **15 milioni o il 3%** (art. 101). Questo potere, a differenza degli altri, è diventato esercitabile solo il 2 agosto 2026: l'articolo 113 lo aveva espressamente escluso dalla scadenza del 2025.
 
-## Il rischio vero non è l'AI Act da solo
+## GDPR e legge 132/2025 si applicano insieme all'AI Act
 
-Qui arriva il punto che nella maggior parte degli articoli manca, e che invece è quello che conta.
+**Caricare il contratto di un cliente su un chatbot non è, di per sé, una violazione dell'AI Act.** L'AI Act regola i sistemi di AI: come sono fatti, come vanno dichiarati, chi deve sapere cosa. Non è la norma che disciplina il trattamento dei dati personali.
 
-**Caricare il contratto di un cliente su un chatbot non è, di per sé, una violazione dell'AI Act.** L'AI Act regola i sistemi di IA: come sono fatti, come vanno dichiarati, chi deve sapere cosa. Non è la norma che disciplina il trattamento dei dati personali.
-
-Quella è il **GDPR**. Ed è lì che si aprono i problemi seri.
+I dati personali sono regolati dal **GDPR**, ed è qui che si trovano gli obblighi più impegnativi per chi tratta dati di clienti.
 
 Quando si incolla in un servizio cloud extra-UE il nome di un assistito, una perizia medica, un bilancio non depositato o il CV di un candidato, si compie un trattamento di dati personali. Servono quindi:
 
@@ -78,40 +70,32 @@ Quando si incolla in un servizio cloud extra-UE il nome di un assistito, una per
 
 Le sanzioni GDPR arrivano fino a **20 milioni di euro o il 4%** del fatturato mondiale.
 
-E non è teoria — anche se il caso più citato insegna qualcosa di diverso da come viene raccontato.
+Il caso più citato è quello di OpenAI. Con il provvedimento n. 755 del 2 novembre 2024, reso noto il 20 dicembre, il Garante italiano ha sanzionato OpenAI per **15 milioni di euro** in relazione a ChatGPT. Con sentenza depositata il **18 marzo 2026** il Tribunale di Roma ha **annullato** il provvedimento. La decisione riguarda la competenza e non il merito. Dal febbraio 2024 OpenAI ha un unico stabilimento nell'Unione, in Irlanda, e sulle violazioni transfrontaliere decide l'autorità capofila irlandese attraverso lo sportello unico. Le contestazioni — base giuridica assente per l'addestramento, trasparenza carente, nessuna verifica dell'età — non sono state esaminate da alcun giudice: l'istruttoria prosegue in Irlanda. Nel maggio 2025 è arrivata invece una sanzione da **5 milioni** a Luka Inc. per Replika, su contestazioni analoghe.
 
-Con il provvedimento n. 755 del 2 novembre 2024, reso noto il 20 dicembre, il Garante italiano ha sanzionato OpenAI per **15 milioni di euro** in relazione a ChatGPT. Con sentenza depositata il **18 marzo 2026** il Tribunale di Roma ha **annullato** il provvedimento. Non nel merito: per competenza. Dal febbraio 2024 OpenAI ha un unico stabilimento nell'Unione, in Irlanda, e sulle violazioni transfrontaliere decide l'autorità capofila irlandese attraverso lo sportello unico. Le contestazioni — base giuridica assente per l'addestramento, trasparenza carente, nessuna verifica dell'età — non sono state esaminate da alcun giudice: l'istruttoria prosegue in Irlanda. Nel maggio 2025 è arrivata invece una sanzione da **5 milioni** a Luka Inc. per Replika, su contestazioni analoghe.
-
-Se ne ricavano due cose, entrambe utili.
-
-La prima: la questione è aperta, non chiusa a favore di nessuno. La seconda, che conta di più per chi legge: **quelle decisioni riguardano i fornitori**. Chi usa quei servizi con i dati dei propri clienti risponde in proprio, davanti alla propria autorità nazionale, senza sportello unico che lo protegga.
+Se ne ricavano due indicazioni. La prima: la questione è ancora aperta. La seconda: **quelle decisioni riguardano i fornitori**. Chi usa quei servizi con i dati dei propri clienti risponde in proprio, davanti alla propria autorità nazionale, senza sportello unico che lo protegga.
 
 Il terzo strato, per i professionisti italiani, è la **legge 23 settembre 2025, n. 132**, in vigore dal 10 ottobre 2025. L'articolo 13 stabilisce due cose:
 
-1. L'IA può essere **solo uno strumento di supporto**. Non sostituisce il lavoro intellettuale, la valutazione critica e la responsabilità diretta del professionista.
-2. Le informazioni sui sistemi di IA utilizzati vanno **comunicate al cliente con linguaggio chiaro, semplice ed esaustivo**, a tutela del rapporto fiduciario.
+1. L'AI può essere **solo uno strumento di supporto**. Non sostituisce il lavoro intellettuale, la valutazione critica e la responsabilità diretta del professionista.
+2. Le informazioni sui sistemi di AI utilizzati vanno **comunicate al cliente con linguaggio chiaro, semplice ed esaustivo**, a tutela del rapporto fiduciario.
 
-La norma non prescrive una forma. Una comunicazione scritta, per esempio nella lettera d'incarico, permette di dimostrare di averla data. È utile precisare anche il tipo di strumento e se elabora i dati in locale o presso un fornitore esterno. Per gli avvocati, il Consiglio Nazionale Forense ha predisposto uno [schema di informativa](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874).
+La norma non prescrive una forma. Una comunicazione scritta, per esempio nella lettera d'incarico, permette di dimostrare di averla data. È utile precisare anche il tipo di strumento e se elabora i dati in locale o presso un fornitore esterno. Per gli avvocati, il Consiglio Nazionale Forense ha predisposto uno [schema di informativa](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+AI.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874).
 
-A tutto questo si aggiungono, per gli iscritti a un albo, il segreto professionale e le regole deontologiche. Che non hanno una soglia di fatturato: hanno un procedimento disciplinare.
+A tutto questo si aggiungono, per gli iscritti a un albo, il segreto professionale e le regole deontologiche. La loro violazione può comportare un procedimento disciplinare.
 
-**Tre regimi che si sommano.** Nessuno dei tre ammette come difesa "non sapevo che i dati uscissero".
+**Le tre normative si applicano insieme**, e non sapere che i dati uscivano dallo studio non esclude la responsabilità.
 
-## Cosa succede davvero negli studi
+## Come nasce il problema negli studi
 
-Non è quasi mai una decisione consapevole. È un'abitudine che si forma in tre mesi.
+L'uso degli assistenti AI spesso comincia senza una decisione. Un collaboratore incolla la bozza di un atto per farne rivedere la forma e, visto il risultato, la volta successiva incolla il contratto completo, con nomi, indirizzi e importi. In assenza di una regola scritta, non sa che cosa è ammesso.
 
-Un collaboratore ha fretta. Incolla la bozza dell'atto nel chatbot per farsi rivedere la forma. Funziona, fa risparmiare quaranta minuti, e la volta dopo incolla il contratto intero — con nomi, indirizzi, importi. Nessuno gliel'ha vietato per iscritto. Nessuno gliel'ha spiegato.
-
-Sei mesi dopo lo studio non sa più quali documenti sono usciti, quando, verso quale fornitore, e sotto quale account — spesso personale.
-
-Questo è il punto fragile: non la sanzione in sé, ma **l'impossibilità di ricostruire cosa è successo**. Se arriva una richiesta di accesso, un reclamo o un'ispezione, la domanda è sempre la stessa: dimostrare che cosa si è fatto e perché era lecito. Uno studio che non sa rispondere ha già perso, prima ancora che si discuta di importi.
+Dopo alcuni mesi lo studio non è più in grado di dire quali documenti sono usciti, quando, verso quale fornitore e con quale account, che spesso è personale. La difficoltà maggiore è quindi **l'impossibilità di ricostruire che cosa è successo**. Se arriva una richiesta di accesso, un reclamo o un'ispezione, la domanda è sempre la stessa: dimostrare che cosa si è fatto e perché era lecito. Senza una traccia documentata, lo studio non può dimostrarlo.
 
 ## Cosa si può condividere — e cosa no
 
 La regola pratica è una sola: **prima di premere invio, occorre chiedersi se quel testo permette di risalire a una persona.**
 
-Non deve uscire senza schermatura:
+Non devono uscire senza mascheramento:
 
 - nomi, codici fiscali, indirizzi, recapiti di persone fisiche;
 - dati sanitari, giudiziari, biometrici, sindacali o relativi a minori;
@@ -121,7 +105,7 @@ Non deve uscire senza schermatura:
 - CV, valutazioni e dati dei dipendenti o dei candidati;
 - dati di terzi che il cliente ha affidato allo studio — dipendenti, controparti, fornitori.
 
-Si può condividere con serenità:
+Si possono condividere:
 
 - testi normativi, giurisprudenza pubblicata, prassi e circolari;
 - schemi e clausole tipo, senza le parti;
@@ -130,35 +114,31 @@ Si può condividere con serenità:
 - dati aggregati che non consentono di risalire a un singolo;
 - informazioni già pubbliche: bilanci depositati, visure, atti di registro.
 
-Attenzione a una trappola frequente: **togliere il nome non basta**. "Il socio di minoranza della cooperativa di trasporti di Serravalle che ha impugnato la delibera di marzo" identifica una persona con la stessa efficacia di un codice fiscale. L'anonimizzazione vera è irreversibile e richiede di togliere ogni elemento che permetta di risalire alla persona. Sostituire i dati con segnaposto e conservare la corrispondenza è invece una **pseudonimizzazione**: riduce il rischio, ma per chi conserva la corrispondenza i dati restano personali.
+**Togliere il nome non è sufficiente.** "Il socio di minoranza della cooperativa di trasporti di Serravalle che ha impugnato la delibera di marzo" identifica una persona con la stessa efficacia di un codice fiscale. L'anonimizzazione vera è irreversibile e richiede di togliere ogni elemento che permetta di risalire alla persona. Sostituire i dati con segnaposto e conservare la corrispondenza è invece una **pseudonimizzazione**: riduce il rischio, ma per chi conserva la corrispondenza i dati restano personali.
 
 ## Sette cose da fare, in ordine
 
-1. **Censire ciò che già si usa.** Non basta chiedere "usiamo l'AI?": si chiede a ognuno quali strumenti apre, con quale account e per quali documenti. Le risposte sorprendono quasi sempre.
-2. **Scrivere una policy di una pagina.** Strumenti ammessi, dati vietati, chi autorizza le eccezioni. Una pagina letta vale più di venti archiviate.
-3. **Sostenere la formazione delle persone.** Non è una buona pratica: è l'articolo 4 dell'AI Act, applicabile dal febbraio 2025 e riscritto dall'Omnibus. Nella versione oggi in vigore chiede a fornitori e deployer di *adottare misure a sostegno* dell'alfabetizzazione sull'IA di chiunque usi i sistemi per loro conto, modulandole su competenze, contesto d'uso e persone coinvolte. Non impone più di garantire un livello specifico — resta però un obbligo, e ciò che non si documenta non si dimostra.
+1. **Censire ciò che già si usa.** Non basta chiedere "usiamo l'AI?": si chiede a ognuno quali strumenti apre, con quale account e per quali documenti. Spesso emergono strumenti e account che lo studio non conosceva.
+2. **Scrivere una policy di una pagina.** Strumenti ammessi, dati vietati, chi autorizza le eccezioni. Un testo breve ha più probabilità di essere letto e applicato.
+3. **Sostenere la formazione delle persone.** Lo richiede l'articolo 4 dell'AI Act, applicabile dal febbraio 2025 e riscritto dall'Omnibus. Nella versione oggi in vigore chiede a fornitori e deployer di *adottare misure a sostegno* dell'alfabetizzazione sull'AI di chiunque usi i sistemi per loro conto, modulandole su competenze, contesto d'uso e persone coinvolte. Non impone più di garantire un livello specifico — resta però un obbligo, e ciò che non si documenta non si dimostra.
 4. **Aggiornare l'informativa al cliente.** Articolo 13 della legge 132/2025: chiara, semplice, esaustiva. La forma scritta, prima dell'incarico, permette di dimostrare di averla data.
 5. **Sistemare i contratti a monte.** Nomina a responsabile del trattamento, garanzie sui trasferimenti extra-UE, verifica che il fornitore non usi gli input dello studio per addestrare i propri modelli.
-6. **Aggiornare registro e valutazioni.** Il registro dei trattamenti deve includere l'uso dell'IA. Dove il trattamento è rischioso, serve una DPIA.
-7. **Tenere traccia.** Chi ha usato cosa, su quali dati, con quale esito. La conformità non è uno stato: è una prova che si deve poter esibire.
-
-Nessuno di questi sette punti richiede un budget significativo. Richiede una decisione.
+6. **Aggiornare registro e valutazioni.** Il registro dei trattamenti deve includere l'uso dell'AI. Dove il trattamento è rischioso, serve una valutazione d'impatto sulla protezione dei dati (DPIA).
+7. **Tenere traccia.** Chi ha usato cosa, su quali dati, con quale esito. La conformità va dimostrata, e per farlo servono documenti.
 
 ## Il problema tecnico dietro il problema giuridico
 
-Fin qui la parte legale. Ma c'è una ragione tecnica per cui questi obblighi risultano così faticosi da rispettare, e va detta chiaramente.
+Questi obblighi sono difficili da rispettare anche per una ragione tecnica.
 
-Gli strumenti di AI più capaci sono servizi cloud. Per usarli, il testo deve uscire dal computer. Da quel momento la conformità dipende da contratti, informative e clausole — cioè da carta che descrive un comportamento, non da un meccanismo che lo impedisce.
+Gli strumenti di AI più capaci sono servizi cloud. Per usarli, il testo deve uscire dal computer. Da quel momento la conformità dipende da contratti, informative e clausole, che descrivono il comportamento del fornitore senza impedire tecnicamente un uso improprio.
 
-La scelta che è stata offerta finora al mercato era binaria: **modelli potenti ma con i dati fuori**, oppure **dati al sicuro ma modelli meno capaci**. La maggior parte dei professionisti ha scelto la potenza e ha smesso di farsi la domanda.
+Per questo è utile intervenire **prima** dell'invio, sul computer di chi lavora: usare un modello locale quando i dati devono restare in sede, oppure sostituire i dati personali prima che raggiungano un servizio cloud.
 
-Non è una debolezza morale. È che nessuno ha messo lo scudo nel posto giusto — cioè **prima** dell'uscita dei dati, non dopo, in un contratto.
+## Come Podz.AI protegge i dati prima dell'invio
 
-## Podz.AI: il cloud senza i dati del cliente
+Per rispondere a questa esigenza abbiamo sviluppato **Podz.AI**, la postazione di lavoro con intelligenza artificiale costruita sul nostro framework DigiSense®.
 
-È esattamente il problema che abbiamo affrontato con **Podz.AI**, la postazione di lavoro con intelligenza artificiale costruita sul nostro framework DigiSense®.
-
-Podz è una singola applicazione che si installa sul computer — Windows, macOS, Linux. Conversazioni e documenti restano lì, in una cartella vostra, con database cifrato. Il cloud non è il comportamento predefinito: è una scelta, ogni volta.
+Podz.AI è una singola applicazione che si installa sul computer — Windows, macOS, Linux. Conversazioni e documenti restano lì, in una cartella vostra, con database cifrato. Il cloud si usa solo quando lo si sceglie.
 
 Chi lavora usa un motore locale, privato, che funziona anche offline. Quando serve più capacità, si attiva il **Motore Cloud** con modelli di frontiera come **Claude** o **GPT**, usando la propria chiave: G&G non rivende il servizio e non si interpone tra voi e il fornitore.
 
@@ -170,29 +150,23 @@ Con un motore cloud interviene la **protezione dei dati**. Prima che il testo es
 
 Nella risposta che leggete, i dati reali vengono ripristinati automaticamente. Il riconoscimento, come ogni procedura automatica, può non individuare un nome o un indirizzo. Per i dati con un codice di controllo, come il codice fiscale e l'IBAN, una verifica aggiuntiva blocca l'invio se uno sfugge al mascheramento. Per i documenti più riservati è adatto il motore locale.
 
-Attorno a questo ci sono specialisti che si installano con un clic, come le app: **Assistente Legale** (legge contratti, evidenzia clausole a rischio, maschera i dati personali), **Ricercatore Web** (risponde citando sempre le fonti, disponibile anche in versione interamente locale), **Screening CV** (maschera i dati identificativi prima della lettura dei curricula).
+Attorno a questo ci sono specialisti che si installano come le app: **Assistente Legale** (legge contratti, evidenzia clausole a rischio, maschera i dati personali), **Ricercatore Web** (risponde citando sempre le fonti, disponibile anche in versione interamente locale), **Assistente Office** (lavora sui documenti d'ufficio).
 
-Sulla selezione del personale serve un'avvertenza. I sistemi di AI usati per filtrare o valutare le candidature rientrano fra quelli ad **alto rischio** dell'Allegato III dell'AI Act: gli obblighi si applicano dal 2 dicembre 2027 e comprendono la sorveglianza umana e l'informazione ai candidati. Mascherare i dati non esclude il sistema da questa categoria, e la valutazione dei candidati spetta a una persona.
+Chi pensa di usare l'AI per selezionare il personale deve considerare un obbligo ulteriore. I sistemi di AI usati per filtrare o valutare le candidature rientrano fra quelli ad **alto rischio** dell'Allegato III dell'AI Act: gli obblighi si applicano dal 2 dicembre 2027 e comprendono la sorveglianza umana e l'informazione ai candidati. Mascherare i dati non esclude il sistema da questa categoria, e la valutazione dei candidati spetta a una persona.
 
-Si parla solo con Podz. È Podz a coinvolgere lo specialista giusto e a mostrare, in chat, chi ha lavorato e cosa è stato protetto.
+Si scrive a Podz.AI, che sceglie lo specialista adatto e mostra nella chat chi ha lavorato e che cosa è stato protetto.
 
-**Una precisazione che ci teniamo a fare, perché è la stessa che scriviamo sul sito di prodotto.** Il mascheramento è una misura di sicurezza, non una garanzia legale. Non esiste software che renda automaticamente conformi all'AI Act, al GDPR o alla legge 132/2025: la valutazione di conformità resta vostra, e va fatta.
+**La valutazione di conformità resta a chi usa lo strumento.** Il mascheramento è una misura di sicurezza, non una garanzia legale. Non esiste software che renda automaticamente conformi all'AI Act, al GDPR o alla legge 132/2025: la valutazione di conformità resta vostra, e va fatta.
 
-Quello che cambia è la sostanza. Se un dato personale resta sul computer, il trasferimento verso un fornitore esterno non avviene, e la valutazione riguarda soltanto il trattamento interno.
+Se un dato personale resta sul computer, il trasferimento verso un fornitore esterno non avviene, e la valutazione riguarda soltanto il trattamento interno.
 
-I documenti non vengono usati per addestrare alcun modello. Sono in una cartella vostra: una copia della cartella è già un backup, e spostandola si porta con sé tutto. Podz è sviluppato in Europa. La prova è di 30 giorni, completa, al primo avvio.
+I documenti non vengono usati per addestrare alcun modello. Sono in una cartella vostra: una copia della cartella è già un backup, e spostandola si porta con sé tutto. Podz.AI è sviluppato in Europa. La prova è di 30 giorni, completa, al primo avvio.
 
-## Una considerazione finale
+## Conclusione
 
-La domanda che sento più spesso è: *possiamo usare l'AI con i dati dei clienti?*
+L'intelligenza artificiale si può usare con i dati dei clienti, a condizione di sapere **dove finiscono i dati** e di poterlo dimostrare.
 
-È la domanda sbagliata. Quella giusta è: **dove finiscono i dati quando la usiamo?**
-
-Se la risposta è "non lo so", il problema non è l'AI Act. L'AI Act si limita a mettere un prezzo su una cosa che era già rischiosa prima.
-
-Le scadenze sull'alto rischio sono state spostate al 2027 e al 2028. Il tempo per organizzarsi c'è. Ma è tempo per fare, non per aspettare — perché gli obblighi in materia di alfabetizzazione, quelli di trasparenza, le regole sui trattamenti e il dovere di informare il cliente sono già tutti operativi oggi.
-
-Chi lavora con dati riservati non ha bisogno di meno intelligenza artificiale. Ha bisogno di intelligenza artificiale che non lo espone.
+Le scadenze sull'alto rischio sono state spostate al 2027 e al 2028, ma gli obblighi in materia di alfabetizzazione, quelli di trasparenza, le regole sui trattamenti e il dovere di informare il cliente sono già in vigore. Conviene quindi cominciare dal censimento degli strumenti in uso.
 
 ## Fonti
 

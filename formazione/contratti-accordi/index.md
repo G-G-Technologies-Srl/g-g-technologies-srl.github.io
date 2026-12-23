@@ -23,7 +23,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Il corso*
 
-## L'assistente legge e confronta. La firma resta a chi risponde.
+## Analisi e confronto dei contratti con un assistente AI.
 
 Un contratto contiene obblighi, scadenze e rischi distribuiti su molte pagine. Il corso insegna a estrarli, a confrontarli con le condizioni dell'azienda e a preparare una bozza da sottoporre a revisione.
 
@@ -127,7 +127,7 @@ Scrivendo a info@ggtechnologies.sm con la modalità e il numero di partecipanti.
 
 ### [Sito web, SEO e blog con l'AI](https://ggtechnologies.sm/formazione/sito-web-agente-ai/)
 
-Un gruppo di agenti AI per sito, SEO e blog, con costi di gestione quasi azzerati.
+Un gruppo di agenti AI per creare e gestire sito, SEO e blog, con hosting gratuito.
 
 ### [Formazione](https://ggtechnologies.sm/formazione/)
 

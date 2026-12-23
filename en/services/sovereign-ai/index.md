@@ -113,7 +113,7 @@ Not always. A provider headquartered in the United States remains subject to US 
 
 ### Can I use Claude or ChatGPT in a sovereign architecture?
 
-Yes, for tasks in which personal data is replaced with placeholders before it is sent. Tasks on data that must stay on the premises use a local engine. Podz.AI lets you choose the engine for each agent.
+Only in part. Both providers are based in the United States and remain subject to its law: they are used for tasks in which personal data is replaced with placeholders before it is sent. Other tasks use a local engine or a European provider. Podz.AI lets you choose the engine for each agent.
 
 ### Where is your software developed?
 
@@ -125,7 +125,7 @@ In the Republic of San Marino, where G&G Technologies is based. With a local arc
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
 ### [Where a browser app keeps its data](https://ggtechnologies.sm/en/insights/browser-apps-data/)
 

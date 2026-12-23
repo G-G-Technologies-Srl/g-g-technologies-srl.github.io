@@ -1,8 +1,8 @@
 {
   "edition": 1,
   "status": "draft",
-  "verified_on": "2026-11-10",
-  "valid_until": "2026-12-31",
+  "verified_on": "2026-12-23",
+  "valid_until": "2027-02-28",
   "warn_days": 30,
   "note": "Le voci del ramo italiano. Il campo `when` le smista sulla risposta a n003: chi è in perimetro vede gli obblighi diretti, un fornitore quelli contrattuali. Nessuna riga dice se sei in regola.",
   "scope": {
@@ -10,12 +10,12 @@
     "en": "The obligations listed here are the **Italian** ones: Legislative Decree 138/2024 and the ACN determinations. The directive is European but the implementation is national, and a company established in another Union country has the same directive and a different transposition. A non-EU company — a San Marino one, for instance — has no direct obligation, and the rows that concern it are the contractual ones."
   },
   "disclaimer": {
-    "it": "Queste righe dicono quale obbligo esiste, da quando vale e dove leggerlo. Non dicono se siete in regola: quello lo stabilite voi con chi vi assiste. Le date sono verificate al 10 novembre 2026 e vanno rilette entro il 31 dicembre 2026, prima che si apra la finestra di registrazione.",
-    "en": "These rows say which obligation exists, from when it applies and where to read it. They do not say whether you comply: that is settled by you and whoever advises you. The dates were verified on 10 November 2026 and are to be read again by 31 December 2026, before the registration window opens."
+    "it": "Queste righe dicono quale obbligo esiste, da quando vale e dove leggerlo. Non dicono se siete in regola: quello lo stabilite voi con chi vi assiste. Le date sono verificate al 23 dicembre 2026 e vanno rilette entro il 28 febbraio 2027, quando si chiude la finestra di registrazione.",
+    "en": "These rows say which obligation exists, from when it applies and where to read it. They do not say whether you comply: that is settled by you and whoever advises you. The dates were verified on 23 December 2026 and are to be read again by 28 February 2027, when the registration window closes."
   },
   "disclaimer_for_distributors": {
-    "it": "Chi distribuisce questo questionario ai propri associati o fornitori tenga presente che le voci qui elencate sono quelle italiane, e che la verifica delle date scade il 31 dicembre 2026.",
-    "en": "If you hand this questionnaire to your members or suppliers, remember that the rows listed here are the Italian ones, and that the verification of the dates expires on 31 December 2026."
+    "it": "Chi distribuisce questo questionario ai propri associati o fornitori tenga presente che le voci qui elencate sono quelle italiane, e che la verifica delle date scade il 28 febbraio 2027.",
+    "en": "If you hand this questionnaire to your members or suppliers, remember that the rows listed here are the Italian ones, and that the verification of the dates expires on 28 February 2027."
   },
   "answers": [
     {
@@ -63,8 +63,8 @@
         "en": "Have you registered on the ACN's NIS Platform, and do you know whether you have changes to declare this year?"
       },
       "obligation": {
-        "it": "Dal 2027 chi è già registrato non rifà la registrazione ogni anno: nella finestra dal 1° gennaio al 28 febbraio presenta una dichiarazione solo se qualcosa è cambiato rispetto all'anno prima, e altrimenti l'ACN gli conferma lo stato con una comunicazione. Chi è diventato soggetto nel frattempo si registra per la prima volta nella stessa finestra. Fuori dalla finestra non si può fare: la prossima apre il 1° gennaio 2027.",
-        "en": "From 2027 whoever is already registered does not register again every year: in the window from 1 January to 28 February they file a declaration only if something has changed since the year before, and otherwise the ACN confirms their status with a notice. Whoever became an entity in the meantime registers for the first time in the same window. Outside the window it cannot be done: the next one opens on 1 January 2027."
+        "it": "Dal 2027 chi è già registrato non rifà la registrazione ogni anno: nella finestra dal 1° gennaio al 28 febbraio presenta una dichiarazione solo se qualcosa è cambiato rispetto all'anno prima, e altrimenti l'ACN gli conferma lo stato con una comunicazione. Chi è diventato soggetto nel frattempo si registra per la prima volta nella stessa finestra. Una dichiarazione inviata dopo il 28 febbraio è tardiva: se arriva entro il 1° settembre vale ancora per l'anno in corso. Chi viene individuato dall'ACN si registra di norma entro 30 giorni dalla notifica.",
+        "en": "From 2027 whoever is already registered does not register again every year: in the window from 1 January to 28 February they file a declaration only if something has changed since the year before, and otherwise the ACN confirms their status with a notice. Whoever became an entity in the meantime registers for the first time in the same window. A declaration sent after 28 February is late: if it arrives by 1 September it still counts for the current year. Whoever is identified by the ACN registers, as a rule, within 30 days of the notice."
       },
       "source": {
         "label": "Determinazione ACN 314287/2026, applicabile dal 25 ottobre 2026",
@@ -75,7 +75,7 @@
           3
         ]
       },
-      "changes_on": "2027-01-01"
+      "changes_on": "2027-03-01"
     },
     {
       "id": "c002",
@@ -255,8 +255,8 @@
         "en": "Do you know the criteria that decide whether a company falls within the scope?"
       },
       "obligation": {
-        "it": "Dipendono da due cose insieme: il settore, elencato negli allegati del decreto, e le soglie dimensionali — di norma 50 addetti oppure 10 milioni di fatturato o di bilancio. Ci sono eccezioni per soggetti critici sotto soglia. Non è una qualificazione che possa fare uno strumento come questo: qui trovi i criteri e la fonte.",
-        "en": "They depend on two things together: the sector, listed in the annexes to the decree, and the size thresholds — as a rule 50 employees or 10 million in turnover or balance sheet total. There are exceptions for critical entities below the threshold. It is not a qualification a tool like this one can make: here you find the criteria and the source."
+        "it": "Dipendono da due cose insieme: il settore, elencato negli allegati del decreto, e le soglie dimensionali — di norma 50 addetti oppure 10 milioni di fatturato o di bilancio. Ci sono eccezioni per soggetti critici sotto soglia. Non è una qualificazione che possa fare uno strumento come questo: qui sono indicati i criteri e la fonte.",
+        "en": "They depend on two things together: the sector, listed in the annexes to the decree, and the size thresholds — as a rule 50 employees or 10 million in turnover or balance sheet total. There are exceptions for critical entities below the threshold. It is not a qualification a tool like this one can make: the criteria and the source are given here."
       },
       "source": {
         "label": "D.Lgs. 138/2024, allegati I e II",

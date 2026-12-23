@@ -53,7 +53,7 @@ Reachy Mini, piattaforma open source di Pollen Robotics (gruppo Hugging Face).
 
 ## Il prototipo unisce un robot open source, i comandi vocali e un modello AI a bordo.
 
-*Dove passano i dati del robot.* Telecamera, microfono, temperatura e umidità entrano nel robot. Il modello gira a bordo e risponde a voce. Audio e video non escono di casa.
+*Dove passano i dati del robot.* Telecamera, microfono, temperatura e umidità entrano nel robot. Il modello viene eseguito a bordo e risponde a voce. Audio e video non escono di casa.
 
 ### Base open source
 
@@ -135,13 +135,13 @@ Che il tracciato cardiaco è abbastanza caratteristico da distinguere una person
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+### [Lo smartphone come sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
-Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 
-### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
+### [Indicatori e misure](https://ggtechnologies.sm/insights/numero-o-misura/)
 
-Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
+Che cosa distingue un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
 
 ## Per approfondire
 

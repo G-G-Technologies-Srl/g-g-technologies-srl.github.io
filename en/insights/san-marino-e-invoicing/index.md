@@ -147,7 +147,7 @@ For domestic e-invoicing it does the work described in this article. It chooses 
 
 Its limits are stated on its page. The application does not send: the file is uploaded to TribWeb, as for invoices to Italy. It does not handle retention and does not sign digitally. It runs in the browser, and customer data stays on the computer of the person using it.
 
-If the management software you already use has to be adapted to the new rules, or you have a flow the app does not cover, that is where we start: we also design and build custom software.
+If the management software you already use has to be adapted to the new rules, or you have a flow the app does not cover, write to us: we also design and build custom software.
 
 ## Sources
 

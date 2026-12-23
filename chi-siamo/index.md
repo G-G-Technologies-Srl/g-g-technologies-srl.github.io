@@ -27,7 +27,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Attorno all'amministratore delegato lavora una rete di collaboratori e partner tecnologici in più paesi: architetti software, progettisti elettronici, sistemisti, scelti in base al progetto. È il modo in cui una struttura piccola tiene insieme elettronica, robotica e intelligenza artificiale: una competenza per volta, scelta sul progetto.
 
-Quello che rende la cosa possibile è che non ripartiamo da zero ogni volta. Acquisizione dei dati, esecuzione dei modelli e controllo macchina stanno sotto ogni progetto, risolti una volta, in [DigiSense®](https://ggtechnologies.sm/digisense/): il nostro framework, marchio registrato. Il lavoro si concentra sul vostro problema, non sull'impalcatura.
+Quello che rende la cosa possibile è che non ripartiamo da zero ogni volta. Acquisizione dei dati, esecuzione dei modelli e controllo macchina stanno sotto ogni progetto, risolti una volta, in [DigiSense®](https://ggtechnologies.sm/digisense/): il nostro framework, marchio registrato. Il lavoro si concentra così sulle esigenze specifiche del progetto.
 
 #### Sede
 
@@ -51,17 +51,17 @@ Software progettato e sviluppato interamente in Europa.
 
 *Cosa facciamo*
 
-## L'AI analizza e propone. La persona valida e decide.
+## Soluzioni di intelligenza artificiale con la decisione affidata alle persone.
 
 Progettiamo e realizziamo soluzioni di intelligenza artificiale per imprese e studi professionali, e ne seguiamo l'adozione dall'inizio alla fine: formazione delle persone, scelta dell'architettura, sviluppo, integrazione nei processi e conformità alle norme.
 
 *Il primo passo*
 
-### La formazione, prima di ogni progetto.
+### La formazione delle persone che useranno gli strumenti.
 
 Ogni progetto comincia dalle persone che useranno gli strumenti. I corsi sono pratici e a programma definito, per la direzione, i professionisti e i singoli reparti: uso professionale dell'AI, modelli AI in locale, sviluppo software, produzione e qualità, clienti e amministrazione, contratti, sito web e SEO con un agente AI.
 
-Ogni corso dura quattro ore, in due incontri, online oppure in sede; il corso sul sito web si svolge solo online. Il percorso resta documentato, ed è la prova delle misure che l'art. 4 dell'AI Act chiede alle imprese: sviluppare le competenze sull'AI di chi la usa.
+Ogni corso dura quattro ore, in due incontri, online oppure in sede; il corso sul sito web si svolge solo online. Il percorso resta documentato, e contribuisce a dimostrare le misure che l'articolo 4 dell'AI Act chiede alle imprese per sviluppare le competenze di chi usa l'AI.
 
 [Il catalogo dei corsi →](https://ggtechnologies.sm/formazione/)
 
@@ -139,7 +139,7 @@ Responsabile dei sistemi informativi, con l'incarico di mettere in produzione il
 
 ### 2002 – 2020 · Diciotto anni in Gruppo Fontanot
 
-Project manager e architetto software, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, rete vendita, configuratori. Fra le cose progettate, machine learning in produzione da prima che si chiamasse AI. Il primo è dei primi anni Duemila e sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
+Project manager e architetto software, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, rete vendita, configuratori. Fra le cose progettate, sistemi di machine learning in produzione dai primi anni Duemila. Il primo sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
 
 03
 
@@ -183,7 +183,7 @@ San Marino è uno Stato indipendente, fuori dall'Unione Europea. La domanda prat
 
 ### Chi risponde se scrivo?
 
-Chi progetta. Vi risponde, entro un giorno lavorativo, la stessa persona che firma il codice, il preventivo e gli articoli scientifici. La prima conversazione serve a capire se siamo le persone giuste per il vostro problema: se non lo siamo, è più veloce dirlo subito.
+Chi progetta. Vi risponde, entro un giorno lavorativo, la stessa persona che firma il codice, il preventivo e gli articoli scientifici. La prima conversazione serve a capire se il progetto rientra nelle nostre competenze. In caso contrario ve lo diciamo subito.
 
 ### Perché non ci sono i loghi dei clienti?
 
@@ -203,7 +203,7 @@ Si installa sul computer e mette gli agenti AI al lavoro sui vostri documenti. L
 
 Gli agenti AI leggono i documenti e interrogano i sistemi aziendali; i criteri per valutarli si concordano all'inizio.
 
-## Volete capire se siamo le persone giuste?
+## Volete parlarci del vostro progetto?
 
 Descriveteci il problema, prima ancora della soluzione che avete in mente. Risponde una persona del team entro un giorno lavorativo.
 

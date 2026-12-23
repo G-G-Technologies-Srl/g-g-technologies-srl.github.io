@@ -1,5 +1,5 @@
 ---
-title: "Podz.AI: the AI that stays on your computer — G&G Technologies"
+title: "Podz.AI: AI agents for your documents — G&G Technologies"
 description: "Podz.AI, the AI workstation by G&G Technologies: AI agents on your own computer, a local or cloud engine and personal data protected before it is sent."
 publisher: "G&G Technologies"
 lang: en
@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/podz-ai/
 translation: https://ggtechnologies.sm/podz-ai/index.md
 ---
 
-# Podz.AI — AI that stays on your computer.
+# Podz.AI, AI agents that work on your documents.
 
 *Podz.AI*
 
@@ -76,7 +76,7 @@ The AI engine, the model in technical terms, can be local, European or come from
 - European providers with an OpenAI-compatible interface
 - Claude and GPT models with your own API key
 
-### One-click specialists
+### Specialists to install
 
 Expertise you install like an app: Legal Assistant, Web Researcher, Office Assistant.
 
@@ -146,9 +146,9 @@ Yes. Alongside the product, we build custom systems. If you need a specialist bu
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 

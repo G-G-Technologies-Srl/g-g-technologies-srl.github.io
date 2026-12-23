@@ -7,7 +7,7 @@ canonical: https://ggtechnologies.sm/en/app/invoice-scope/
 translation: https://ggtechnologies.sm/app/invoice-scope/index.md
 ---
 
-# Your invoices stay on your own computer.
+# Electronic invoices prepared on your own computer.
 
 *Free app, public source code*
 
@@ -22,7 +22,7 @@ It installs as an application and, on Chrome or Edge on a computer, keeps a copy
 
 *The starting point*
 
-## Customer data is the part to keep in-house.
+## E-invoicing with customer data kept in the company.
 
 E-invoicing usually means using an online service: your customer records, the prices you charge and your sales history are uploaded to the provider's servers.
 
@@ -203,7 +203,7 @@ It updates itself: when a new version is ready, a green dot appears beside its n
 
 ## Need the same thing, built for you?
 
-If you have a flow of documents to issue or to check and this app is not enough, describe the case to us. A person from the team replies, not an automated message.
+If you have a flow of documents to issue or to check and this app is not enough, describe the case to us. A person from the team will answer.
 
 - [Email us](mailto:info@ggtechnologies.sm?subject=Invoice%20Scope%20%E2%80%94%20custom%20tooling%20for%20fiscal%20documents)
 - [Call us](tel:+3780549900824)

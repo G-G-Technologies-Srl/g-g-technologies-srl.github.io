@@ -5,20 +5,19 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-09-18
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/en/insights/project-planning/
 translation: https://ggtechnologies.sm/insights/pianificazione-progetti/index.md
 tags: [automazione]
 ---
 
-# A project slips on the day it is estimated.
+# Why project estimates are optimistic, and how to correct them.
 
-Even the pessimistic estimate is usually optimistic. What studies have measured on estimates, attention and interruptions, and seven habits for organising jobs, events and work with a small team.
+What studies have measured on estimates, attention and interruptions, and seven habits for organising jobs, events and work with a small team.
 
 *For small companies, professional firms and anyone running several jobs and several deadlines at once.*
 
-In a small company, the plan for a piece of work usually lives in four places. The dates in a spreadsheet, the agreements in email, the decisions in a chat, and the rest in the head of whoever is running it. It works as long as that person is in the office and the client moves nothing.
-
-Then a date moves, and nobody can say straight away what else moves with it.
+In a small company the plan for a piece of work is often split between a spreadsheet, email and a chat, and part of the information is known only to whoever is running it. When a date changes, it is hard to know straight away which other tasks are affected.
 
 This article gathers what research has measured about planning — estimates, attention, interruptions — and turns it into seven habits that need no project office. The examples come from a small, concrete case: a trade fair to prepare, with three people and around twenty tasks.
 
@@ -38,13 +37,13 @@ There is one condition, and it is the one usually missing: **the real dates must
 
 ![The Plan Scope timeline: each task takes the days it needs, and the finished ones stay at the bottom with their dates. A closed project becomes the estimate for the next one.](https://ggtechnologies.sm/assets/shot-plan-scope-timeline-en.png)
 
-## A written plan gives attention back
+## A written plan reduces distractions
 
 An open job occupies the mind even when nobody is working on it. Anyone following several jobs at once knows it: the quote still to send comes back to mind during the meeting about another client.
 
-In 2011 E. J. Masicampo and Roy Baumeister measured it. A goal not yet reached produces thoughts that intrude on other activities and make their results worse. Then they looked for what makes those thoughts stop, and the answer was unexpected. Reaching the goal is not required: **making a concrete plan** to reach it is enough. Once the plan is written, the interference disappears.
+In 2011 E. J. Masicampo and Roy Baumeister measured it. A goal not yet reached produces thoughts that intrude on other activities and make their results worse. Then they looked for what makes those thoughts stop, and the answer was unexpected. **Making a concrete plan** to reach the goal is sufficient. Once the plan is written, the interference disappears.
 
-That is the practical reason for writing things down, and there is nothing bureaucratic about it. A written plan is attention given back to today's work.
+This is a practical reason for writing the plan down: it makes it possible to concentrate on the work in hand.
 
 Where it is written matters too. The notes from a meeting in a notebook and the deadline that follows from them in a calendar are two halves of the same thought, in two different places. Keeping the written page beside the tasks it gives rise to saves rebuilding the thread every time the work is picked up again.
 
@@ -62,7 +61,7 @@ Then there is what a task waits for. "Order the giveaways" cannot start until th
 
 ![The Plan Scope board: each card carries its date and who is on it. "Order the giveaways" states that it waits for the quotes, and the milestones are marked as such.](https://ggtechnologies.sm/assets/shot-plan-scope-bacheca-en.png)
 
-## One place, because information gets lost in the handovers
+## The plan's information in a single tool
 
 Asana's *Anatomy of Work* survey, carried out in 2023 among 9,615 office workers in six countries, estimates that 58% of the day goes on work about work: searching for information, asking how far along something is, switching from one application to another. Respondents use 8.8 of them on average. Among those using six to fifteen, 15% report missing messages and actions; above sixteen, 25%.
 
@@ -72,7 +71,7 @@ No tool removes email or the phone. What can be decided is that the plan has **o
 
 ![A project's page in Plan Scope: progress, upcoming commitments, who is working on it and the documents, on a single screen.](https://ggtechnologies.sm/assets/shot-plan-scope-en.png)
 
-## Interruptions stay. What matters is the cost of resuming
+## Resuming work after an interruption
 
 Gloria Mark, at the University of California, Irvine, has spent twenty years studying how people work in front of a screen. In 2004 attention stayed on one screen for two and a half minutes on average before moving elsewhere; in the measurements of recent years, 47 seconds.
 
@@ -98,13 +97,13 @@ Deadlines, then, have to arrive where people already look. For many professional
 
 A plan holds more than it seems: client names, agreed prices, supplier contacts, sometimes the details of a case. If the plan lives on an online service, that service processes personal data on behalf of whoever uses it. The GDPR, in Article 28, requires choosing providers that offer sufficient guarantees and governing the relationship with a contract.
 
-It is a decision to take knowing that it is being taken. For many small organisations there is also a shorter road: a tool that keeps the data on the computer of whoever uses it, and for working as two a shared folder the company already uses, in Dropbox, OneDrive or Google Drive. The plan's files sit where the firm's other documents already sit, and the list of providers stays the one it was.
+For many small organisations there is also an alternative: a tool that keeps the data on the computer of whoever uses it, and for working as two a shared folder the company already uses, in Dropbox, OneDrive or Google Drive. The plan's files sit where the firm's other documents already sit, and the list of providers stays the one it was.
 
 ## What to do, in order
 
 1. **Write the goal in one line, with the delivery date.** If it does not fit in one line, there are two projects.
 2. **Before estimating, find the most recent similar job** and look at how long it actually took. The estimate starts there, not from how things should go this time.
-3. **Break the work into tasks with a verb, a person and a date.** A task with no person belongs to nobody; with no date, it is in no hurry.
+3. **Break the work into tasks with a verb, a person and a date.** Without a person the task has no owner; without a date it has no clear priority.
 4. **Mark what waits for what, and the milestones**: the two or three moments everything else depends on.
 5. **Keep notes and decisions beside the tasks** that follow from them, in the same project.
 6. **Review the plan once a week, on the same day and at the same time.** It is an implementation intention applied to the plan itself: without a *when*, the review is the first thing dropped in a full week.
@@ -114,9 +113,9 @@ It is a decision to take knowing that it is being taken. For many small organisa
 
 These habits are the reason we built [Plan Scope](https://ggtechnologies.sm/en/app/plan-scope/), a free application with public source code for organising projects, events and jobs. It holds the written pages and the tasks with their dates together, and board, calendar and timeline are three views of the same list. Deadlines come out as a calendar with the reminder inside the file, so they ring on the phone even with the app closed. Two people work together through a shared folder, and a Trello board or a Notion export can be imported.
 
-The application runs in the browser, and the data stays on the computer of whoever uses it. The other side of it is stated on its page: with no server there is only one copy, which is why exporting is a main function rather than a menu entry.
+The application runs in the browser, and the data stays on the computer of whoever uses it. The limit is stated on its page: with no server there is only one copy, which is why exporting is a main function rather than a menu entry.
 
-It is the same way of building that we apply to custom projects, on a small case: processing on the machine of whoever uses the software, data that stays where it already is. If the way you work asks for something the app does not do, that is where we start.
+It is the same way of building that we apply to custom projects, on a small case: processing on the machine of whoever uses the software, data that stays where it already is. If you need a function the app does not offer, we can assess it together.
 
 ## Sources
 

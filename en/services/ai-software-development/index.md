@@ -47,7 +47,7 @@ Software designed and developed entirely in Europe.
 
 *The proof · what you can read*
 
-### The method is public, and so is the code.
+### The code and the method you can consult.
 
 The applications we publish free of charge on this site have public source code, with the tests that come with them: you can read them, download them and try them without asking anybody. [The app catalogue](https://ggtechnologies.sm/en/app/).
 
@@ -57,7 +57,7 @@ Both can be checked before a contract is signed: the code we write, and the meth
 
 *What we set up*
 
-## Four steps that bring an agent into a development process.
+## How an agent is introduced into the development process.
 
 The four-hour course on Claude Code is in the [training catalogue](https://ggtechnologies.sm/en/training/); if the code cannot leave, the choice is [on-premise AI](https://ggtechnologies.sm/en/services/on-premise-ai/).
 
@@ -149,11 +149,11 @@ Yes, and it is one of the uses that pays off most: reading code nobody has looke
 
 ## Technical analysis on the same subject.
 
-### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 
-### [Planning a project that does not slip](https://ggtechnologies.sm/en/insights/project-planning/)
+### [Project estimates and planning](https://ggtechnologies.sm/en/insights/project-planning/)
 
 Why project estimates are almost always optimistic, what research has measured, and seven planning habits for small companies and professional firms.
 
@@ -177,7 +177,7 @@ The choice between a local, hybrid or cloud installation starts from your data.
 
 ## Would you like to try an agent on your code?
 
-Tell us how the team works today and where the time goes. We start from a real task, not from a demonstration.
+Tell us how the team works today and where the time goes. We start from a real task.
 
 - [Email us](mailto:info@ggtechnologies.sm?subject=AI%20in%20software%20development)
 - [Call us](tel:+3780549900824)

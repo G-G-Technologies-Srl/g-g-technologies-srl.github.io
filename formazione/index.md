@@ -63,7 +63,7 @@ Amministratore delegato di G&G Technologies. Ha completato il programma europeo 
 
 *I corsi*
 
-## Sette corsi in due aree: i fondamenti e gli agenti per funzione aziendale.
+## Il catalogo: corsi di base e corsi per funzione aziendale.
 
 ### Uso professionale dell'AI
 
@@ -206,13 +206,13 @@ Sì. I corsi in sede sono riservati ai partecipanti dell'azienda che li richiede
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 
-### [Pianificare un progetto che non slitta](https://ggtechnologies.sm/insights/pianificazione-progetti/)
+### [Stime e pianificazione dei progetti](https://ggtechnologies.sm/insights/pianificazione-progetti/)
 
 Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
 

@@ -135,13 +135,13 @@ That a heart trace is distinctive enough to tell one person from another, so a w
 
 ## Technical analysis on the same subject.
 
-### [The phone you already own is your first sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
+### [The smartphone as a sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
 
-Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 
-### [A number is not a measurement](https://ggtechnologies.sm/en/insights/number-or-measurement/)
+### [Indicators and measurements](https://ggtechnologies.sm/en/insights/number-or-measurement/)
 
-What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
+What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
 
 ## Where to go next
 

@@ -49,30 +49,6 @@ Keeps projects, written pages, tasks and deadlines in one place, on your own com
 
 Business
 
-*Free and open source*
-
-### [AstroDroid](https://ggtechnologies.sm/en/app/astrodroid/)
-
-Asteroids that break apart, a ship with no brakes, and a token. The high score table stays on this computer.
-
-Games
-
-*Free and open source*
-
-### [SPRONIA](https://ggtechnologies.sm/en/app/spronia/)
-
-You fly by flapping and the higher rider wins. Runs in the browser, with no server.
-
-Games
-
-*Free and open source app*
-
-### [Recinto](https://ggtechnologies.sm/en/app/recinto/)
-
-Cut the field to claim it, while three different things try to stop you. The table stays on this computer.
-
-Games
-
 *How they are made*
 
 ## The same principle, in every app.
@@ -81,4 +57,4 @@ Each app opens from a web page and runs entirely in the browser. The processing 
 
 The source code is public: anyone can read it and check what the app does with the data. Each app page states the licence, the version and the date of the last update.
 
-The free apps cover project and invoice management, questionnaires, reading data in CSV format and a few games. Each app page describes what the app does and what it does not do.
+The free apps cover project and invoice management, questionnaires and reading data in CSV format. Each app page describes what the app does and what it does not do.

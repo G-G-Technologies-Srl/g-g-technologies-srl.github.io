@@ -117,6 +117,6 @@ Free · In the browser · Public source
 
 - [Plan Scope details](https://ggtechnologies.sm/en/app/plan-scope/)
 
-The apps can be installed like any other application on the computer and, after the first load, they also work offline. The apps page lists them all, games included.
+The apps can be installed like any other application on the computer and, after the first load, they also work offline. The apps page lists them all.
 
 [All free apps →](https://ggtechnologies.sm/en/app/) [How to install the apps →](https://ggtechnologies.sm/en/app/install/)

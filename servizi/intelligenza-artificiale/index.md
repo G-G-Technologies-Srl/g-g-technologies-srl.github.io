@@ -153,17 +153,17 @@ Si sceglie prima cosa si misura: ore risparmiate, errori evitati, tempi di rispo
 
 ## Analisi tecniche sullo stesso tema.
 
-### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 
 ### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
+### [Manuali di macchina sempre aggiornati](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
 
-Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un documento che regge: la procedura da una parte, i valori che scadono dall'altra.
+Perché un manuale d'impianto smette di essere corretto, e come si organizza: le procedure nel testo, i valori che cambiano in una tabella con la data.
 
 ## Per approfondire
 

@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The course*
 
-## Where the data goes, and which law applies.
+## The place of processing and the applicable law.
 
 Choosing a model is not only about the quality of the answers. What also matters is the jurisdiction the data answers to, the licence, and whether the model can run inside the organisation.
 

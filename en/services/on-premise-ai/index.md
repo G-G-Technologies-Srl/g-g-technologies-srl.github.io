@@ -23,9 +23,9 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *Where we start*
 
-## The data you would need AI on is the data that cannot leave.
+## Using AI on data that must stay in the company.
 
-Many companies stop short of AI for one reason: the data they would need to use it on is exactly the data that cannot leave. Medical records, contracts, designs, customer and supplier data.
+Many companies give up on AI because the data it would be useful for must stay on site: medical records, contracts, designs, customer and supplier data.
 
 The answer is a large language model (LLM) that runs inside your own infrastructure, which the documents do not leave: that is what on-premise and self-hosted mean. It is the principle Podz.AI is built on, and the same one we apply in tailored projects. For the GDPR the consequence is practical: there is no transfer to an outside provider, and the risk assessment becomes simpler.
 
@@ -43,13 +43,13 @@ Podz.AI, the AI workstation; Titanium AI, coming soon, for running models locall
 
 *The proof · Podz.AI*
 
-### The method described on this page is a program you can try.
+### Podz.AI applies the method described on this page.
 
 Everything written above — the model running inside your own infrastructure, the documents that never leave it, personal data masked when the cloud is needed — is already inside a program you can install today.
 
-It is called **Podz.AI**, it is our own product, and the trial runs for thirty days. You download it, give it your documents and watch what it does. If somebody tells you about on-premise AI, trying what they built is the quickest way to find out whether they can build it.
+It is called **Podz.AI**, it is our own product, and the trial runs for thirty days. The trial lets you judge our work on your own documents, before entrusting us with a project.
 
-The [release history](https://github.com/G-G-Technologies-Srl/digisense-releases/releases) is public too, along with the price list. It shows how long we have been maintaining it, which is something a quotation does not tell you.
+The [release history](https://github.com/G-G-Technologies-Srl/digisense-releases/releases) is public too, along with the price list. The history shows how long the product has been maintained.
 
 *How it works in practice*
 
@@ -81,7 +81,7 @@ AI reads documents and business systems where they already are, and there they s
 
 *How we work*
 
-## The choice between local, hybrid and cloud starts from the data, not from the technology.
+## The choice between local, hybrid and cloud is made according to the type of data.
 
 01
 
@@ -141,9 +141,9 @@ On your own servers. In an on-premise architecture the model runs inside your ow
 
 ### [The AI Act and client data](https://ggtechnologies.sm/en/insights/ai-act-client-data/)
 
-What a firm using AI on client data actually risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
+What a firm using AI on client data risks, between the AI Act, the GDPR and Italian Law 132/2025, and which measures it can take now.
 
-### [Before you hand an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
+### [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/)
 
 To an AI agent, the content it reads and the instructions it receives are the same text: that is prompt injection. Three questions to ask first.
 

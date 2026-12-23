@@ -22,15 +22,15 @@ It installs as an application and, on Chrome or Edge on a computer, keeps a copy
 
 *The starting point*
 
-## Whoever runs an event keeps it all in four different places.
+## A project's pages, tasks and deadlines in one place.
 
-A spreadsheet for the deadlines, email for the suppliers, a document for the running order, sticky notes for the rest. Each piece sits somewhere that suits that piece, and there is no single place that shows how far along you are.
+Anyone running an event or a job often uses a spreadsheet for the deadlines, email for the suppliers and a document for the notes. With the information split across several tools it is hard to know how far along the work is.
 
-Plan Scope holds the four together: the pages you write, the tasks with their dates, the progress and this week's deadlines. Once the page has loaded the app makes no further network request: you can watch that in your browser's developer tools.
+Plan Scope brings this information together: the pages you write, the tasks with their dates, the progress and this week's deadlines. Once the page has loaded the app makes no further network request: you can watch that in your browser's developer tools.
 
-The other side of it is stated up front, because it is worth knowing first: with no server, the data lives in the browser of whoever writes it. That is why exporting is a main function rather than a menu entry — a project comes out as one file, and goes back in identical.
+This choice has a limit: with no server, the data is only in the browser of whoever writes it. That is why exporting is a main function rather than a menu entry — a project comes out as one file, and goes back in identical.
 
-Working as two goes through a folder, not an account. Choose a folder inside Dropbox, OneDrive or Google Drive: the projects you share are written there as text files, one per page, and read back when a colleague changes them. The folder travels; the app still sends nothing to anybody.
+Working as two goes through a folder, not an account. Choose a folder inside Dropbox, OneDrive or Google Drive: the projects you share are written there as text files, one per page, and read back when a colleague changes them. The service that hosts the folder does the synchronising; the app does not transmit the data.
 
 ![The project on one screen: what needs doing now, the plan, the weeks ahead, the meetings, the decisions and who works on it.](https://ggtechnologies.sm/assets/shot-plan-scope-en.png)
 
@@ -141,7 +141,7 @@ PolyForm Shield 1.0.0. The code is public: it can be read, changed and used, com
 
 #### Status
 
-In use and maintained: the version number below is the real one, and it turns with every change. Inside the app there is a Guide, as a project to read in the editor itself, with the trial to run as two before trusting it.
+In use and maintained: the version number below is the current one and changes with every update. Inside the app there is a Guide, as a project to read in the editor itself, with the trial to run as two before trusting it.
 
 **Version** 4.63.1 · **Updated** 1 December 2026 · **Licence** PolyForm-Shield-1.0.0 · [Source code](https://github.com/G-G-Technologies-Srl/g-g-technologies-srl.github.io/tree/main/app/plan-scope)
 
@@ -163,7 +163,7 @@ Yes, through a folder. Choose a folder inside Dropbox, OneDrive or Google Drive 
 
 ### What if two people change the same page?
 
-Nobody loses anything. Yours stays as it is, theirs arrives beside it with their name in the title — “Running order (Marco's copy)” — and you compare. For tasks the last writer wins: they are small, and a look settles them.
+Both versions are kept. Yours stays as it is, theirs arrives beside it with their name in the title — “Running order (Marco's copy)” — and you compare. For tasks the last writer wins: they are small, and a look settles them.
 
 ### Can I open the pages with Obsidian?
 
@@ -193,13 +193,13 @@ With Chrome or Edge on a computer, press the install icon in the address bar, or
 
 On its own, and it tells you. Next to the app's name is its version. When a new one is ready the line shows both — the one you have and the one coming — with a green dot: tap it, the app reloads updated and your data stays where it is. If you do not tap it, the new version comes in at the next opening anyway. If you installed the app before this notice existed, the first time is by hand: close every window of the app and open it again; if the version still does not show next to the name, reload the page with Ctrl+F5, or ⌘⇧R on a Mac. From then on the app takes care of it.
 
-### And to remove it?
+### How is the app removed?
 
 Removing it is the system's job, not the app's: no website can uninstall itself, and that is a good rule. Inside the installed app, next to its name, there is «Installed»: tap it and it tells you where the command is on your system. One point worth knowing: with Chrome, Edge and Android removing the app leaves the data where it is, and deleting the data leaves the app where it is; with Safari, on Mac, iPhone and iPad, the installed app keeps data of its own, and removing it may delete them. If you no longer need the data, export the archive first.
 
 ## Need the same thing, built for you?
 
-If you have a process to organise and this app is not enough, describe the case to us. A person from the team answers, not an automated reply.
+If you have a process to organise and this app is not enough, describe the case to us. A person from the team will answer.
 
 - [Email us](mailto:info@ggtechnologies.sm?subject=Plan%20Scope%20%E2%80%94%20custom%20tooling%20for%20organising%20work)
 - [Call us](tel:+3780549900824)

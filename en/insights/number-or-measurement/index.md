@@ -1,72 +1,69 @@
 ---
-title: "A number is not a measurement: uncertainty and datasheets — G&G"
-description: "What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign."
+title: "Indicator or measurement: uncertainty and datasheets — G&G"
+description: "What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-08-12
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/en/insights/number-or-measurement/
 translation: https://ggtechnologies.sm/insights/numero-o-misura/index.md
 tags: [wearable, ia]
 ---
 
-# A number does not become a measurement because it has two decimals.
+# The difference between an indicator and a measurement in wearable devices.
 
-The cuff monitor is estimating too, and its own standard says so. An indicator becomes a measurement with a documented chain and a stated uncertainty. Then five things to look for in a datasheet.
+A value is a measurement when it has a documented chain of calibrations and a stated uncertainty. The five pieces of information to look for in a datasheet.
 
 *For people designing, specifying or buying devices that display a health number.*
 
-"My blood pressure is 128 over 82." The number comes from a watch. It is set in clean figures, with its unit, and it sits on the screen exactly where the number from a clinic device would sit.
+A watch and a clinic device can show the same blood pressure value, for example 128 over 82, with the same unit of measurement. To know how reliable each of them is, it is necessary to know **how that value was obtained and verified**.
 
-Then comes the question almost nobody asks: 128 over 82 **according to what**?
-
-It is not a hostile question, and it is the only one that separates a useful figure from a figure that looks useful. It applies equally to an app screen, to a supplier's datasheet and to the specification you are about to sign.
+This article explains the difference between an indicator and a measurement, and which information to look for in a device's datasheet or in a specification.
 
 ## Every measurement is an estimate
 
-**Measuring is not the opposite of estimating.** It is the most convenient misunderstanding, and it is the one that makes everything else wrong.
-
-The clinic device, the one with the cuff, is estimating too. It is worth seeing how, because that device is the yardstick for everything else.
+The clinic device, the one with the cuff, estimates blood pressure too. The way it works is a useful term of comparison.
 
 The cuff inflates until it closes off the artery in the arm, then deflates slowly. As the pressure in the cuff drops, blood starts flowing again with each beat and makes the artery wall vibrate. Small pressure oscillations are then recorded inside the cuff, growing at first, reaching a maximum and then falling away. From the way the amplitude of those oscillations changes, an algorithm derives the higher and lower figures, systolic and diastolic. This is the **oscillometric method**, and it is what almost every automated device on the market uses.
 
-Nobody, in this story, reads the pressure inside the artery. It is read inside a cuff, and the two numbers are worked back from it with a model — a model that, incidentally, differs from one manufacturer to the next. The international standard governing the clinical trial of these devices puts it plainly in its own scope: it speaks of the automated, non-invasive, intermittent **estimation** of arterial blood pressure.
+The pressure is therefore not read inside the artery. It is read inside a cuff, and the two numbers are worked back from it with a model — a model that, incidentally, differs from one manufacturer to the next. The international standard governing the clinical trial of these devices states this in its own scope, which speaks of the automated, non-invasive, intermittent **estimation** of arterial blood pressure.
 
-So the difference between the cuff's number and the watch's is not that one is true and the other made up. It lies in **what stands behind it**. And what stands behind it has two precise names, worth explaining properly once.
+So the difference between the cuff's number and the watch's is not that one is true and the other made up. It lies in **what stands behind it**. Two concepts describe it precisely.
 
 **The first is metrological traceability.** The international vocabulary of metrology — the shared dictionary of people who measure for a living, published by the bodies that look after the units of measurement — defines it as the property of a result whereby that result can be related to a reference through a documented unbroken chain of calibrations, each contributing to the measurement uncertainty.
 
-It is worth taking apart, because every word carries an obligation.
+Every term in the definition carries an obligation.
 
 *Calibration* means comparing what an instrument indicates with what a reference of known value indicates, and writing down the difference. *Reference* does not mean "another device that looks good to us": it means a measurement standard — a physical instrument or material, not a written document — whose own correctness has been checked against a higher standard, and so on up the line. *Chain* is that climb, one link after another. *Documented* means each link has a sheet of paper with a date and a signature. *Unbroken* means none of them is missing.
 
-If a link is missing, or if it exists but nobody wrote it down, the chain is not there — and without the chain the number stays a number. This is not a formality: it is the reason two different instruments, in two different places, can say the same thing and know how closely they agree.
+If a link is missing, or if it exists but nobody wrote it down, the chain is not there — and without the chain the number stays a number. Thanks to the chain, two different instruments, in two different places, can give results that are comparable.
 
 **The second is measurement uncertainty.** From the same vocabulary: a non-negative parameter describing the dispersion of the values that could reasonably be attributed to the measurand — the quantity you have decided to measure — based on the information available.
 
-In practice it is the ± that travels with the number. Saying "122 mmHg", that is 122 millimetres of mercury, the unit blood pressure is expressed in, means nothing on its own. Saying "122 mmHg with an uncertainty of 8 mmHg" means the true value reasonably sits between 114 and 130, and that anyone using it has to decide knowing that. A value with no uncertainty is not a cautious value: it is a value nothing is known about, because nobody has stated how far off it might be.
+In practice it is the ± that travels with the number. Saying "122 mmHg", that is 122 millimetres of mercury, the unit blood pressure is expressed in, means nothing on its own. Saying "122 mmHg with an uncertainty of 8 mmHg" means the true value reasonably sits between 114 and 130, and that anyone using it has to decide knowing that. If the uncertainty is not stated, there is no way of knowing how reliable the value is.
 
 The same vocabulary finally settles a word that gets misused daily. A **sensor** is "an element of a measuring system that is directly affected by a phenomenon, body, or substance carrying a quantity to be measured". An element. Not the system.
 
 The distinction matters because in the watch without a cuff the sensor is an LED shining on the skin and a photodiode measuring how much light comes back. That quantity changes with every beat, because the blood passing through the vessels under the skin changes: this is **photoplethysmography**, the same technique behind the heart rate your watch has been showing you for years. Between that optical signal and a blood pressure value, though, sit a model, a calibration done on the individual and a string of assumptions. Those, not the sensor, are what decide whether a measurement or an indication comes out.
 
-Hence the line worth taking away: **a number does not become a measurement because it has two decimals.**
+**The number of decimals therefore does not show whether a value is a measurement.**
 
-## Two watches on a wrist, and not the same thing
+## Watches with a cuff and without a cuff
 
 On a wrist, two devices can look like the same object. The first has a small inflatable cuff hidden in the strap and uses the oscillometric method described above: it is a clinic device shrunk down and worn on the wrist. The second has no cuff at all: it watches the light reflected off blood and derives a value from it with an algorithm, after an initial calibration on the person wearing it, usually against a cuff monitor.
 
 The first has **validation** studies behind it, and that is a precise word rather than a turn of phrase: you take a group of people, measure their blood pressure with the device under test and with a reference method, and look at how far the two diverge — against a threshold set in advance, which the device either meets or does not. The procedure is written down in a standard produced jointly by three organisations: the Association for the Advancement of Medical Instrumentation (AAMI), the European Society of Hypertension (ESH) and ISO, the international organisation that publishes technical standards.
 
-On the second, the one without a cuff, the literature is blunt. A comment published in 2026 in Hypertension Research, the journal of the Japanese Society of Hypertension, sums it up: at present there is no convincing evidence that any cuffless technology has the accuracy required for clinical use, and the scientific societies do not recommend it. It is written by Anastasios Kollias, of the hypertension centre at the University of Athens.
+On the second, the one without a cuff, the literature is cautious. A comment published in 2026 in Hypertension Research, the journal of the Japanese Society of Hypertension, sums it up: at present there is no convincing evidence that any cuffless technology has the accuracy required for clinical use, and the scientific societies do not recommend it. It is written by Anastasios Kollias, of the hypertension centre at the University of Athens.
 
 This is not one person's opinion. The same text recalls that the three reference guidelines — the European Society of Hypertension's of 2023, the European Society of Cardiology's of 2024 and the American one issued by the American Heart Association and the American College of Cardiology in 2025 — say the same thing in the way that counts: these devices should not be used to make clinical decisions.
 
 The technical reason lies in the calibration. The model is calibrated on you at one moment, and from there it carries on by extension. If the calibration ages, if you change posture, if the wrist is not at heart level — and blood pressure changes with the height at which you measure it, through the simple weight of the column of fluid — the model is working outside the conditions it was built in. Nobody notices, because the number comes out all the same.
 
-This is not a verdict on the technology, which keeps moving and improving. It is the order of the steps: the chain first, the decision after.
+The technology keeps improving. Before it is used for a clinical decision, however, the chain of checks described above is needed.
 
-## When a low number is the right one
+## An example: the Apple watch hypertension notification
 
 On 11 September 2025 the FDA, the United States agency that authorises the sale of medical devices, gave the go-ahead to a feature on the Apple watch that flags possible signs of hypertension. The submission has a number, K250507, and the file is public: everything that follows is read there.
 
@@ -80,7 +77,7 @@ The file contains the registered **intended purpose**, the formal declaration of
 - is not intended for use during pregnancy;
 - **and the absence of a notification does not indicate the absence of hypertension.**
 
-Five lines, and four of the five are there to take something away. That is what writing an intended purpose means: saying what the product does and, above all, what it does not.
+Much of the intended purpose states what the product does not do: this information is as important as the description of the feature.
 
 The measured performance sits in the same file. The study enrolled 2,229 people with no diagnosis of hypertension, who wore the watch for thirty days while measuring their blood pressure alongside with a home cuff monitor used as the reference; 1,863 supplied at least fifteen days of usable data.
 
@@ -94,9 +91,7 @@ The result comes in three figures. Before reading them it helps to know which qu
 
 That last figure holds at a prevalence of 31.4%, that is on the assumption that 31.4% of the group really is hypertensive. Each figure also comes with two numbers in brackets — for sensitivity, 37.2 to 45.3 — which are the **95% confidence interval**: the band in which the value can reasonably be placed, given that it was estimated on a group of people rather than on everybody.
 
-Sensitivity of 41.2% means the feature misses more than half the people who would turn out to be hypertensive. On a product sheet that reads like a disaster.
-
-It is not. That feature is not a diagnostic instrument and does not claim to be: **it exists to send somebody off to measure their blood pressure with a cuff.** Judged against that purpose, the high specificity is the property that counts, because it means few notifications sent for nothing, and so few people packed off to a doctor for nothing. And the low sensitivity costs less than it seems — not because silence is good news, but because the file says in plain words that it is not.
+Sensitivity of 41.2% means the feature misses more than half the people who would turn out to be hypertensive. The value has to be read against the declared purpose. That feature is not a diagnostic instrument and does not claim to be: **it exists to send somebody off to measure their blood pressure with a cuff.** Judged against that purpose, the high specificity is the property that counts, because it means few notifications sent without reason. The low sensitivity is offset by an explicit warning: the absence of a notification does not rule out hypertension.
 
 > A number cannot be judged on its own. It is judged against the intended purpose — and the intended purpose is a design decision, not a line of marketing.
 
@@ -128,35 +123,35 @@ One last detail, and it concerns the standard itself. ISO reviews its documents 
 
 **Even the standard that says how a device is verified has an expiry date.** If you cite a standard in a specification, cite the date on which you checked what state it was in.
 
-## The ten-minute test
+## Five pieces of information to look for in a datasheet
 
-Take the datasheet of the device you are about to buy, or the specification you are about to sign. Do not read it end to end: look for these five things, and note which ones you find.
+Take the datasheet of the device you are about to buy, or the specification you are about to sign. There is no need to read it end to end: look for these five pieces of information and note which are present.
 
-1. **The quantity and the unit of measurement.** What it declares it measures, and in what unit. If you find "index", "score" or "level" with no unit, it is not a measurement: it is an indicator, a number the manufacturer has built on a scale of its own. That can be perfectly fine — as long as nobody makes decisions as though it were a measurement.
+1. **The quantity and the unit of measurement.** What it declares it measures, and in what unit. If you find "index", "score" or "level" with no unit, it is not a measurement: it is an indicator, a number the manufacturer has built on a scale of its own. It is usable, as long as nobody makes decisions as though it were a measurement.
 2. **The reference.** What it was compared against, by whom and when. "Compared against a reference device" is not a useful answer: you need to know which device, calibrated by whom, and with what calibration due date. Without that, the chain above breaks at the first link.
-3. **The uncertainty.** A ± with the interval stated, and the conditions under which it holds. If it is absent, that value was not stated: it was merely displayed. And a value that is merely displayed cannot be challenged, because it promises nothing.
+3. **The uncertainty.** A ± with the interval stated, and the conditions under which it holds. If it is absent, that value was not stated: it was merely displayed.
 4. **The conditions of the trial.** Were the people seated, still, at rest? How many were there, and who were they? If the device is worn all day and the trial was run sitting still, you have data from a condition the wearer will rarely be in.
 5. **The intended purpose, written out in full, and who signs it.** You saw one a few lines up. Compare it with the one on the manufacturer's website and the one in the contract: if the three disagree, the binding one is the most demanding, and it is never the website.
 
-If only two of the five turn up, the problem is not the device. It is that you are about to decide using a number you cannot read.
+If several are missing, it is advisable to ask the manufacturer for them before deciding.
 
-## Where the line falls, and when it gets drawn
+## The choice between indicator and measurement is made at the start
 
-The line between an indicator and a measurement does not move at the end. By the time the product exists the data has already been produced in a particular way — with that sensor, that calibration, those test conditions — and changing what it is means producing it again, not rewriting its description.
+By the time the product exists the data has already been produced in a particular way — with that sensor, that calibration, those test conditions — and changing what it is means producing it again, not rewriting its description.
 
-It gets drawn at the start, and the decision has three exits.
+The decision therefore has to be taken at the start. There are three possible cases.
 
 | What you declare | What you need to have | What you cannot do |
 |---|---|---|
 | An indicator, or a trend | a scale consistent over time, and an interface that does not make it look like something else | let a clinical decision depend on that number, yours or the reader's |
 | A measurement | the documented chain, the stated uncertainty, and validation to the standard of the field | find out downstream which standard applied, once the trial is already done |
-| You have not decided | — | anything: it is the costliest route, because it gets walked twice |
+| You have not decided | — | declare the value as a measurement; the work may have to be redone |
 
-The third row is the one taken most often, and not out of carelessness. You end up there because the question sounds bureaucratic right up until the product is ready, and turns into the most expensive question there is exactly a minute later — when changing the answer means redoing the trials.
+The third case is frequent, because the question may seem a mere formality. Once the product is finished, however, changing the answer means redoing the trials.
 
 ## What to do, in order
 
-The test above is for reading somebody else's device. If you are the one designing it, this is the order of work.
+The list above is for reading somebody else's device. If you are the one designing it, this is the order of work.
 
 1. **Write the intended purpose before the architecture**, in one sentence, and have it signed by whoever will answer for the product. It is the document that decides all the others, and it should be written while changing it still costs little.
 2. **Decide whether the number is a value or a trend**, and put that in the interface, not only in the manual. Whoever is looking at the screen has not read the manual, and the standard itself treats this as a design problem.
@@ -174,7 +169,7 @@ The study has a DOI, a permanent identifier that always leads to the same docume
 
 DigiSense®, the framework we build our sensor, AI and robotics work on, keeps data acquisition, processing and the decision that follows separate. That separation serves this purpose too: the model doing the estimating can be changed without touching what was acquired, and it stays on record which of the two produced the number somebody looked at.
 
-If you have a device that shows a number and you do not know which of the three rows of that table it sits in, that is where to start.
+If you have a device that shows a number and you do not know whether it is an indicator or a measurement, we can help you establish it.
 
 ## Sources
 

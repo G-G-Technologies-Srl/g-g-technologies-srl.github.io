@@ -5,20 +5,19 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-09-18
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/insights/pianificazione-progetti/
 translation: https://ggtechnologies.sm/en/insights/project-planning/index.md
 tags: [automazione]
 ---
 
-# Un progetto slitta il giorno in cui si fa la stima.
+# Perché le stime dei progetti sono ottimiste, e come correggerle.
 
-Anche la stima pessimistica, di solito, è ottimista. Cosa hanno misurato gli studi su stime, attenzione e interruzioni, e sette abitudini per organizzare commesse, eventi e lavori con pochi collaboratori.
+Che cosa hanno misurato gli studi su stime, attenzione e interruzioni, e sette abitudini per organizzare commesse, eventi e lavori con pochi collaboratori.
 
 *Per piccole aziende, studi professionali e chi segue più lavori e più scadenze insieme.*
 
-In una piccola azienda, il piano di un lavoro di solito sta in quattro posti. Le date in un foglio di calcolo, gli accordi nella posta, le decisioni in una chat, e il resto nella testa di chi lo segue. Funziona finché quella persona è in ufficio e il cliente non sposta niente.
-
-Poi una data si sposta, e nessuno sa dire subito che cos'altro si sposta con lei.
+In una piccola azienda il piano di un lavoro è spesso diviso fra un foglio di calcolo, la posta e una chat, e una parte delle informazioni la conosce solo chi lo segue. Quando una data cambia, è difficile sapere subito quali altre attività ne risentono.
 
 Questo articolo raccoglie quello che la ricerca ha misurato sulla pianificazione — le stime, l'attenzione, le interruzioni — e lo traduce in sette abitudini che si adottano senza un ufficio progetti. Gli esempi vengono da un caso piccolo e concreto: una fiera da preparare, con tre persone e una ventina di attività.
 
@@ -38,13 +37,13 @@ C'è una condizione, ed è quella che di solito manca: **le date vere devono ess
 
 ![La linea del tempo di Plan Scope: ogni attività occupa i giorni che le servono, e quelle concluse restano in fondo con le loro date. Un progetto chiuso diventa la stima del successivo.](https://ggtechnologies.sm/assets/shot-plan-scope-timeline-it.png)
 
-## Un piano scritto restituisce attenzione
+## Un piano scritto riduce le distrazioni
 
 Un lavoro aperto occupa la mente anche quando non ci si sta lavorando. Chi segue più commesse insieme lo sa: il preventivo da mandare torna in mente durante la riunione su un altro cliente.
 
-Nel 2011 E. J. Masicampo e Roy Baumeister lo hanno misurato. Un obiettivo non ancora raggiunto produce pensieri che si intromettono nelle altre attività e ne peggiorano il risultato. Poi hanno cercato che cosa li fa cessare, e la risposta è stata inattesa. Non serve raggiungere l'obiettivo: basta **fare un piano concreto** per raggiungerlo. Scritto il piano, l'interferenza scompare.
+Nel 2011 E. J. Masicampo e Roy Baumeister lo hanno misurato. Un obiettivo non ancora raggiunto produce pensieri che si intromettono nelle altre attività e ne peggiorano il risultato. Poi hanno cercato che cosa li fa cessare, e la risposta è stata inattesa. È sufficiente **fare un piano concreto** per raggiungere l'obiettivo. Scritto il piano, l'interferenza scompare.
 
-È la ragione pratica per scrivere le cose, e non ha niente di burocratico. Un piano scritto è attenzione restituita al lavoro di oggi.
+È una ragione pratica per scrivere il piano: permette di concentrarsi sul lavoro in corso.
 
 Conta anche dove lo si scrive. Gli appunti di un incontro in un quaderno e la scadenza che ne deriva in un calendario sono due metà dello stesso pensiero, in due posti diversi. Tenere la pagina scritta accanto alle attività che ne nascono evita di ricostruire il filo ogni volta che si riprende in mano il lavoro.
 
@@ -62,7 +61,7 @@ Poi c'è quello che un'attività aspetta. «Ordinare i gadget» non può partire
 
 ![La bacheca di Plan Scope: ogni scheda porta la data e chi se ne occupa. «Ordinare i gadget» dichiara che aspetta i preventivi, e i traguardi sono segnati come tali.](https://ggtechnologies.sm/assets/shot-plan-scope-bacheca-it.png)
 
-## Un posto solo, perché le informazioni si perdono nei passaggi
+## Le informazioni del piano in un solo strumento
 
 L'indagine *Anatomy of Work* di Asana, condotta nel 2023 su 9.615 lavoratori d'ufficio in sei paesi, stima che il 58% della giornata vada nel lavoro che serve a coordinare il lavoro: cercare informazioni, chiedere a che punto è una cosa, passare da un'applicazione all'altra. Gli intervistati ne usano in media 8,8. Fra chi ne usa da sei a quindici, il 15% dichiara di perdere messaggi e azioni; oltre le sedici, il 25%.
 
@@ -72,7 +71,7 @@ Nessuno strumento elimina la posta o il telefono. Quello che si può decidere è
 
 ![La scheda di un progetto in Plan Scope: l'avanzamento, i prossimi impegni, chi ci lavora e i documenti, in una sola schermata.](https://ggtechnologies.sm/assets/shot-plan-scope-it.png)
 
-## Le interruzioni restano. Conta quanto costa riprendere
+## Riprendere il lavoro dopo un'interruzione
 
 Gloria Mark, all'Università della California a Irvine, studia da vent'anni come si lavora davanti a uno schermo. Nel 2004 l'attenzione restava su uno schermo in media due minuti e mezzo prima di passare ad altro; nelle misure degli ultimi anni, 47 secondi.
 
@@ -98,13 +97,13 @@ Le scadenze, poi, devono arrivare dove si guarda già. Per molti professionisti 
 
 Un piano contiene più di quanto sembri: i nomi dei clienti, i prezzi concordati, i recapiti dei fornitori, a volte i dettagli di una pratica. Se il piano vive su un servizio online, quel servizio tratta dati personali per conto di chi lo usa. Il GDPR, all'articolo 28, chiede di scegliere fornitori che offrano garanzie sufficienti e di regolare il rapporto con un contratto.
 
-È una decisione da prendere sapendo di prenderla. Per molte piccole realtà esiste anche una strada più corta: uno strumento che tiene i dati sul computer di chi lo usa, e per lavorare in due una cartella condivisa che l'azienda usa già, in Dropbox, OneDrive o Google Drive. I file del piano stanno dove stanno già gli altri documenti dello studio, e l'elenco dei fornitori resta quello di prima.
+Per molte piccole realtà esiste anche un'alternativa: uno strumento che tiene i dati sul computer di chi lo usa, e per lavorare in due una cartella condivisa che l'azienda usa già, in Dropbox, OneDrive o Google Drive. I file del piano stanno dove stanno già gli altri documenti dello studio, e l'elenco dei fornitori resta quello di prima.
 
 ## Cosa fare, in ordine
 
 1. **Scrivere l'obiettivo in una riga, con la data di consegna.** Se non sta in una riga, i progetti sono due.
 2. **Prima di stimare, cercare il lavoro simile più recente** e guardare quanto è durato davvero. La stima parte da lì, non da come dovrebbe andare questa volta.
-3. **Spezzare il lavoro in attività con un verbo, una persona e una data.** Un'attività senza persona non è di nessuno; senza data, non ha fretta.
+3. **Spezzare il lavoro in attività con un verbo, una persona e una data.** Senza una persona l'attività non ha un responsabile; senza data non ha una priorità chiara.
 4. **Segnare che cosa aspetta che cosa, e i traguardi**: i due o tre momenti da cui dipende tutto il resto.
 5. **Tenere appunti e decisioni accanto alle attività** che ne derivano, nello stesso progetto.
 6. **Rivedere il piano una volta la settimana, nello stesso giorno e alla stessa ora.** È un'intenzione di attuazione applicata al piano stesso: senza un *quando*, la revisione salta alla prima settimana piena.
@@ -114,9 +113,9 @@ Un piano contiene più di quanto sembri: i nomi dei clienti, i prezzi concordati
 
 Queste abitudini sono il motivo per cui abbiamo costruito [Plan Scope](https://ggtechnologies.sm/app/plan-scope/), un'applicazione gratuita, con il codice pubblico, per organizzare progetti, eventi e commesse. Tiene insieme le pagine scritte e le attività con le loro date, e bacheca, calendario e linea del tempo sono tre viste della stessa lista. Le scadenze escono come calendario con il promemoria dentro il file, quindi suonano sul telefono anche ad app chiusa. Si lavora in due attraverso una cartella condivisa, e si importano una bacheca Trello o un export Notion.
 
-L'applicazione gira nel browser, e i dati restano sul computer di chi la usa. Il rovescio è dichiarato nella sua scheda: senza un server la copia è una sola, per questo l'esportazione è una funzione principale e non una voce di menu.
+L'applicazione funziona nel browser, e i dati restano sul computer di chi la usa. Il limite è dichiarato nella sua scheda: senza un server la copia è una sola, per questo l'esportazione è una funzione principale e non una voce di menu.
 
-È lo stesso modo di costruire che applichiamo ai progetti su misura, su un caso piccolo: elaborazione sulla macchina di chi usa il software, dati che restano dove sono già. Se il vostro modo di lavorare chiede qualcosa che l'app non fa, si parte da lì.
+È lo stesso modo di costruire che applichiamo ai progetti su misura, su un caso piccolo: elaborazione sulla macchina di chi usa il software, dati che restano dove sono già. Se vi serve una funzione che l'app non prevede, possiamo valutarla insieme.
 
 ## Fonti
 

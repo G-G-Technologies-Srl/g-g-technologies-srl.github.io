@@ -49,30 +49,6 @@ Tiene in un unico spazio progetti, pagine scritte, attività e scadenze, sul vos
 
 Gestionale
 
-*App gratuita e open source*
-
-### [AstroDroid](https://ggtechnologies.sm/app/astrodroid/)
-
-Asteroidi che si spezzano, una nave senza freni e un gettone. La classifica resta su questo computer.
-
-Svago
-
-*App gratuita e open source*
-
-### [SPRONIA](https://ggtechnologies.sm/app/spronia/)
-
-Si vola a battiti d'ala e vince chi è più in alto. Funziona nel browser, senza server.
-
-Svago
-
-*App gratuita e open source*
-
-### [Recinto](https://ggtechnologies.sm/app/recinto/)
-
-Si taglia il campo per conquistarlo, mentre tre minacce diverse provano a impedirlo. La classifica resta qui.
-
-Svago
-
 *Come sono fatte*
 
 ## Lo stesso principio, in ogni app.
@@ -81,4 +57,4 @@ Ogni app si apre da una pagina web e lavora interamente nel browser. L'elaborazi
 
 Il codice è pubblico: chiunque può leggerlo e verificare che cosa fa l'app con i dati. Ogni scheda indica la licenza, la versione e la data dell'ultimo aggiornamento.
 
-Le app gratuite coprono la gestione di progetti e fatture, i questionari, la lettura dei dati in formato CSV e alcuni giochi. Ogni scheda descrive che cosa fa l'app e che cosa non fa.
+Le app gratuite coprono la gestione di progetti e fatture, i questionari e la lettura dei dati in formato CSV. Ogni scheda descrive che cosa fa l'app e che cosa non fa.

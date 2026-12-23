@@ -23,7 +23,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 *The course*
 
-## A shared rule, before the tools.
+## Common rules for using AI assistants at work.
 
 AI assistants are already in companies, often used by each person in their own way. The course sets a shared rule: what may be uploaded, how a request is written, how an answer is checked.
 

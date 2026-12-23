@@ -25,7 +25,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Sensor, firmware and platform are designed together.
 
-The firmware is the program that makes the device's electronics work. Together with the sensor and the platform it forms a chain, which ends when a doctor or a coach acts on the reading. If one link is weak — battery life, signal quality, the way the data reaches the person who has to read it — the device ends up in a drawer.
+The firmware is the program that makes the device's electronics work. Together with the sensor and the platform it forms a chain, which ends when a doctor or a coach acts on the reading. If one link is weak — battery life, signal quality, the way the data reaches the person who has to read it — the device stops being used.
 
 We design the whole chain. Electronics and firmware on one side, the platform that collects and processes the data on the other. We have built wearable solutions for vital-signs monitoring in both healthcare and sport.
 
@@ -45,7 +45,7 @@ Our [DigiSense®](https://ggtechnologies.sm/en/digisense/) framework is the base
 
 *The research behind it*
 
-### Nine hundred emergency workers, twelve months of measurements.
+### The study in “Sensors” with 900 emergency workers.
 
 This page describes a method. That method was tested in a study published in “Sensors”, a peer-reviewed journal: a cloud architecture that continuously follows the electrocardiogram and breathing of paramedics and medical workers while they work, and raises alarm events to a control centre in real time.
 
@@ -137,7 +137,7 @@ Production rollout, maintenance and evolution over time.
 
 ### Do you handle the hardware too, or only the software?
 
-Both. We design custom electronics and firmware, and the platform that collects and processes the data. They are two halves of the same project: separating them is the fastest way to end up with a device nobody uses.
+Both. We design custom electronics and firmware, and the platform that collects and processes the data. Designing them together avoids incompatibilities between the device and the platform.
 
 ### What is the difference between a medical and a sports wearable?
 
@@ -149,7 +149,7 @@ Yes. Often the hardware already exists and what is missing is the platform that 
 
 ### Does the device end up certified as a medical device?
 
-A notified body signs the marking, and the path starts from the device class. We design the electronics, the firmware and the platform inside that path: classification, documentation, software development to the relevant standard. The first thing we tell you is which class your case falls into — often it sits outside the medical perimeter altogether, and the quote changes accordingly.
+The CE marking is affixed by the manufacturer, who is responsible for the conformity of the device. From risk class IIa upwards a certificate from a notified body is needed as well, that is, from an independent body designated by the state. We design the electronics, the firmware and the platform inside that path: classification, documentation, software development to the relevant standard. The first thing we tell you is which class your case falls into — often it sits outside the medical perimeter altogether, and the quote changes accordingly.
 
 ### Where does patient data end up?
 
@@ -159,17 +159,17 @@ Wherever you decide. We also build architectures where processing stays on your 
 
 ## Technical analysis on the same subject.
 
-### [A number is not a measurement](https://ggtechnologies.sm/en/insights/number-or-measurement/)
+### [Indicators and measurements](https://ggtechnologies.sm/en/insights/number-or-measurement/)
 
-What really separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
+What separates an indicator from a measurement, why even a cuff monitor is estimating, and what to look for in a datasheet before you sign.
 
-### [Hardware longevity has become a requirement](https://ggtechnologies.sm/en/insights/durability-by-design/)
+### [Device longevity: the European requirements](https://ggtechnologies.sm/en/insights/durability-by-design/)
 
 Ecodesign, the right to repair and the battery regulation stack up: what changes for hardware designers, and what to decide before the architecture.
 
-### [The phone you already own is your first sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
+### [The smartphone as a sensor](https://ggtechnologies.sm/en/insights/phone-as-a-sensor/)
 
-Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough.
+Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed.
 
 ## Where to go next
 

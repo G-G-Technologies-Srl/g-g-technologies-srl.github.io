@@ -23,7 +23,7 @@ Software · 4 dicembre 2026
 
 Il cambio di account costa attenzione, riservatezza e ordine. Una giornata con un profilo per ogni attività mostra come recuperarli, e da dove cominciare.
 
-Gian Angelo Geminiani · 9 minuti di lettura
+Gian Angelo Geminiani · 8 minuti di lettura
 
 Software · IA
 
@@ -81,11 +81,11 @@ Dal 2027 la fatturazione elettronica interna è obbligatoria a San Marino sopra 
 
 Organizzazione · 18 settembre 2026
 
-#### [Pianificare un progetto che non slitta](https://ggtechnologies.sm/insights/pianificazione-progetti/)
+#### [Stime e pianificazione dei progetti](https://ggtechnologies.sm/insights/pianificazione-progetti/)
 
 Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la ricerca, e sette abitudini di pianificazione per piccole aziende e studi.
 
-11 minuti di lettura · Automazione
+10 minuti di lettura · Automazione
 
 ### Agosto 2026
 
@@ -93,51 +93,51 @@ Perché le stime di un progetto sono quasi sempre ottimiste, cosa ha misurato la
 
 Misura · 12 agosto 2026
 
-#### [Un numero non è una misura](https://ggtechnologies.sm/insights/numero-o-misura/)
+#### [Indicatori e misure](https://ggtechnologies.sm/insights/numero-o-misura/)
 
-Che cosa distingue davvero un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
+Che cosa distingue un indicatore da una misura, perché anche il misuratore a bracciale stima, e cosa cercare in una scheda tecnica prima di firmare.
 
-20 minuti di lettura · Wearable · IA
+19 minuti di lettura · Wearable · IA
 
 Progettazione · 11 agosto 2026
 
-#### [Il manuale invecchia prima della macchina](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
+#### [Manuali di macchina sempre aggiornati](https://ggtechnologies.sm/insights/documentazione-che-non-invecchia/)
 
-Perché un manuale d'impianto diventa falso in una riga sola, e come si monta un documento che regge: la procedura da una parte, i valori che scadono dall'altra.
+Perché un manuale d'impianto smette di essere corretto, e come si organizza: le procedure nel testo, i valori che cambiano in una tabella con la data.
 
-9 minuti di lettura · Automazione · Robotica
+8 minuti di lettura · Automazione · Robotica
 
 Agenti autonomi · 11 agosto 2026
 
-#### [Prima di dare le chiavi a un agente AI](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
+#### [Agenti AI: azioni, accessi e credenziali](https://ggtechnologies.sm/insights/agenti-autonomi-perimetro/)
 
 Per un agente AI il contenuto che legge e le istruzioni che riceve sono lo stesso testo: è la prompt injection. Tre domande prima di collegarlo alla posta.
 
-10 minuti di lettura · IA · Automazione
+8 minuti di lettura · IA · Automazione
 
 Progettazione · 11 agosto 2026
 
-#### [Il telefono che avete già è il primo sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
+#### [Lo smartphone come sensore](https://ggtechnologies.sm/insights/telefono-come-sensore/)
 
-Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque confini oltre i quali smette di bastare.
+Prima di comprare hardware per un pilota: cosa uno smartphone dismesso misura già, e i cinque limiti oltre i quali serve un dispositivo dedicato.
 
-10 minuti di lettura · Robotica · Automazione
+9 minuti di lettura · Robotica · Automazione
 
 Progettazione · 11 agosto 2026
 
-#### [La durata dell'hardware è diventata un requisito](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
+#### [Durata dei dispositivi: i requisiti europei](https://ggtechnologies.sm/insights/durabilita-per-progetto/)
 
 Ecodesign, diritto alla riparazione e regolamento batterie si sommano: cosa cambia per chi progetta hardware e cosa decidere prima dell'architettura.
 
-10 minuti di lettura · Wearable · Robotica
+9 minuti di lettura · Wearable · Robotica
 
 AI Act · 7 agosto 2026
 
 #### [AI Act e dati dei clienti](https://ggtechnologies.sm/insights/ai-act-dati-clienti/)
 
-Cosa rischia davvero uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
+Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-14 minuti di lettura · IA
+13 minuti di lettura · IA
 
 *Come sono scritti*
 

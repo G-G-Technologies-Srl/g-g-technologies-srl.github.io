@@ -1,28 +1,27 @@
 ---
 title: "Using a smartphone as a sensor in a pilot project — G&G"
-description: "Before buying hardware for a pilot: what a retired smartphone already measures, and the five boundaries where it stops being enough."
+description: "Before buying hardware for a pilot: what a retired smartphone already measures, and the five limits beyond which a dedicated device is needed."
 author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-08-11
+updated: 2026-12-23
 canonical: https://ggtechnologies.sm/en/insights/phone-as-a-sensor/
 translation: https://ggtechnologies.sm/insights/telefono-come-sensore/index.md
 tags: [robotica, automazione]
 ---
 
-# Before buying hardware, open the drawer of old phones.
+# Using a retired smartphone as a sensor in a pilot project.
 
-A retired phone already has the sensors, the network and the compute to tell you whether your data exists. And five boundaries where it becomes a mistake.
+A retired phone already has the sensors, the network and the compute to check whether the data you need exists. The article also sets out the five limits beyond which a dedicated device is needed.
 
 *For people validating an IoT idea before committing a budget.*
 
-Before you buy hardware for a pilot, open the drawer of retired phones. Inside you will find an accelerometer, a gyroscope, a magnetometer, a satellite receiver, one or more cameras, a light sensor, often a barometer, Wi-Fi, Bluetooth, a cellular modem, a battery, a screen and a processor.
+A retired smartphone can serve as a sensor in the first phase of a pilot project. It contains an accelerometer, a gyroscope, a magnetometer, a satellite receiver, one or more cameras, a light sensor, often a barometer, Wi-Fi, Bluetooth, a cellular modem, a battery, a screen and a processor.
 
-It is the most underrated hardware a company owns. It has been bought, it has been written off, and now it sits in a drawer because the screen is cracked.
+It makes it possible to answer, quickly and at low cost, a preliminary question of many projects with networked sensors (IoT): **does the data you need exist, and is it good enough?**
 
-This is not a proposal about virtuous recycling. It is a way to answer quickly, and at almost no cost, the question that stalls most IoT projects: **does the data you need exist, and is it good enough?**
-
-There are boundaries, though, beyond which this route becomes a mistake. They matter more than the route itself, and they come further down.
+The article describes the sensors available, the advantages for the pilot and the limits beyond which a dedicated device is needed.
 
 ## What is already on board
 
@@ -44,11 +43,9 @@ Then there is the part that normally costs more than the sensors: the network co
 
 On a microcontroller board, putting the same things together means a dozen components to choose and a month of work making them talk to each other.
 
-## The advantage is not the saving
+## The advantage is time
 
-This is the most common misunderstanding. The point is not free sensors: MEMS modules cost a few euros, and on a real project that saving goes unnoticed.
-
-The advantage is **how long it takes you to get the first reading**.
+MEMS modules cost a few euros, so the saving on sensors is marginal. The main advantage is **how long it takes you to get the first reading**.
 
 With a phone, a few hours pass between the idea and the first real measurement. You can put the device where it will actually go — on the machine, on the vehicle, on the person — and look at the numbers before deciding anything about the architecture.
 
@@ -61,15 +58,15 @@ In those hours you answer the questions that decide the project:
 
 A pilot that answers "no, that signal is not there" in three days is worth far more than one that gets there in six months, with the final hardware already ordered.
 
-## Where it stops being enough
+## The limits of the smartphone
 
-This is the part that matters, and the part nobody usually mentions. A phone is an excellent instrument for finding out, and a poor finished product. There are five boundaries, and they are sharp.
+A smartphone is suited to testing an idea, not to becoming the final product. There are five main limits.
 
-**The battery.** In a device that has to stay on for years, the lithium cell is the first component to reach the end of its life, and in a phone it cannot be changed without opening the case. A battery swelling inside an electrical cabinet, or on a person, is not a nuisance: it is a hazard. If the pilot becomes permanent, power has to be rebuilt from scratch.
+**The battery.** In a device that has to stay on for years, the lithium cell is the first component to reach the end of its life, and in a phone it cannot be changed without opening the case. A battery swelling inside an electrical cabinet, or on a person, is a hazard. If the pilot becomes permanent, power has to be rebuilt from scratch.
 
-**The environment.** A phone is not meant to sit at 60 °C inside an electrical cabinet, under constant vibration, in damp or dust. It survives far more than you would expect, and that is why it misleads: it works for weeks and then stops, usually just as you have started to rely on it.
+**The environment.** A phone is not meant to sit at 60 °C inside an electrical cabinet, under constant vibration, in damp or dust. It may work for weeks and then fail.
 
-**Updates.** This is the most underestimated constraint. A phone that no longer receives security updates is a computer attached to your network whose faults nobody fixes any more. The numbers are these: Pixels from model 8 onwards and Galaxy devices from the S24 series onwards get **seven years** of system and security updates from the model's release; on earlier models the security updates stop at five years. A second-hand phone has already used up part of that period. And when the updates end the phone does not merely get slow: it becomes the way into your network.
+**Updates.** This is the most underestimated constraint. A phone that no longer receives security updates is a computer attached to your network whose faults nobody fixes any more. The numbers are these: Pixels from model 8 onwards and Galaxy devices from the S24 series onwards get **seven years** of system and security updates from the model's release; on earlier models the security updates stop at five years. A second-hand phone has already used up part of that period. When the updates end, the phone can become a way into your network.
 
 **Measurement with legal standing.** If the data is used to invoice, to certify, to trigger mandatory maintenance or to document an acceptance test, being accurate is not enough. It has to be **traceable to a standard**: comparable, through a documented chain of calibrations, with the national standard for that quantity. A smartphone's factory calibration is not, and no amount of software makes it so.
 
@@ -95,7 +92,7 @@ In some cases it is not a step towards something else: it is the right choice at
 | Temporary sensor network, for a measurement campaign | the device comes off at the end, so lifetime is not a problem |
 | Collecting data to train a model | here you need variety of examples, not a traceable measurement |
 
-That last row is the most useful, and the least used. A vision or classification model needs many examples gathered in the right place. Ten retired phones, mounted for a fortnight on ten different machines, give an amount of data no single bench prototype can give. And they bring out something awkward but useful: that the ten machines do not behave alike.
+The last case deserves attention. A vision or classification model needs many examples gathered in the right place. Ten retired phones, mounted for a fortnight on ten different machines, give an amount of data no single bench prototype can give. They also show whether the machines behave alike.
 
 ## What to do, in order
 
@@ -113,9 +110,9 @@ We design devices, and this is how we cut the risk of designing the wrong one. T
 
 Reusing phones also has a book, written by the author of this article: [*Come trasformare telefoni dimenticati in strumenti straordinari*](https://www.lulu.com/shop/gian-angelo-geminiani/come-trasformare-telefoni-dimenticati-in-strumenti-straordinari/paperback/product-kv6zk47.html) (2026, in Italian), with twenty-four projects explained step by step.
 
-DigiSense®, the framework we build our sensor, AI and robotics implementations on, keeps data acquisition, processing and machine control separate. That separation is what lets a pilot become a product: the source of the data changes — from a phone to a dedicated board — and what sits above it is not rewritten. The hardware changes, the reasoning does not.
+DigiSense®, the framework we build our sensor, AI and robotics implementations on, keeps data acquisition, processing and machine control separate. That separation is what lets a pilot become a product: the source of the data changes — from a phone to a dedicated board — and what sits above it is not rewritten.
 
-If you have an idea that hangs on a measurement nobody has taken yet, that is where it starts: what that measurement would be, and how to get it next week instead of in six months.
+If you have an idea that hangs on a measurement nobody has taken yet, we can assess together which measurement is needed and how to obtain the first data.
 
 ## Sources
 
