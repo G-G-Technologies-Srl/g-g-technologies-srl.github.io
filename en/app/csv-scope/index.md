@@ -20,6 +20,8 @@ Category · [Data](https://ggtechnologies.sm/en/app/?tag=dati)
 
 It installs as an application and works without a connection too. [Installation guide →](https://ggtechnologies.sm/en/app/install/)
 
+![The app running in the browser.](https://ggtechnologies.sm/assets/shot-csv-scope-en.png)
+
 *The starting point*
 
 ## A file of measurements is read where it already sits.
@@ -29,8 +31,6 @@ To look at a CSV of a few dozen megabytes there are usually two roads: a spreads
 CSV Scope does a third thing. The browser reads the file where it already sits and draws the chart locally. Once the page has loaded, the app makes no further network request: you can watch that in your browser's developer tools.
 
 The case we started from is an electrocardiogram. It is the kind of file our work on [medical wearables](https://ggtechnologies.sm/en/services/medical-wearables/) runs on, and it is also what puts a viewer to the test: hundreds of samples a second, often a single column, and detail that matters at every millisecond. The example inside the app is a synthetic ECG, drawn by the app itself.
-
-![The app running in the browser.](https://ggtechnologies.sm/assets/shot-csv-scope-en.png)
 
 ### What it does
 

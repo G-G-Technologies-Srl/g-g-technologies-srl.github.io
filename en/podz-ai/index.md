@@ -18,9 +18,9 @@ The AI workstation: AI agents working on your documents, with the engine you cho
 
 Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** the first project
-- **18** years in manufacturing
-- **900** workers in the study
+![Podz.AI: the Legal Assistant flags three clauses of a contract](https://ggtechnologies.sm/assets/shot-podz-en.webp)
+
+*The Legal Assistant reads a contract; personal data is masked before it is sent.*
 
 *The product*
 

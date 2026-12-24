@@ -20,6 +20,8 @@ Category · [Business](https://ggtechnologies.sm/en/app/?tag=gestionale)
 
 It installs as an application and, on Chrome or Edge on a computer, keeps a copy of the data in a folder of yours. [Installation guide →](https://ggtechnologies.sm/en/app/install/)
 
+![The app running in the browser.](https://ggtechnologies.sm/assets/shot-survey-scope-en.png)
+
 *The starting point*
 
 ## How the self-assessment questions are built.
@@ -31,8 +33,6 @@ Survey Scope states this in the first line of the report, and reduces the effect
 You can read every question: they are JSON files inside the app, one folder per questionnaire, under Apache-2.0. The ones about AI went through three rewrites and three measurements. The same idea underneath our work on [artificial intelligence](https://ggtechnologies.sm/en/services/artificial-intelligence/) — whoever decides has to be able to check what they are deciding on.
 
 It is also why it is worth handing to several units at once. Twenty runs from the same company show where the departments disagree; twenty runs from different members show where the sector has the same gap. In both cases the useful question is not the average, but how far the answers sit from one another.
-
-![The app running in the browser.](https://ggtechnologies.sm/assets/shot-survey-scope-en.png)
 
 ### What it does
 

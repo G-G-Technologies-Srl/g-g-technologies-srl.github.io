@@ -19,7 +19,7 @@ translation: https://ggtechnologies.sm/prodotti/index.md
 
 ### Podz.AI
 
-Podz.AI installs a team of AI agents on your computer that research, write documents and analyse data, including through workflows that run unattended. The AI engine, the model in technical terms, can be local, European or come from a cloud provider such as Anthropic or OpenAI. Towards the cloud, data protection recognises and masks personal data before it is sent. A 30-day free trial starts on first launch.
+Podz.AI installs AI agents on your computer that research, write documents and analyse data. The AI engine can be local, European or come from a cloud provider such as Anthropic or OpenAI. Towards the cloud, data protection masks personal data before it is sent. The free trial lasts 30 days.
 
 Licensed · Windows · macOS · Linux
 
@@ -34,7 +34,7 @@ Licensed · Windows · macOS · Linux
 
 ### Titanium Monitor
 
-Titanium Monitor opens from the macOS menu bar and shows how the processor, GPU (the graphics processor), memory, network and disk are being used. It indicates what is slowing the Mac down and frees the space taken by caches and leftover files by moving them to the Trash, where they can still be recovered. It is free, including future versions.
+Titanium Monitor opens from the macOS menu bar and shows how the processor, graphics processor (GPU), memory, network and disk are being used. It indicates what is slowing the Mac down and frees space by moving caches and leftover files to the Trash. It is free, including future versions.
 
 Free · macOS
 
@@ -44,7 +44,7 @@ Free · macOS
 
 ### Titanium Profiles
 
-Titanium Profiles lets you keep several Claude Desktop accounts open side by side on the same computer, for example a company account and a personal one. Each profile has its own login, its own data folder and, if you wish, a separate Claude Code folder, with its own settings, history and skills. For each profile the app shows how much of the plan's limits has already been used, over the 5-hour window and over the week, and estimates the cost of Claude Code at Anthropic's API list prices. MCP servers, the extensions that connect Claude to other programs, and skills are copied from one profile to another after a preview. It is an unofficial tool, not affiliated with Anthropic.
+Titanium Profiles keeps several Claude Desktop accounts open on the same computer, each with its own login and its own data. It shows how much of the plan's limits has already been used and estimates the cost of Claude Code at API list prices. It is an unofficial tool, not affiliated with Anthropic.
 
 Free · macOS · Windows
 
@@ -56,7 +56,7 @@ Free · macOS · Windows
 
 ### Titanium Fences
 
-Titanium Fences controls the connections of AI applications on the Mac: it allows only authorised destinations, blocks the others and records every decision. Before a document or a chat reaches a remote model, it reads the text on the computer and replaces personal and confidential data with placeholders (pseudonymisation). The reading takes place locally, and the record keeps only metadata, such as the application, the destination and the time. An observation mode shows what would be blocked before a rule is applied.
+Titanium Fences controls the connections of AI applications on the Mac: it allows only authorised destinations and records every decision. Before text is sent to a remote model, it reads it on the computer and replaces personal and confidential data with placeholders (pseudonymisation).
 
 Coming soon · Licensed · macOS
 
@@ -66,7 +66,7 @@ Coming soon · Licensed · macOS
 
 ### Titanium AI
 
-Titanium AI runs language models locally on Macs with Apple silicon. It is built around unified memory, so that the Mac can run larger models and longer conversations, and it offers an OpenAI-compatible API: existing tools connect to it as they are.
+Titanium AI runs language models locally on Macs with Apple silicon and uses unified memory to handle larger models and longer conversations. It offers an OpenAI-compatible API, to which existing tools connect as they are.
 
 Coming soon · Licensed · macOS
 

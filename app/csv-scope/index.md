@@ -20,6 +20,8 @@ Categoria · [Dati](https://ggtechnologies.sm/app/?tag=dati)
 
 Si installa come un'applicazione e funziona anche senza connessione. [Guida all'installazione →](https://ggtechnologies.sm/app/installare/)
 
+![L'interfaccia dell'app, in esecuzione nel browser.](https://ggtechnologies.sm/assets/shot-csv-scope-it.png)
+
 *Il punto di partenza*
 
 ## Un file di misure si legge dove si trova già.
@@ -29,8 +31,6 @@ Per guardare un CSV di qualche decina di megabyte le strade sono di solito due: 
 CSV Scope fa la terza cosa. Il browser legge il file dove già si trova e disegna il grafico in locale. Dopo che la pagina si è caricata, l'app non fa più una sola richiesta di rete: è possibile verificarlo dagli strumenti per sviluppatori del browser.
 
 Il caso da cui siamo partiti è un elettrocardiogramma. È il tipo di file che incontriamo nel nostro lavoro sui [wearable medicali](https://ggtechnologies.sm/servizi/wearable-medicale/), ed è anche quello che mette alla prova un visualizzatore: centinaia di campioni al secondo, spesso una colonna sola, e un dettaglio che conta a ogni millisecondo. L'esempio contenuto nell'app è un ECG sintetico, disegnato dall'app stessa.
-
-![L'interfaccia dell'app, in esecuzione nel browser.](https://ggtechnologies.sm/assets/shot-csv-scope-it.png)
 
 ### Cosa fa
 

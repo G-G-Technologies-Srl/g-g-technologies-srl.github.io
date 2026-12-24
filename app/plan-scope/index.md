@@ -20,18 +20,6 @@ Categoria · [Gestionale](https://ggtechnologies.sm/app/?tag=gestionale)
 
 Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copia dei dati in una vostra cartella. [Guida all'installazione →](https://ggtechnologies.sm/app/installare/)
 
-*Il punto di partenza*
-
-## Pagine, attività e scadenze di un progetto in un solo posto.
-
-Chi organizza un evento o una commessa usa spesso un foglio di calcolo per le scadenze, la posta per i fornitori e un documento per gli appunti. Con le informazioni divise fra più strumenti è difficile sapere a che punto è il lavoro.
-
-Plan Scope riunisce queste informazioni: le pagine scritte, le attività con le loro date, l'avanzamento e le scadenze della settimana. Dopo il caricamento della pagina l'app non fa più una richiesta di rete: è possibile verificarlo dagli strumenti per sviluppatori del browser.
-
-Questa scelta ha un limite: senza un server, i dati si trovano soltanto nel browser di chi li scrive. Per questo l'esportazione è una funzione principale e non una voce di menu — un progetto esce in un file solo, che si rimette dentro identico.
-
-Lavorare in due passa da una cartella, non da un account. Si sceglie una cartella dentro Dropbox, OneDrive o Google Drive: i progetti condivisi vengono scritti lì come file di testo, un file per pagina, e riletti quando un collega li cambia. La sincronizzazione la esegue il servizio che ospita la cartella; l'app non trasmette i dati.
-
 ![Il progetto in una schermata: cosa serve adesso, il piano, le prossime settimane, gli incontri, le decisioni e chi ci lavora.](https://ggtechnologies.sm/assets/shot-plan-scope-it.png)
 
 ![La bacheca: le attività in colonne, con le scadenze e chi le ha in carico. Le colonne si scelgono liberamente.](https://ggtechnologies.sm/assets/shot-plan-scope-bacheca-it.png)
@@ -43,6 +31,18 @@ Lavorare in due passa da una cartella, non da un account. Si sceglie una cartell
 ![Le pagine si scrivono qui dentro, in Markdown, con immagini e caselle: gli appunti stanno nel progetto invece che altrove.](https://ggtechnologies.sm/assets/shot-plan-scope-pagina-it.png)
 
 ![La scheda di una persona, attraverso tutti i progetti: dove lavora, cosa vi siete detti, come eravate rimasti.](https://ggtechnologies.sm/assets/shot-plan-scope-persona-it.png)
+
+*Il punto di partenza*
+
+## Pagine, attività e scadenze di un progetto in un solo posto.
+
+Chi organizza un evento o una commessa usa spesso un foglio di calcolo per le scadenze, la posta per i fornitori e un documento per gli appunti. Con le informazioni divise fra più strumenti è difficile sapere a che punto è il lavoro.
+
+Plan Scope riunisce queste informazioni: le pagine scritte, le attività con le loro date, l'avanzamento e le scadenze della settimana. Dopo il caricamento della pagina l'app non fa più una richiesta di rete: è possibile verificarlo dagli strumenti per sviluppatori del browser.
+
+Questa scelta ha un limite: senza un server, i dati si trovano soltanto nel browser di chi li scrive. Per questo l'esportazione è una funzione principale e non una voce di menu — un progetto esce in un file solo, che si rimette dentro identico.
+
+Lavorare in due passa da una cartella, non da un account. Si sceglie una cartella dentro Dropbox, OneDrive o Google Drive: i progetti condivisi vengono scritti lì come file di testo, un file per pagina, e riletti quando un collega li cambia. La sincronizzazione la esegue il servizio che ospita la cartella; l'app non trasmette i dati.
 
 ### Cosa fa
 

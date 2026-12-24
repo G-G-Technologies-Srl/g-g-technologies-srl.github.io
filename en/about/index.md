@@ -129,39 +129,39 @@ Where the boundary of an AI agent falls, what separates a number from a measurem
 
 ## Gian Angelo Geminiani's professional path, in chronological order.
 
-01
+1997 – 2002
 
-### 1997 – 2002 · Silcea Group, then SkyLab
+### Silcea Group, then SkyLab
 
 Head of information systems, tasked with putting the new ERP into production. Then the founding of SkyLab, which assembled workstations for architecture practices, with the graphics cards chosen to run CAD.
 
-02
+2002 – 2020
 
-### 2002 – 2020 · Eighteen years at Gruppo Fontanot
+### Eighteen years at Gruppo Fontanot
 
 Project manager and software architect, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network, configurators. Among the things designed, machine learning systems in production since the early 2000s. The first watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
 
-03
+2007 – 2008
 
-### 2007 – 2008 · Research at the University of Bologna
+### Research at the University of Bologna
 
 At Food Science, a traceability platform for fresh-cut fruit and vegetables — washed and packed, ready to eat: RFID labels read on the products and an algorithm that walks back up the supply chain, showing each party only what concerns them.
 
-04
+2015 – 2024
 
-### 2015 – 2024 · Botika
+### Botika
 
 Co-founded and led: it brings algorithms into industrial processes. In 2019 Confindustria Romagna picked it as the first San Marino technology partner in its SmartTech team.
 
-05
+2020 – 2024
 
-### 2020 – 2024 · Chief technology officer at AccYouRate Group
+### Chief technology officer at AccYouRate Group
 
 Almost five years as chief technology officer (CTO) of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is among the affiliations on both “Sensors” studies, and its devices were assessed in two clinical studies Geminiani collaborated on.
 
-06
+from 2022
 
-### from 2022 · G&G Technologies
+### G&G Technologies
 
 The company was founded in 2022 and brings that expertise onto DigiSense® and onto Podz.AI.
 

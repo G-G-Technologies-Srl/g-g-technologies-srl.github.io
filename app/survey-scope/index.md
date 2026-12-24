@@ -20,6 +20,8 @@ Categoria · [Gestionale](https://ggtechnologies.sm/app/?tag=gestionale)
 
 Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copia dei dati in una vostra cartella. [Guida all'installazione →](https://ggtechnologies.sm/app/installare/)
 
+![L'interfaccia dell'app, in esecuzione nel browser.](https://ggtechnologies.sm/assets/shot-survey-scope-it.png)
+
 *Il punto di partenza*
 
 ## Come sono costruite le domande di autovalutazione.
@@ -31,8 +33,6 @@ Survey Scope lo dichiara nella prima riga del report, e riduce questo effetto co
 Le domande sono tutte leggibili: sono file JSON dentro l'app, una cartella per questionario, con licenza Apache-2.0. Quelle sull'AI hanno attraversato tre riscritture e tre misure. La stessa idea che sta sotto al nostro lavoro sull'[intelligenza artificiale](https://ggtechnologies.sm/servizi/intelligenza-artificiale/) — chi decide deve poter controllare su cosa sta decidendo.
 
 È anche il motivo per cui conviene somministrarlo a più unità insieme. Venti compilazioni della stessa impresa dicono dove i reparti non sono d'accordo; venti compilazioni di associati diversi dicono dove il settore ha lo stesso buco. In tutti e due i casi la domanda utile non è la media, ma quanto le risposte si discostano fra loro.
-
-![L'interfaccia dell'app, in esecuzione nel browser.](https://ggtechnologies.sm/assets/shot-survey-scope-it.png)
 
 ### Cosa fa
 

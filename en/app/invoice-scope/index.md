@@ -20,16 +20,6 @@ Category · [Business](https://ggtechnologies.sm/en/app/?tag=gestionale)
 
 It installs as an application and, on Chrome or Edge on a computer, keeps a copy of the data in a folder of yours. [Installation guide →](https://ggtechnologies.sm/en/app/install/)
 
-*The starting point*
-
-## E-invoicing with customer data kept in the company.
-
-E-invoicing usually means using an online service: your customer records, the prices you charge and your sales history are uploaded to the provider's servers.
-
-For many businesses that is a sound choice. For others the list of customers, with what each one is invoiced, is confidential information to keep in-house.
-
-Invoice Scope does the part that takes expertise — the arithmetic, the FatturaPA format, the checks — on your own computer, and returns the file ready to send. Transmission stays on the channel you already use.
-
 ![The overview: what you have invoiced, what you are owed, invoicing by month, who owes the most, projects running late.](https://ggtechnologies.sm/assets/shot-invoice-scope-en.png)
 
 ![An issued invoice: lines, VAT summary, payments, and the XML file to download.](https://ggtechnologies.sm/assets/shot-invoice-scope-fattura-en.png)
@@ -45,6 +35,16 @@ Invoice Scope does the part that takes expertise — the arithmetic, the Fattura
 ![Purchases: received invoices and expenses, with their state and what is left to pay.](https://ggtechnologies.sm/assets/shot-invoice-scope-acquisti-en.png)
 
 ![Tax deadlines: VAT, stamp duty, withholding tax and integrations, with the due date, the amount and the tax code.](https://ggtechnologies.sm/assets/shot-invoice-scope-adempimenti-en.png)
+
+*The starting point*
+
+## E-invoicing with customer data kept in the company.
+
+E-invoicing usually means using an online service: your customer records, the prices you charge and your sales history are uploaded to the provider's servers.
+
+For many businesses that is a sound choice. For others the list of customers, with what each one is invoiced, is confidential information to keep in-house.
+
+Invoice Scope does the part that takes expertise — the arithmetic, the FatturaPA format, the checks — on your own computer, and returns the file ready to send. Transmission stays on the channel you already use.
 
 ### What it does
 

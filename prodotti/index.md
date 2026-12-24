@@ -19,7 +19,7 @@ translation: https://ggtechnologies.sm/en/products/index.md
 
 ### Podz.AI
 
-Podz.AI installa sul vostro computer un gruppo di agenti AI che cercano informazioni, scrivono documenti e analizzano dati, anche con flussi di lavoro che procedono senza presidio. Il motore AI, in gergo il modello, può essere locale, di un fornitore europeo o di un fornitore cloud come Anthropic e OpenAI. Verso il cloud, la protezione dei dati riconosce e maschera i dati personali prima dell'invio. Al primo avvio si attiva una prova gratuita di 30 giorni.
+Podz.AI installa sul vostro computer agenti AI che cercano informazioni, scrivono documenti e analizzano dati. Il motore AI può essere locale, di un fornitore europeo o di un fornitore cloud come Anthropic e OpenAI. Verso il cloud, la protezione dei dati maschera i dati personali prima dell'invio. La prova gratuita dura 30 giorni.
 
 A licenza · Windows · macOS · Linux
 
@@ -34,7 +34,7 @@ A licenza · Windows · macOS · Linux
 
 ### Titanium Monitor
 
-Titanium Monitor si apre dalla barra dei menu di macOS e mostra l'uso di processore, GPU (il processore grafico), memoria, rete e disco. Indica che cosa rallenta il Mac e libera lo spazio occupato da cache e file residui spostandoli nel Cestino, da cui si possono ancora recuperare. È gratuita, anche nelle versioni future.
+Titanium Monitor si apre dalla barra dei menu di macOS e mostra l'uso di processore, processore grafico (GPU), memoria, rete e disco. Indica che cosa rallenta il Mac e libera spazio spostando nel Cestino cache e file residui. È gratuita, anche nelle versioni future.
 
 Gratuita · macOS
 
@@ -44,7 +44,7 @@ Gratuita · macOS
 
 ### Titanium Profiles
 
-Titanium Profiles consente di tenere aperti, uno accanto all'altro, più account di Claude Desktop sullo stesso computer, per esempio quello aziendale e quello personale. Ogni profilo ha il proprio accesso, la propria cartella di dati e, a scelta, una cartella di Claude Code separata, con impostazioni, cronologia e skill proprie. Per ciascun profilo l'app mostra quanta parte dei limiti del piano è già stata usata, nella finestra di 5 ore e nella settimana, e stima il costo di Claude Code ai prezzi di listino delle API di Anthropic. I server MCP, cioè le estensioni che collegano Claude ad altri programmi, e le skill si copiano da un profilo all'altro dopo un'anteprima. È uno strumento non ufficiale e non affiliato ad Anthropic.
+Titanium Profiles tiene aperti più account di Claude Desktop sullo stesso computer, ciascuno con il proprio accesso e i propri dati. Mostra quanta parte dei limiti del piano è già stata usata e stima il costo di Claude Code ai prezzi di listino delle API. È uno strumento non ufficiale e non affiliato ad Anthropic.
 
 Gratuita · macOS · Windows
 
@@ -56,7 +56,7 @@ Gratuita · macOS · Windows
 
 ### Titanium Fences
 
-Titanium Fences controlla le connessioni delle applicazioni AI sul Mac: consente solo le destinazioni autorizzate, blocca le altre e registra ogni decisione. Prima che un documento o una chat arrivino a un modello remoto, legge il testo sul computer e sostituisce i dati personali e riservati con segnaposto (pseudonimizzazione). La lettura avviene in locale, e il registro conserva solo i metadati, per esempio l'applicazione, la destinazione e l'ora. Una modalità di osservazione mostra che cosa verrebbe bloccato prima di applicare una regola.
+Titanium Fences controlla le connessioni delle applicazioni AI sul Mac: consente solo le destinazioni autorizzate e registra ogni decisione. Prima dell'invio a un modello remoto legge il testo sul computer e sostituisce i dati personali e riservati con segnaposto (pseudonimizzazione).
 
 In arrivo · A licenza · macOS
 
@@ -66,7 +66,7 @@ In arrivo · A licenza · macOS
 
 ### Titanium AI
 
-Titanium AI esegue modelli linguistici in locale sui Mac con Apple silicon. È costruito attorno alla memoria unificata, perché il Mac possa eseguire modelli più grandi e conversazioni più lunghe, e offre un'API compatibile con OpenAI: gli strumenti esistenti vi si collegano così come sono.
+Titanium AI esegue modelli linguistici in locale sui Mac con Apple silicon e usa la memoria unificata per gestire modelli più grandi e conversazioni più lunghe. Offre un'API compatibile con OpenAI, alla quale si collegano gli strumenti già in uso.
 
 In arrivo · A licenza · macOS
 

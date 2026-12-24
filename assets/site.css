@@ -3,14 +3,19 @@
        Design tokens
        =============================================================================================================== */
     /* Structural tokens (theme-independent) */
+    @font-face {
+      font-family: 'Inter';
+      src: url('/assets/inter.woff2') format('woff2');
+      font-weight: 100 900; font-style: normal; font-display: swap;
+    }
     :root {
       --radius: 16px;
       --radius-lg: 24px;
       --maxw: 1120px;
       --nav-h: 68px;
-      /* System font stacks: no external font requests (privacy-coherent with the no-tracker claim) */
-      --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      --font-display: ui-serif, Georgia, 'Times New Roman', Times, serif;
+      /* Inter, the typeface of the brand book, served from this site: no request to anybody else. */
+      --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-display: var(--font);
     }
 
     /* Dark theme (default) — cool slate, G&G signature emerald */
@@ -459,7 +464,8 @@
       }
       .nav-links.open { display: flex; }
       .nav-links a { padding: 10px 0; font-size: 1.05rem; width: 100%; }
-      .menu-toggle { display: block; margin-left: auto; }
+      .nav-actions { margin-left: auto; }
+      .menu-toggle { display: block; }
       .nav-cta { display: none; }
     }
     /* Phones: brand, theme toggle, language switch and menu button must fit in the width.
@@ -531,179 +537,14 @@
     }
     .stat .label { color: var(--faint); font-size: 0.86rem; margin-top: 2px; }
 
-    /* Hero visual: orbit diagram of the three practice areas */
-    .hero-visual { position: relative; display: grid; place-items: center; min-height: 380px; }
-    .orbit-core {
-      width: 132px; height: 132px;
-      border-radius: 32px;
-      background: linear-gradient(160deg, var(--panel-2), var(--panel));
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow), 0 0 60px var(--glow-a);
-      display: grid; place-items: center;
-      text-align: center;
-      z-index: 2;
-      /* Button reset: the core is clickable and radiates energy to the three chips */
-      font-family: inherit;
-      color: inherit;
-      padding: 0;
-      cursor: pointer;
-      -webkit-appearance: none;
-      appearance: none;
-      transition: scale 0.2s ease, border-color 0.2s ease;
-      /* Slow breathing halo — starts in sync with the logo power-on */
-      animation: core-breath 4.6s ease-in-out 3.4s infinite;
-    }
-    .orbit-core:hover { border-color: var(--accent-1); scale: 1.03; }
-    @keyframes core-breath {
-      0%, 100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); }
-      50%      { box-shadow: var(--shadow), 0 0 100px var(--glow-a), 0 0 46px var(--glow-a); }
-    }
-    .orbit-core strong { font-size: 1.05rem; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .orbit-core small { color: var(--faint); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; }
-    .orbit-ring {
-      position: absolute;
-      border: 1px dashed var(--ring);
-      border-radius: 50%;
-    }
-    .ring-1 { width: 270px; height: 270px; }
-    .ring-2 { width: 400px; height: 400px; }
-    .orbit-chip {
-      position: absolute;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--chip-bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 999px;
-      padding: 9px 16px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
-      animation: float 6s ease-in-out infinite;
-      /* Button reset: the chips are interactive and jump to the matching service card */
-      font-family: inherit;
-      color: inherit;
-      cursor: pointer;
-      -webkit-appearance: none;
-      appearance: none;
-      transition: scale 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-    .orbit-chip:hover { border-color: var(--accent-1); }
-    .orbit-chip .dot { width: 8px; height: 8px; border-radius: 50%; }
-    /* Ripple radiating from the chip border, same language as the logo LED */
-    .orbit-chip::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      border: 1px solid var(--accent-1);
-      opacity: 0;
-      pointer-events: none;
-    }
-    .orbit-chip.activated { scale: 1.06; border-color: var(--accent-1); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4), 0 0 22px var(--glow-a); }
-    .orbit-chip.activated::after { animation: chip-ripple 0.7s ease-out; }
-    .orbit-chip.activated .dot { animation: chip-dot 0.7s ease-out; }
-    @keyframes chip-ripple {
-      0%   { opacity: 0; transform: scale(1); }
-      20%  { opacity: 0.9; transform: scale(1.05); }
-      100% { opacity: 0; transform: scale(1.55); }
-    }
-    @keyframes chip-dot {
-      0%   { box-shadow: 0 0 0 rgba(52, 211, 153, 0); }
-      25%  { box-shadow: 0 0 12px rgba(52, 211, 153, 1), 0 0 22px rgba(52, 211, 153, 0.6); }
-      100% { box-shadow: 0 0 0 rgba(52, 211, 153, 0); }
-    }
-    /* Light pulse travelling from the clicked chip to the core; --dx/--dy are set by JS */
-    .orbit-spark {
-      position: absolute;
-      width: 10px; height: 10px;
-      margin: -5px 0 0 -5px;
-      border-radius: 50%;
-      background: var(--accent-1);
-      box-shadow: 0 0 12px rgba(52, 211, 153, 0.95), 0 0 24px rgba(52, 211, 153, 0.5);
-      pointer-events: none;
-      z-index: 3;
-      animation: orbit-spark 0.55s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-    }
-    @keyframes orbit-spark {
-      0%   { transform: translate(0, 0) scale(0.4); opacity: 0; }
-      18%  { transform: translate(calc(var(--dx) * 0.18), calc(var(--dy) * 0.18)) scale(1); opacity: 1; }
-      100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0; }
-    }
-    /* The core lights up when a pulse reaches it, and flares when it emits its own */
-    .orbit-core.energized { animation: core-energize 0.7s ease-out; }
-    .orbit-core.emitting { animation: core-emit 0.9s ease-out; }
-    @keyframes core-energize {
-      0%   { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); }
-      30%  { box-shadow: var(--shadow), 0 0 90px rgba(52, 211, 153, 0.75); border-color: var(--accent-1); }
-      100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); }
-    }
-    @keyframes core-emit {
-      0%   { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); scale: 1; }
-      14%  { box-shadow: var(--shadow), 0 0 30px rgba(52, 211, 153, 0.9); border-color: var(--accent-1); scale: 0.95; }
-      34%  { box-shadow: var(--shadow), 0 0 110px rgba(52, 211, 153, 0.9), 0 0 40px rgba(52, 211, 153, 0.7); border-color: var(--accent-1); scale: 1.06; }
-      100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); scale: 1; }
-    }
-    /* Shockwave ring expanding from the core on click */
-    .core-wave {
-      position: absolute;
-      width: 132px; height: 132px;
-      left: 50%; top: 50%;
-      margin: -66px 0 0 -66px;
-      border-radius: 32px;
-      border: 1px solid var(--accent-1);
-      opacity: 0;
-      pointer-events: none;
-      z-index: 1;
-      animation: core-wave 0.9s ease-out forwards;
-    }
-    @keyframes core-wave {
-      0%   { opacity: 0; transform: scale(1); }
-      18%  { opacity: 0.75; transform: scale(1.05); }
-      100% { opacity: 0; transform: scale(2.6); }
-    }
-    /* Target service card acknowledges the jump */
-    .card.flash { border-color: var(--accent-1); box-shadow: var(--shadow), 0 0 0 1px var(--accent-1); }
-    .card.flash::before { opacity: 1; }
-    .chip-1 { top: 8%; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
-    .chip-1 .dot { background: var(--accent-1); }
-    .chip-2 { bottom: 16%; left: 2%; animation-delay: 1.5s; }
-    .chip-2 .dot { background: var(--accent-2); }
-    .chip-3 { bottom: 16%; right: 2%; animation-delay: 3s; }
-    .chip-3 .dot { background: var(--accent-3); }
-    /* Fourth chip, under the core: the training catalogue, on every page that is not part of it. */
-    .chip-4 { bottom: 0; left: 50%; transform: translateX(-50%); animation-delay: 4.5s; }
-    .chip-4 .dot { background: var(--accent-1); }
-    @keyframes float {
-      0%, 100% { margin-top: 0; }
-      50% { margin-top: -10px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .orbit-chip { animation: none; transition: none; }
-      .orbit-chip.activated { scale: 1; }
-      .orbit-chip.activated::after,
-      .orbit-chip.activated .dot,
-      .orbit-core,
-      .orbit-core.energized,
-      .orbit-core.emitting { animation: none; }
-      .orbit-core { transition: none; }
-      .orbit-core:hover { scale: 1; }
-      .orbit-spark, .core-wave { display: none; }
-    }
-
     @media (max-width: 900px) {
       .hero { min-height: auto; }
       .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-      .hero-visual { min-height: 340px; transform: scale(0.88); }
       .hero-stats { gap: 26px; }
     }
     @media (max-width: 480px) {
-      /* Shrink the orbit so the outer ring never causes horizontal overflow */
-      .hero-visual { min-height: 300px; transform: scale(0.85); }
-      .ring-2 { width: 300px; height: 300px; }
-      .orbit-chip { font-size: 0.74rem; padding: 8px 12px; }
-      .chip-2 { left: 0; }
-      .chip-3 { right: 0; }
+      /* Three figures, one row: wrapped, the last one stood alone on a line of its own. */
+      .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     }
 
     /* ===============================================================================================================
@@ -945,6 +786,90 @@
     }
     .home-photo figcaption { color: var(--faint); font-size: 0.8rem; margin-top: 10px; }
     .project-cta { margin-top: 26px; }
+
+    /* ===============================================================================================================
+       Design, December 2026: one typeface, product pictures, hairlines instead of boxes
+       =============================================================================================================== */
+    .btn { border-radius: 10px; padding: 13px 22px; font-size: 1rem; }
+    .btn-primary { background: var(--accent-strong); box-shadow: none; }
+    .btn-primary:hover { box-shadow: none; }
+    h1, h2, .podz-panel h3 { font-weight: 700; letter-spacing: -0.028em; text-wrap: balance; }
+    h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+    .hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); font-weight: 700; line-height: 1.08; }
+    /* The colour marks one phrase per page, in the title. Repeated on every heading it marks nothing. */
+    .grad-text { background: none; color: var(--accent-text); }
+    h2 .grad-text, h3 .grad-text { color: inherit; }
+    .glow { opacity: 0.35; }
+    .hero { min-height: auto; padding: calc(var(--nav-h) + 72px) 0 88px; }
+    .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 60px; }
+    .hero-sub { font-size: 1.125rem; }
+    .hero-note { margin-bottom: 36px; }
+    .stat .num { background: none; color: var(--text); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
+    .hero-stats { flex-wrap: nowrap; gap: 32px; }
+    .shot-frame { margin: 0; }
+    .shot-frame img {
+      display: block; width: 100%; height: auto;
+      border: 1px solid var(--border-strong); border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(13, 18, 32, 0.16);
+    }
+    .shot-frame figcaption { color: var(--faint); font-size: 0.875rem; margin-top: 14px; }
+
+    /* Reading size: descriptions are text, not captions. */
+    .card p, .card ul li, .pillar p, .fact p, .podz-feature p, .contact-card p, .podz-panel > div > p { font-size: 1rem; line-height: 1.6; }
+    .fact h4, .podz-feature h4 { font-size: 1rem; }
+    .card-link { font-size: 1rem; }
+    .about-text p, .section-intro { font-size: 1.0625rem; }
+    .stat .label, .podz-note, .hero-note { font-size: 0.875rem; }
+
+    /* Boxes are for things one can open or buy. Everything else is a list, and a list needs a line. */
+    .card { background: var(--panel); border-radius: var(--radius); }
+    .card:hover { transform: none; }
+    .pillars { gap: 36px 32px; }
+    .pillar, .pillar:hover { border: 0; border-top: 2px solid var(--border-strong); border-radius: 0; background: none; padding: 20px 0 0; }
+    .about-grid { margin-top: 28px; }
+    .about-facts { gap: 0; }
+    .fact:first-child { border-top: 0; padding-top: 0; }
+    .fact { border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: none; padding: 16px 0; }
+    .fact .f-dot { display: none; }
+    .podz-features { gap: 0; }
+    .podz-feature { border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: none; padding: 20px 0; }
+    .podz-feature:first-child { border-top: 0; }
+    .podz-panel { box-shadow: none; background: var(--panel); border-color: var(--border); }
+    .contact-card { border: 0; border-top: 2px solid var(--border-strong); border-radius: 0; background: none; padding: 22px 0 0; }
+    .contact-card:hover { transform: none; }
+
+    /* The career: period on the left, what was done on the right. */
+    .pillars.pillars-stack { max-width: 920px; gap: 0; }
+    .pillars.pillars-stack .pillar { display: grid; grid-template-columns: 170px minmax(0, 1fr); border-top: 1px solid var(--border-strong); padding: 26px 0; }
+    .pillars.pillars-stack .pillar > * { grid-column: 2; }
+    .pillars.pillars-stack .pillar .n { grid-column: 1; grid-row: 1; font-size: 1rem; letter-spacing: 0; }
+    .pillars.pillars-stack .pillar h3 { margin-top: 0; }
+
+    /* Three products on the home, each with its own picture. */
+    .home-products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 40px 0 8px; }
+    .home-product { display: block; color: inherit; text-decoration: none; }
+    .home-product img { display: block; width: 100%; height: auto; border: 1px solid var(--border-strong); border-radius: 12px; margin-bottom: 16px; }
+    .home-product strong { display: block; font-size: 1.0625rem; }
+    .home-product span { color: var(--muted); }
+    .home-product:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+
+    @media (max-width: 900px) {
+      section { padding: 72px 0; }
+      .hero { padding: calc(var(--nav-h) + 48px) 0 64px; }
+      .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+      .podz-panel { padding: 30px 22px; }
+    }
+    @media (max-width: 640px) {
+      section { padding: 60px 0; }
+      .kicker { font-size: 0.72rem; letter-spacing: 0.06em; }
+      /* On a phone the three products are rows, not three more screens. */
+      .home-products { grid-template-columns: 1fr; gap: 20px; }
+      .home-product { display: grid; grid-template-columns: 116px minmax(0, 1fr); column-gap: 16px; align-items: start; }
+      .home-product img { grid-row: 1 / span 2; margin: 4px 0 0; border-radius: 8px; }
+      .home-product strong { align-self: end; }
+      .pillars.pillars-stack .pillar { display: block; }
+      .pillars.pillars-stack .pillar h3 { margin-top: 6px; }
+    }
   
 /* ===============================================================================================================
    Inner pages — rules that do not exist on the homepage
@@ -952,6 +877,9 @@
 /* Inner hero: the homepage hero without the full-viewport height, since here the content
    below the fold is the point of the page. */
 .page-hero { min-height: auto; padding: calc(var(--nav-h) + 56px) 0 72px; }
+/* The hero is a flex box: without a width its container shrinks to the text and drifts off the
+   left edge every other section starts from. */
+.page-hero > .container { width: 100%; }
 .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); margin-bottom: 20px; }
 .page-hero .hero-sub { margin-bottom: 30px; }
 .page-hero .hero-note { margin-bottom: 0; }
@@ -1006,7 +934,7 @@
    anchored to the same edge as the text. */
 .article-body .app-art { margin-left: 0; }
 .article-body .about-text p:last-child { margin-bottom: 0; }
-.app-shot { margin: 0 0 26px; }
+.app-shot { margin: 36px 0 26px; }
 .app-shot img {
   display: block;
   width: 100%;
@@ -1051,8 +979,6 @@
 .app-meta b { color: var(--muted); font-weight: 500; }
 
 /* Core and chips are anchors, not buttons: neutralise the link defaults. */
-.page-hero .orbit-core, .page-hero .orbit-chip { text-decoration: none; color: var(--text); }
-.page-hero .orbit-chip { text-align: center; }
 
 .breadcrumb { font-size: 0.8rem; color: var(--faint); margin-bottom: 18px; }
 .breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
@@ -1688,7 +1614,7 @@ h2.mag-label {
    to separate it from the related pages above. */
 .cta-band { border-top: 1px solid var(--border); }
 .cta-band h2 { max-width: 20ch; }
-.cta-band .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.cta-band .hero-ctas, .cta-band .cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
 /* Lo switch di lingua non compare qui: le sue regole stanno in _src/home.html e valgono per
    tutte le pagine, home compresa. Restare in un posto solo è il punto. */
@@ -1701,3 +1627,41 @@ h2.mag-label {
   .cards-3.cards-4 { grid-template-columns: 1fr; }
   .page-hero h1 { max-width: none; }
 }
+
+/* ===============================================================================================================
+   Design, December 2026 — inner pages
+   =============================================================================================================== */
+.page-hero { padding: calc(var(--nav-h) + 48px) 0 72px; }
+.page-hero h1 { font-size: clamp(2rem, 3.8vw, 3rem); }
+.page-hero .hero-solo { grid-template-columns: minmax(0, 1fr); }
+.page-hero .hero-solo h1 { max-width: 21ch; }
+.page-hero .hero-solo .hero-sub { max-width: 660px; }
+.related-card p, .app-list .ticks li, .faq-item p { font-size: 1rem; }
+.faq-list { max-width: 920px; }
+.faq-item { border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: none; padding: 0; margin: 0; }
+.faq-item:last-child { border-bottom: 1px solid var(--border-strong); }
+.faq-item summary { padding: 20px 34px 20px 0; font-size: 1.0625rem; }
+.cta-band h2 { max-width: 26ch; }
+/* A breadcrumb inside an article is still a breadcrumb: the list rules of the text do not apply. */
+.prose .breadcrumb ol { padding: 0; margin: 0; font-size: 0.8rem; }
+.prose .breadcrumb li { margin: 0; }
+.prose .breadcrumb a { color: var(--faint); }
+.prose ul { list-style: square; }
+.offer p { font-size: 1rem; }
+/* No card left alone on its row: seven become four and three, four stay on one row, and the odd
+   one of a two-column grid takes the whole width. */
+@media (min-width: 1001px) {
+  .related-grid:has(> :nth-child(3n+1):last-child):not(:has(> :only-child)) { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 761px) {
+  .cards-3.cards-4 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+/* App pages: the program first, then what it does in two even columns. */
+.app-shot-top { padding: 0 0 8px; }
+.app-shot-top .app-shot { margin-top: 0; }
+.app-lists { grid-template-columns: 1fr; gap: 44px; }
+.app-list { border: 0; border-top: 2px solid var(--border-strong); border-radius: 0; background: none; padding: 20px 0 0; }
+.app-list h3 { font-size: 1.25rem; margin-bottom: 18px; }
+.app-list .ticks { display: block; columns: 2; column-gap: 48px; }
+.app-list .ticks li { break-inside: avoid; margin-bottom: 14px; }
+@media (max-width: 760px) { .app-list .ticks { columns: 1; } }

@@ -20,18 +20,6 @@ Category · [Business](https://ggtechnologies.sm/en/app/?tag=gestionale)
 
 It installs as an application and, on Chrome or Edge on a computer, keeps a copy of the data in a folder of yours. [Installation guide →](https://ggtechnologies.sm/en/app/install/)
 
-*The starting point*
-
-## A project's pages, tasks and deadlines in one place.
-
-Anyone running an event or a job often uses a spreadsheet for the deadlines, email for the suppliers and a document for the notes. With the information split across several tools it is hard to know how far along the work is.
-
-Plan Scope brings this information together: the pages you write, the tasks with their dates, the progress and this week's deadlines. Once the page has loaded the app makes no further network request: you can watch that in your browser's developer tools.
-
-This choice has a limit: with no server, the data is only in the browser of whoever writes it. That is why exporting is a main function rather than a menu entry — a project comes out as one file, and goes back in identical.
-
-Working as two goes through a folder, not an account. Choose a folder inside Dropbox, OneDrive or Google Drive: the projects you share are written there as text files, one per page, and read back when a colleague changes them. The service that hosts the folder does the synchronising; the app does not transmit the data.
-
 ![The project on one screen: what needs doing now, the plan, the weeks ahead, the meetings, the decisions and who works on it.](https://ggtechnologies.sm/assets/shot-plan-scope-en.png)
 
 ![The board: tasks in columns, with their dates and who is on them. You decide the columns.](https://ggtechnologies.sm/assets/shot-plan-scope-bacheca-en.png)
@@ -43,6 +31,18 @@ Working as two goes through a folder, not an account. Choose a folder inside Dro
 ![Pages are written in the app, in Markdown, with images and checkboxes: the notes live in the project instead of somewhere else.](https://ggtechnologies.sm/assets/shot-plan-scope-pagina-en.png)
 
 ![A person's card, across every project: where they work, what you said to each other, and how you left it.](https://ggtechnologies.sm/assets/shot-plan-scope-persona-en.png)
+
+*The starting point*
+
+## A project's pages, tasks and deadlines in one place.
+
+Anyone running an event or a job often uses a spreadsheet for the deadlines, email for the suppliers and a document for the notes. With the information split across several tools it is hard to know how far along the work is.
+
+Plan Scope brings this information together: the pages you write, the tasks with their dates, the progress and this week's deadlines. Once the page has loaded the app makes no further network request: you can watch that in your browser's developer tools.
+
+This choice has a limit: with no server, the data is only in the browser of whoever writes it. That is why exporting is a main function rather than a menu entry — a project comes out as one file, and goes back in identical.
+
+Working as two goes through a folder, not an account. Choose a folder inside Dropbox, OneDrive or Google Drive: the projects you share are written there as text files, one per page, and read back when a colleague changes them. The service that hosts the folder does the synchronising; the app does not transmit the data.
 
 ### What it does
 

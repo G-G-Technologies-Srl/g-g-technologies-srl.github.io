@@ -20,16 +20,6 @@ Categoria · [Gestionale](https://ggtechnologies.sm/app/?tag=gestionale)
 
 Si installa come un'applicazione e, su Chrome o Edge da computer, salva una copia dei dati in una vostra cartella. [Guida all'installazione →](https://ggtechnologies.sm/app/installare/)
 
-*Il punto di partenza*
-
-## Fatturazione elettronica con i dati dei clienti in azienda.
-
-Per emettere una fattura elettronica si usa di solito un servizio online: l'anagrafica dei clienti, i prezzi praticati e lo storico delle vendite vengono caricati sui server di chi offre il servizio.
-
-Per molte imprese è una soluzione adeguata. Per altre l'elenco dei clienti, con gli importi fatturati a ciascuno, è un'informazione riservata da tenere in azienda.
-
-Invoice Scope svolge sul vostro computer la parte che richiede competenza — i calcoli, il tracciato FatturaPA, i controlli — e restituisce il file pronto per l'invio. La trasmissione resta sul canale che usate già.
-
 ![La Situazione: il fatturato, i crediti da incassare, il fatturato per mese, chi deve di più, i progetti in ritardo.](https://ggtechnologies.sm/assets/shot-invoice-scope-it.png)
 
 ![Una fattura emessa: righe, riepilogo IVA, incassi, e il file XML da scaricare.](https://ggtechnologies.sm/assets/shot-invoice-scope-fattura-it.png)
@@ -45,6 +35,16 @@ Invoice Scope svolge sul vostro computer la parte che richiede competenza — i 
 ![Gli acquisti: fatture ricevute e spese, con lo stato e quello che resta da pagare.](https://ggtechnologies.sm/assets/shot-invoice-scope-acquisti-it.png)
 
 ![Gli adempimenti fiscali: IVA, imposta di bollo, ritenute e integrazioni, con la scadenza, l'importo e il codice tributo.](https://ggtechnologies.sm/assets/shot-invoice-scope-adempimenti-it.png)
+
+*Il punto di partenza*
+
+## Fatturazione elettronica con i dati dei clienti in azienda.
+
+Per emettere una fattura elettronica si usa di solito un servizio online: l'anagrafica dei clienti, i prezzi praticati e lo storico delle vendite vengono caricati sui server di chi offre il servizio.
+
+Per molte imprese è una soluzione adeguata. Per altre l'elenco dei clienti, con gli importi fatturati a ciascuno, è un'informazione riservata da tenere in azienda.
+
+Invoice Scope svolge sul vostro computer la parte che richiede competenza — i calcoli, il tracciato FatturaPA, i controlli — e restituisce il file pronto per l'invio. La trasmissione resta sul canale che usate già.
 
 ### Cosa fa
 

@@ -18,9 +18,9 @@ La postazione di lavoro con intelligenza artificiale: agenti AI sui vostri docum
 
 Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
-- **1997** il primo progetto
-- **18** anni nella manifattura
-- **900** operatori nello studio
+![Podz.AI: l'Assistente Legale segnala tre clausole di un contratto](https://ggtechnologies.sm/assets/shot-podz-it.webp)
+
+*L'Assistente Legale legge un contratto; i dati personali vengono mascherati prima dell'invio.*
 
 *Il prodotto*
 

@@ -22,6 +22,10 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 - **18** years in manufacturing
 - **900** workers in the study
 
+![Podz.AI: the Legal Assistant flags three clauses of a contract, with personal data masked before it is sent](https://ggtechnologies.sm/assets/shot-podz-en.webp)
+
+*Podz.AI reads a contract and masks personal data before sending it to the cloud engine.*
+
 *What we do*
 
 ## Artificial intelligence in line with European rules.
@@ -125,6 +129,12 @@ Towards the cloud, personal data is replaced with placeholders before it is sent
 
 Legal Assistant, Web Researcher, Office Assistant: ready-made expertise, like apps.
 
+![](https://ggtechnologies.sm/assets/thumb-titanium-profiles-en.webp)**Titanium Profiles**Keeps several Claude Desktop accounts separate on the same computer.
+
+![](https://ggtechnologies.sm/assets/thumb-invoice-scope-en.webp)**Invoice Scope**Prepares electronic invoices and keeps the payment schedule.
+
+![](https://ggtechnologies.sm/assets/thumb-plan-scope-en.webp)**Plan Scope**Brings projects, tasks and deadlines together in one place.
+
 [All G&G products, with the Titanium suite and the free apps →](https://ggtechnologies.sm/en/products/)
 
 *Project in development*
@@ -147,27 +157,11 @@ The project puts **DigiSense®** to the test in a home environment, with sensors
 
 **G&G Technologies Srl** designs and builds technology from the Republic of San Marino. It is led by **Gian Angelo Geminiani**, who has worked in this trade since 1997. Around him, a network of collaborators and technology partners across several countries: software architects, electronics designers, system engineers, chosen for the project in hand. It is how a small firm keeps electronics, robotics and AI together: one skill at a time, picked for the project.
 
-This group of people has digitalised sales processes, automated factories and designed wearable solutions for vital-signs monitoring in healthcare and sport — largely before 2022, the year the company was founded, working inside those companies. It all sits on our **DigiSense®** framework, and that is what we built **Podz.AI** on: the personal AI workstation that brings artificial intelligence to the computers of people who work with confidential data.
-
 The wearable work went into two [peer-reviewed studies](https://ggtechnologies.sm/en/services/medical-wearables/) in “Sensors”. The 2024 one, written with the Italian National Research Council and four universities, followed nine hundred emergency workers for twelve months.
-
-We work side by side with entrepreneurs and professionals: we study the process, then we choose the right technology.
 
 #### Based in San Marino
 
 Via Marino Moretti 23, 47899 Serravalle (RSM)
-
-#### In this trade since 1997
-
-Innovation, software and industrial automation
-
-#### Proprietary framework
-
-DigiSense®, the base of every technology we build
-
-#### European software
-
-Designed and developed entirely in Europe
 
 #### Published research
 
@@ -181,47 +175,7 @@ Gian Angelo Geminiani, on the Italian ministry register since 2020
 
 European EITCA/AI programme, 2025 · NVIDIA DLI, 2019
 
-*Where we come from*
-
-## The professional path of Gian Angelo Geminiani.
-
-From factory processes to wearable devices, from algorithms to university research. In chronological order.
-
-1997 – 2002
-
-### Silcea Group, then SkyLab
-
-Head of information systems at Silcea Group, tasked with putting the new ERP into production — the system that holds production, stock and accounts together. Then the founding of SkyLab, which assembled workstations for architecture practices, with graphics cards chosen to run CAD. Sizing a machine around the load it has to carry is the same trade as today, when the question is how much GPU memory it takes to keep a model in-house.
-
-2002 – 2020
-
-### Eighteen years at Gruppo Fontanot
-
-From 2002 project manager and software architect at Albini & Fontanot Informatica, then chief information officer (CIO), then head of development and digital innovation manager for the group. Production processes, logistics, sales network management, product configurators. Among the things designed, machine learning systems in production since the early 2000s. The first watched over a mobile-racking warehouse — the kind that runs on rails and opens one aisle at a time: before the aisle closed again, a camera checked it was clear, recognising people and obstructions in shed light that shifts from morning to evening. Later, machine learning applied to quality control.
-
-2007 – 2008
-
-### Research at Food Science, University of Bologna
-
-A traceability platform for fresh-cut fruit and vegetables: RFID smart labels read on the products, and a modular algorithm that walks back up the supply chain from any document, showing each party — consumer, control authority, producer — only what concerns them.
-
-2015 – 2024
-
-### Botika, applied artificial intelligence
-
-Geminiani co-founded and led Botika — which started as FunnyGain — a company that brings algorithms into industrial processes. In 2019 Confindustria Romagna picked it as the first San Marino technology partner in its SmartTech team.
-
-2020 – 2024
-
-### Chief technology officer at AccYouRate Group
-
-Almost five years as chief technology officer (CTO) of a company that designs, patents and manufactures wearable devices for vital-signs monitoring. It is one of the affiliations on the [study published in “Sensors”](https://ggtechnologies.sm/en/services/medical-wearables/).
-
-from 2022
-
-### G&G Technologies
-
-The company was founded in 2022 and brings that expertise onto **DigiSense®**, the registered framework under every implementation with AI, sensors or robots, and onto **Podz.AI**.
+[Professional background and publications →](https://ggtechnologies.sm/en/about/)
 
 *Contact*
 

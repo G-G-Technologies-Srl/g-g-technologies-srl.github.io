@@ -107,14 +107,19 @@
        Design tokens
        =============================================================================================================== */
     /* Structural tokens (theme-independent) */
+    @font-face {
+      font-family: 'Inter';
+      src: url('/assets/inter.woff2') format('woff2');
+      font-weight: 100 900; font-style: normal; font-display: swap;
+    }
     :root {
       --radius: 16px;
       --radius-lg: 24px;
       --maxw: 1120px;
       --nav-h: 68px;
-      /* System font stacks: no external font requests (privacy-coherent with the no-tracker claim) */
-      --font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      --font-display: ui-serif, Georgia, 'Times New Roman', Times, serif;
+      /* Inter, the typeface of the brand book, served from this site: no request to anybody else. */
+      --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      --font-display: var(--font);
     }
 
     /* Dark theme (default) — cool slate, G&G signature emerald */
@@ -563,7 +568,8 @@
       }
       .nav-links.open { display: flex; }
       .nav-links a { padding: 10px 0; font-size: 1.05rem; width: 100%; }
-      .menu-toggle { display: block; margin-left: auto; }
+      .nav-actions { margin-left: auto; }
+      .menu-toggle { display: block; }
       .nav-cta { display: none; }
     }
     /* Phones: brand, theme toggle, language switch and menu button must fit in the width.
@@ -635,179 +641,14 @@
     }
     .stat .label { color: var(--faint); font-size: 0.86rem; margin-top: 2px; }
 
-    /* Hero visual: orbit diagram of the three practice areas */
-    .hero-visual { position: relative; display: grid; place-items: center; min-height: 380px; }
-    .orbit-core {
-      width: 132px; height: 132px;
-      border-radius: 32px;
-      background: linear-gradient(160deg, var(--panel-2), var(--panel));
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow), 0 0 60px var(--glow-a);
-      display: grid; place-items: center;
-      text-align: center;
-      z-index: 2;
-      /* Button reset: the core is clickable and radiates energy to the three chips */
-      font-family: inherit;
-      color: inherit;
-      padding: 0;
-      cursor: pointer;
-      -webkit-appearance: none;
-      appearance: none;
-      transition: scale 0.2s ease, border-color 0.2s ease;
-      /* Slow breathing halo — starts in sync with the logo power-on */
-      animation: core-breath 4.6s ease-in-out 3.4s infinite;
-    }
-    .orbit-core:hover { border-color: var(--accent-1); scale: 1.03; }
-    @keyframes core-breath {
-      0%, 100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); }
-      50%      { box-shadow: var(--shadow), 0 0 100px var(--glow-a), 0 0 46px var(--glow-a); }
-    }
-    .orbit-core strong { font-size: 1.05rem; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .orbit-core small { color: var(--faint); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; }
-    .orbit-ring {
-      position: absolute;
-      border: 1px dashed var(--ring);
-      border-radius: 50%;
-    }
-    .ring-1 { width: 270px; height: 270px; }
-    .ring-2 { width: 400px; height: 400px; }
-    .orbit-chip {
-      position: absolute;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--chip-bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 999px;
-      padding: 9px 16px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
-      animation: float 6s ease-in-out infinite;
-      /* Button reset: the chips are interactive and jump to the matching service card */
-      font-family: inherit;
-      color: inherit;
-      cursor: pointer;
-      -webkit-appearance: none;
-      appearance: none;
-      transition: scale 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-    .orbit-chip:hover { border-color: var(--accent-1); }
-    .orbit-chip .dot { width: 8px; height: 8px; border-radius: 50%; }
-    /* Ripple radiating from the chip border, same language as the logo LED */
-    .orbit-chip::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      border: 1px solid var(--accent-1);
-      opacity: 0;
-      pointer-events: none;
-    }
-    .orbit-chip.activated { scale: 1.06; border-color: var(--accent-1); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4), 0 0 22px var(--glow-a); }
-    .orbit-chip.activated::after { animation: chip-ripple 0.7s ease-out; }
-    .orbit-chip.activated .dot { animation: chip-dot 0.7s ease-out; }
-    @keyframes chip-ripple {
-      0%   { opacity: 0; transform: scale(1); }
-      20%  { opacity: 0.9; transform: scale(1.05); }
-      100% { opacity: 0; transform: scale(1.55); }
-    }
-    @keyframes chip-dot {
-      0%   { box-shadow: 0 0 0 rgba(52, 211, 153, 0); }
-      25%  { box-shadow: 0 0 12px rgba(52, 211, 153, 1), 0 0 22px rgba(52, 211, 153, 0.6); }
-      100% { box-shadow: 0 0 0 rgba(52, 211, 153, 0); }
-    }
-    /* Light pulse travelling from the clicked chip to the core; --dx/--dy are set by JS */
-    .orbit-spark {
-      position: absolute;
-      width: 10px; height: 10px;
-      margin: -5px 0 0 -5px;
-      border-radius: 50%;
-      background: var(--accent-1);
-      box-shadow: 0 0 12px rgba(52, 211, 153, 0.95), 0 0 24px rgba(52, 211, 153, 0.5);
-      pointer-events: none;
-      z-index: 3;
-      animation: orbit-spark 0.55s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-    }
-    @keyframes orbit-spark {
-      0%   { transform: translate(0, 0) scale(0.4); opacity: 0; }
-      18%  { transform: translate(calc(var(--dx) * 0.18), calc(var(--dy) * 0.18)) scale(1); opacity: 1; }
-      100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0; }
-    }
-    /* The core lights up when a pulse reaches it, and flares when it emits its own */
-    .orbit-core.energized { animation: core-energize 0.7s ease-out; }
-    .orbit-core.emitting { animation: core-emit 0.9s ease-out; }
-    @keyframes core-energize {
-      0%   { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); }
-      30%  { box-shadow: var(--shadow), 0 0 90px rgba(52, 211, 153, 0.75); border-color: var(--accent-1); }
-      100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); }
-    }
-    @keyframes core-emit {
-      0%   { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); scale: 1; }
-      14%  { box-shadow: var(--shadow), 0 0 30px rgba(52, 211, 153, 0.9); border-color: var(--accent-1); scale: 0.95; }
-      34%  { box-shadow: var(--shadow), 0 0 110px rgba(52, 211, 153, 0.9), 0 0 40px rgba(52, 211, 153, 0.7); border-color: var(--accent-1); scale: 1.06; }
-      100% { box-shadow: var(--shadow), 0 0 60px var(--glow-a); border-color: var(--border-strong); scale: 1; }
-    }
-    /* Shockwave ring expanding from the core on click */
-    .core-wave {
-      position: absolute;
-      width: 132px; height: 132px;
-      left: 50%; top: 50%;
-      margin: -66px 0 0 -66px;
-      border-radius: 32px;
-      border: 1px solid var(--accent-1);
-      opacity: 0;
-      pointer-events: none;
-      z-index: 1;
-      animation: core-wave 0.9s ease-out forwards;
-    }
-    @keyframes core-wave {
-      0%   { opacity: 0; transform: scale(1); }
-      18%  { opacity: 0.75; transform: scale(1.05); }
-      100% { opacity: 0; transform: scale(2.6); }
-    }
-    /* Target service card acknowledges the jump */
-    .card.flash { border-color: var(--accent-1); box-shadow: var(--shadow), 0 0 0 1px var(--accent-1); }
-    .card.flash::before { opacity: 1; }
-    .chip-1 { top: 8%; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
-    .chip-1 .dot { background: var(--accent-1); }
-    .chip-2 { bottom: 16%; left: 2%; animation-delay: 1.5s; }
-    .chip-2 .dot { background: var(--accent-2); }
-    .chip-3 { bottom: 16%; right: 2%; animation-delay: 3s; }
-    .chip-3 .dot { background: var(--accent-3); }
-    /* Fourth chip, under the core: the training catalogue, on every page that is not part of it. */
-    .chip-4 { bottom: 0; left: 50%; transform: translateX(-50%); animation-delay: 4.5s; }
-    .chip-4 .dot { background: var(--accent-1); }
-    @keyframes float {
-      0%, 100% { margin-top: 0; }
-      50% { margin-top: -10px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .orbit-chip { animation: none; transition: none; }
-      .orbit-chip.activated { scale: 1; }
-      .orbit-chip.activated::after,
-      .orbit-chip.activated .dot,
-      .orbit-core,
-      .orbit-core.energized,
-      .orbit-core.emitting { animation: none; }
-      .orbit-core { transition: none; }
-      .orbit-core:hover { scale: 1; }
-      .orbit-spark, .core-wave { display: none; }
-    }
-
     @media (max-width: 900px) {
       .hero { min-height: auto; }
       .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-      .hero-visual { min-height: 340px; transform: scale(0.88); }
       .hero-stats { gap: 26px; }
     }
     @media (max-width: 480px) {
-      /* Shrink the orbit so the outer ring never causes horizontal overflow */
-      .hero-visual { min-height: 300px; transform: scale(0.85); }
-      .ring-2 { width: 300px; height: 300px; }
-      .orbit-chip { font-size: 0.74rem; padding: 8px 12px; }
-      .chip-2 { left: 0; }
-      .chip-3 { right: 0; }
+      /* Three figures, one row: wrapped, the last one stood alone on a line of its own. */
+      .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     }
 
     /* ===============================================================================================================
@@ -1049,6 +890,90 @@
     }
     .home-photo figcaption { color: var(--faint); font-size: 0.8rem; margin-top: 10px; }
     .project-cta { margin-top: 26px; }
+
+    /* ===============================================================================================================
+       Design, December 2026: one typeface, product pictures, hairlines instead of boxes
+       =============================================================================================================== */
+    .btn { border-radius: 10px; padding: 13px 22px; font-size: 1rem; }
+    .btn-primary { background: var(--accent-strong); box-shadow: none; }
+    .btn-primary:hover { box-shadow: none; }
+    h1, h2, .podz-panel h3 { font-weight: 700; letter-spacing: -0.028em; text-wrap: balance; }
+    h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+    .hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); font-weight: 700; line-height: 1.08; }
+    /* The colour marks one phrase per page, in the title. Repeated on every heading it marks nothing. */
+    .grad-text { background: none; color: var(--accent-text); }
+    h2 .grad-text, h3 .grad-text { color: inherit; }
+    .glow { opacity: 0.35; }
+    .hero { min-height: auto; padding: calc(var(--nav-h) + 72px) 0 88px; }
+    .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 60px; }
+    .hero-sub { font-size: 1.125rem; }
+    .hero-note { margin-bottom: 36px; }
+    .stat .num { background: none; color: var(--text); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
+    .hero-stats { flex-wrap: nowrap; gap: 32px; }
+    .shot-frame { margin: 0; }
+    .shot-frame img {
+      display: block; width: 100%; height: auto;
+      border: 1px solid var(--border-strong); border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(13, 18, 32, 0.16);
+    }
+    .shot-frame figcaption { color: var(--faint); font-size: 0.875rem; margin-top: 14px; }
+
+    /* Reading size: descriptions are text, not captions. */
+    .card p, .card ul li, .pillar p, .fact p, .podz-feature p, .contact-card p, .podz-panel > div > p { font-size: 1rem; line-height: 1.6; }
+    .fact h4, .podz-feature h4 { font-size: 1rem; }
+    .card-link { font-size: 1rem; }
+    .about-text p, .section-intro { font-size: 1.0625rem; }
+    .stat .label, .podz-note, .hero-note { font-size: 0.875rem; }
+
+    /* Boxes are for things one can open or buy. Everything else is a list, and a list needs a line. */
+    .card { background: var(--panel); border-radius: var(--radius); }
+    .card:hover { transform: none; }
+    .pillars { gap: 36px 32px; }
+    .pillar, .pillar:hover { border: 0; border-top: 2px solid var(--border-strong); border-radius: 0; background: none; padding: 20px 0 0; }
+    .about-grid { margin-top: 28px; }
+    .about-facts { gap: 0; }
+    .fact:first-child { border-top: 0; padding-top: 0; }
+    .fact { border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: none; padding: 16px 0; }
+    .fact .f-dot { display: none; }
+    .podz-features { gap: 0; }
+    .podz-feature { border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: none; padding: 20px 0; }
+    .podz-feature:first-child { border-top: 0; }
+    .podz-panel { box-shadow: none; background: var(--panel); border-color: var(--border); }
+    .contact-card { border: 0; border-top: 2px solid var(--border-strong); border-radius: 0; background: none; padding: 22px 0 0; }
+    .contact-card:hover { transform: none; }
+
+    /* The career: period on the left, what was done on the right. */
+    .pillars.pillars-stack { max-width: 920px; gap: 0; }
+    .pillars.pillars-stack .pillar { display: grid; grid-template-columns: 170px minmax(0, 1fr); border-top: 1px solid var(--border-strong); padding: 26px 0; }
+    .pillars.pillars-stack .pillar > * { grid-column: 2; }
+    .pillars.pillars-stack .pillar .n { grid-column: 1; grid-row: 1; font-size: 1rem; letter-spacing: 0; }
+    .pillars.pillars-stack .pillar h3 { margin-top: 0; }
+
+    /* Three products on the home, each with its own picture. */
+    .home-products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 40px 0 8px; }
+    .home-product { display: block; color: inherit; text-decoration: none; }
+    .home-product img { display: block; width: 100%; height: auto; border: 1px solid var(--border-strong); border-radius: 12px; margin-bottom: 16px; }
+    .home-product strong { display: block; font-size: 1.0625rem; }
+    .home-product span { color: var(--muted); }
+    .home-product:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+
+    @media (max-width: 900px) {
+      section { padding: 72px 0; }
+      .hero { padding: calc(var(--nav-h) + 48px) 0 64px; }
+      .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+      .podz-panel { padding: 30px 22px; }
+    }
+    @media (max-width: 640px) {
+      section { padding: 60px 0; }
+      .kicker { font-size: 0.72rem; letter-spacing: 0.06em; }
+      /* On a phone the three products are rows, not three more screens. */
+      .home-products { grid-template-columns: 1fr; gap: 20px; }
+      .home-product { display: grid; grid-template-columns: 116px minmax(0, 1fr); column-gap: 16px; align-items: start; }
+      .home-product img { grid-row: 1 / span 2; margin: 4px 0 0; border-radius: 8px; }
+      .home-product strong { align-self: end; }
+      .pillars.pillars-stack .pillar { display: block; }
+      .pillars.pillars-stack .pillar h3 { margin-top: 6px; }
+    }
   </style>
 </head>
 <body>
@@ -1165,20 +1090,13 @@
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="orbit-ring ring-1" aria-hidden="true"></div>
-          <div class="orbit-ring ring-2" aria-hidden="true"></div>
-          <button class="orbit-core" type="button" data-target="services">
-            <span>
-              <strong>G&amp;G</strong><br>
-              <small>Technologies</small>
-            </span>
-          </button>
-          <button class="orbit-chip chip-1" type="button" data-target="svc-privacy"><span class="dot" aria-hidden="true"></span><span class="it">AI e privacy</span></button>
-          <button class="orbit-chip chip-2" type="button" data-target="svc-sovereign"><span class="dot" aria-hidden="true"></span><span class="it">IA sovrana</span></button>
-          <button class="orbit-chip chip-3" type="button" data-target="svc-design"><span class="dot" aria-hidden="true"></span><span class="it">Su misura</span></button>
-          <button class="orbit-chip chip-4" type="button" data-target="training"><span class="dot" aria-hidden="true"></span><span class="it">Formazione</span></button>
-        </div>
+        <figure class="shot-frame">
+          <span class="it"><img src="/assets/shot-podz-it.webp" width="1600" height="1000" decoding="async"
+               alt="Podz.AI: l'Assistente Legale segnala tre clausole di un contratto, con i dati personali mascherati prima dell'invio"></span>
+          
+          <figcaption class="it">Podz.AI legge un contratto e maschera i dati personali prima dell'invio al motore cloud.</figcaption>
+          
+        </figure>
       </div>
     </section>
 
@@ -1463,6 +1381,14 @@
             </div>
           </div>
         </div>
+        <div class="home-products reveal">
+          <a class="home-product it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/"><img src="/assets/thumb-titanium-profiles-it.webp" width="800" height="500" loading="lazy" decoding="async" alt=""><strong>Titanium Profiles</strong><span>Tiene separati più account di Claude Desktop sullo stesso computer.</span></a>
+          
+          <a class="home-product it" href="/app/invoice-scope/"><img src="/assets/thumb-invoice-scope-it.webp" width="800" height="500" loading="lazy" decoding="async" alt=""><strong>Invoice Scope</strong><span>Prepara le fatture elettroniche e tiene lo scadenzario.</span></a>
+          
+          <a class="home-product it" href="/app/plan-scope/"><img src="/assets/thumb-plan-scope-it.webp" width="800" height="500" loading="lazy" decoding="async" alt=""><strong>Plan Scope</strong><span>Riunisce progetti, attività e scadenze in un unico spazio.</span></a>
+          
+        </div>
         <div class="reveal">
           <a class="card-link it" href="/prodotti/">Tutti i prodotti di G&amp;G, con la suite Titanium e le app gratuite &rarr;</a>
           
@@ -1545,24 +1471,10 @@
             </p>
             
             <p class="it">
-              Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato
-              soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — in gran parte prima del 2022, anno di fondazione della società, lavorando
-              all'interno delle aziende. Tutto poggia sul
-              nostro framework <strong>DigiSense®</strong>, ed è su quello che abbiamo costruito
-              <strong>Podz.AI</strong>, la postazione di lavoro con intelligenza artificiale per chi tratta
-              dati riservati.
-            </p>
-            <p class="it">
               Il lavoro sui wearable è entrato in due
               <a href="/servizi/wearable-medicale/">studi con revisione paritaria</a> su «Sensors».
               Quello del 2024, firmato con il CNR e quattro università, ha seguito novecento operatori
               dell'emergenza per dodici mesi.
-            </p>
-            
-            
-            <p class="it">
-              Lavoriamo al fianco di imprenditori e professionisti: studiamo il processo e
-              poi scegliamo la tecnologia adatta.
             </p>
             
           </div>
@@ -1574,33 +1486,6 @@
                 <h4 class="it">Sede a San Marino</h4>
                 
                 <p class="it">Via Marino Moretti 23, 47899 Serravalle (RSM)</p>
-                
-              </div>
-            </div>
-            <div class="fact">
-              <span class="f-dot"></span>
-              <div>
-                <h4 class="it">In questo mestiere dal 1997</h4>
-                
-                <p class="it">Innovazione, software e automazione industriale</p>
-                
-              </div>
-            </div>
-            <div class="fact">
-              <span class="f-dot"></span>
-              <div>
-                <h4 class="it">Framework proprietario</h4>
-                
-                <p class="it">DigiSense®, la base di ogni nostra tecnologia</p>
-                
-              </div>
-            </div>
-            <div class="fact">
-              <span class="f-dot"></span>
-              <div>
-                <h4 class="it">Software europeo</h4>
-                
-                <p class="it">Progettato e sviluppato interamente in Europa</p>
                 
               </div>
             </div>
@@ -1637,68 +1522,9 @@
           </div>
         </div>
 
-        <!-- Il percorso, con le date. La società è del 2022: il lavoro precedente è del team, e va
-             attribuito al team. Scriverlo al plurale aziendale sarebbe rivendicare come lavoro
-             della società cose fatte quando la società non esisteva. -->
-        <div class="reveal" style="margin-top: 72px;">
-          <div class="kicker">
-            <span class="it">Da dove veniamo</span>
-            
-          </div>
-          <h2 class="it">Il percorso professionale <span class="grad-text">di Gian Angelo Geminiani</span>.</h2>
+        <div class="reveal">
+          <a class="card-link it" href="/chi-siamo/">Il percorso professionale e le pubblicazioni&nbsp;&rarr;</a>
           
-          <p class="section-intro it">Dai processi di fabbrica ai dispositivi indossabili, dagli algoritmi alla ricerca universitaria. In ordine di tempo.</p>
-          
-        </div>
-
-        <div class="pillars pillars-stack">
-          <!-- This entry exists because the hero says 1997 and the timeline used to open in 2002:
-               five years the page claimed and did not account for. -->
-          <div class="pillar reveal">
-            <div class="n">1997 – 2002</div>
-            <h3 class="it">Silcea Group, poi SkyLab</h3>
-            
-            <p class="it">Responsabile dei sistemi informativi in Silcea Group, con l'incarico di mettere in produzione il nuovo gestionale (ERP), che tiene insieme produzione, magazzino e amministrazione. Poi la fondazione di SkyLab, che assemblava computer per studi di architettura, con schede video scelte per i programmi di disegno tecnico (CAD). Dimensionare una macchina attorno al carico che deve sostenere è lo stesso mestiere di oggi, quando la domanda è quanta memoria deve avere la scheda grafica (GPU) per eseguire un modello in sede.</p>
-            
-          </div>
-          <div class="pillar reveal">
-            <div class="n">2002 – 2020</div>
-            <h3 class="it">Diciotto anni in Gruppo Fontanot</h3>
-            
-            <p class="it">Dal 2002 project manager e architetto software in Albini &amp; Fontanot Informatica, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, sistemi di machine learning in produzione dai primi anni Duemila. Il primo sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.</p>
-            
-          </div>
-          <div class="pillar reveal">
-            <div class="n">2007 – 2008</div>
-            <h3 class="it">Ricerca a Scienze degli Alimenti, Università di Bologna</h3>
-            
-            <p class="it">Una piattaforma di tracciabilità per l'ortofrutta di quarta gamma: etichette intelligenti RFID lette sui prodotti, e un algoritmo modulare che risale la filiera partendo da qualunque documento, mostrando a ciascuno — consumatore, autorità di controllo, produttore — solo quello che gli compete.</p>
-            
-          </div>
-          <div class="pillar reveal">
-            <div class="n">2015 – 2024</div>
-            <h3 class="it">Botika, intelligenza artificiale applicata</h3>
-            
-            <p class="it">Geminiani ha co-fondato e guidato Botika — nata come FunnyGain — azienda che porta gli algoritmi dentro i processi industriali. Nel 2019 Confindustria Romagna l'ha scelta come primo partner tecnologico sammarinese del team SmartTech.</p>
-            
-          </div>
-          <div class="pillar reveal">
-            <div class="n">2020 – 2024</div>
-            <h3 class="it">Direzione tecnica in AccYouRate Group</h3>
-            
-            <p class="it">Quasi cinque anni da direttore tecnico (CTO) di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È una delle affiliazioni dello <a href="/servizi/wearable-medicale/">studio pubblicato su «Sensors»</a>.</p>
-            
-          </div>
-          <div class="pillar reveal">
-            <div class="n">
-              <span class="it">dal 2022</span>
-              
-            </div>
-            <h3 class="it">G&amp;G Technologies</h3>
-            
-            <p class="it">La società nasce nel 2022 e porta quella competenza su <strong>DigiSense®</strong>, il framework registrato che sta sotto ogni implementazione con AI, sensori o robot, e su <strong>Podz.AI</strong>.</p>
-            
-          </div>
         </div>
       </div>
     </section>
@@ -1844,7 +1670,6 @@
         _initMobileMenu();
         _initActiveNav();
         _initReveal();
-        _initOrbitChips();
         _initYear();
       });
 
@@ -1940,122 +1765,6 @@
           });
         }, { threshold: 0.12 });
         items.forEach(function (el) { observer.observe(el); });
-      }
-
-      // Hero orbit chips: power-on feedback, light pulse towards the core, then jump to the service card.
-      function _initOrbitChips() {
-        const visual = document.querySelector('.hero-visual');
-        const core = document.querySelector('.orbit-core');
-        if (!visual) return;
-        const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-        visual.querySelectorAll('.orbit-chip').forEach(function (chip) {
-          chip.addEventListener('click', function () {
-            _activateChip(chip, visual, core, reduced);
-          });
-        });
-
-        if (core) {
-          core.addEventListener('click', function () {
-            _activateCore(core, visual, reduced);
-          });
-        }
-      }
-
-      // Runs the whole click sequence for a single chip.
-      function _activateChip(chip, visual, core, reduced) {
-        const target = document.getElementById(chip.getAttribute('data-target'));
-
-        if (reduced) {
-          _revealTarget(target);
-          return;
-        }
-
-        // 1. The chip lights up and a ripple radiates from its border
-        _restartAnimation(chip, 'activated', 700);
-
-        // 2. A spark travels from the chip to the core
-        const centre = { x: visual.clientWidth / 2, y: visual.clientHeight / 2 };
-        _emitSpark(visual, _centreOf(visual, chip), centre, 0);
-
-        // 3. The core answers, then the page moves to the matching card
-        if (core) {
-          window.setTimeout(function () { _restartAnimation(core, 'energized', 700); }, 420);
-        }
-        window.setTimeout(function () { _revealTarget(target); }, 520);
-      }
-
-      // Runs the click sequence for the core: it flares and feeds the three chips in turn.
-      function _activateCore(core, visual, reduced) {
-        const target = document.getElementById(core.getAttribute('data-target'));
-        const chips = visual.querySelectorAll('.orbit-chip');
-
-        if (reduced) {
-          _revealTarget(target);
-          return;
-        }
-
-        // 1. The core pulses and pushes out a shockwave
-        _restartAnimation(core, 'emitting', 900);
-        _emitWave(visual);
-
-        // 2. One spark per chip, staggered so the energy looks like it spreads outwards
-        const centre = { x: visual.clientWidth / 2, y: visual.clientHeight / 2 };
-        chips.forEach(function (chip, index) {
-          const delay = index * 110;
-          _emitSpark(visual, centre, _centreOf(visual, chip), delay);
-          window.setTimeout(function () { _restartAnimation(chip, 'activated', 700); }, delay + 380);
-        });
-
-        // 3. Once the last chip is lit, move to the services section
-        window.setTimeout(function () { _revealTarget(target); }, 700);
-      }
-
-      // Centre of an element in the layout coordinates of the orbit container.
-      // offsetLeft/offsetTop are used instead of getBoundingClientRect because the container
-      // is scaled down on small screens and rect values would be scaled twice.
-      function _centreOf(visual, el) {
-        return { x: el.offsetLeft + el.offsetWidth / 2, y: el.offsetTop + el.offsetHeight / 2 };
-      }
-
-      // Creates a travelling light pulse between two points of the orbit.
-      function _emitSpark(visual, from, to, delay) {
-        const spark = document.createElement('span');
-        spark.className = 'orbit-spark';
-        spark.style.left = from.x + 'px';
-        spark.style.top = from.y + 'px';
-        spark.style.setProperty('--dx', (to.x - from.x) + 'px');
-        spark.style.setProperty('--dy', (to.y - from.y) + 'px');
-        if (delay) spark.style.animationDelay = delay + 'ms';
-        spark.addEventListener('animationend', function () { spark.remove(); });
-        visual.appendChild(spark);
-      }
-
-      // Creates the shockwave ring that expands from the core.
-      function _emitWave(visual) {
-        const wave = document.createElement('span');
-        wave.className = 'core-wave';
-        wave.addEventListener('animationend', function () { wave.remove(); });
-        visual.appendChild(wave);
-      }
-
-      // Re-applies a class so its animation restarts even on rapid repeated clicks.
-      function _restartAnimation(el, className, duration) {
-        el.classList.remove(className);
-        void el.offsetWidth; // force reflow
-        el.classList.add(className);
-        window.setTimeout(function () { el.classList.remove(className); }, duration);
-      }
-
-      // Scrolls to the target and highlights it briefly.
-      function _revealTarget(target) {
-        if (!target) return;
-        const isCard = target.classList.contains('card');
-        target.classList.add('visible'); // in case the reveal observer has not fired yet
-        target.scrollIntoView({ behavior: 'smooth', block: isCard ? 'center' : 'start' });
-        if (!isCard) return;
-        target.classList.add('flash');
-        window.setTimeout(function () { target.classList.remove('flash'); }, 1400);
       }
 
       // Keep the copyright year current.

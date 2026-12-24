@@ -129,39 +129,39 @@ Dove passa il confine di un agente AI, cosa distingue un numero da una misura, q
 
 ## Il percorso professionale di Gian Angelo Geminiani, in ordine di tempo.
 
-01
+1997 – 2002
 
-### 1997 – 2002 · Silcea Group, poi SkyLab
+### Silcea Group, poi SkyLab
 
 Responsabile dei sistemi informativi, con l'incarico di mettere in produzione il nuovo gestionale (ERP). Poi la fondazione di SkyLab, che assemblava computer per studi di architettura, con le schede video scelte per i programmi di disegno tecnico (CAD).
 
-02
+2002 – 2020
 
-### 2002 – 2020 · Diciotto anni in Gruppo Fontanot
+### Diciotto anni in Gruppo Fontanot
 
 Project manager e architetto software, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, rete vendita, configuratori. Fra le cose progettate, sistemi di machine learning in produzione dai primi anni Duemila. Il primo sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
 
-03
+2007 – 2008
 
-### 2007 – 2008 · Ricerca all'Università di Bologna
+### Ricerca all'Università di Bologna
 
 A Scienze degli Alimenti, una piattaforma di tracciabilità per l'ortofrutta di quarta gamma — insalate e frutta già lavate e confezionate: etichette RFID lette sui prodotti e un algoritmo che risale la filiera mostrando a ciascuno solo quello che gli compete.
 
-04
+2015 – 2024
 
-### 2015 – 2024 · Botika
+### Botika
 
 Co-fondata e guidata: porta gli algoritmi dentro i processi industriali. Nel 2019 Confindustria Romagna l'ha scelta come primo partner tecnologico sammarinese del team SmartTech.
 
-05
+2020 – 2024
 
-### 2020 – 2024 · Direzione tecnica in AccYouRate Group
+### Direzione tecnica in AccYouRate Group
 
 Quasi cinque anni da direttore tecnico (CTO) di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È fra le affiliazioni dei due studi su «Sensors», e i suoi dispositivi sono stati valutati in due studi clinici a cui Geminiani ha collaborato.
 
-06
+dal 2022
 
-### dal 2022 · G&G Technologies
+### G&G Technologies
 
 La società nasce nel 2022 e porta quella competenza su DigiSense® e su Podz.AI.
 

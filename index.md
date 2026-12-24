@@ -22,6 +22,10 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 - **18** anni nella manifattura
 - **900** operatori nello studio
 
+![Podz.AI: l'Assistente Legale segnala tre clausole di un contratto, con i dati personali mascherati prima dell'invio](https://ggtechnologies.sm/assets/shot-podz-it.webp)
+
+*Podz.AI legge un contratto e maschera i dati personali prima dell'invio al motore cloud.*
+
 *Cosa facciamo*
 
 ## L'intelligenza artificiale nel rispetto delle norme europee.
@@ -125,6 +129,12 @@ Verso il cloud, i dati personali vengono sostituiti con segnaposto prima dell'in
 
 Assistente Legale, Ricercatore Web, Assistente Office: competenze pronte, come le app.
 
+![](https://ggtechnologies.sm/assets/thumb-titanium-profiles-it.webp)**Titanium Profiles**Tiene separati più account di Claude Desktop sullo stesso computer.
+
+![](https://ggtechnologies.sm/assets/thumb-invoice-scope-it.webp)**Invoice Scope**Prepara le fatture elettroniche e tiene lo scadenzario.
+
+![](https://ggtechnologies.sm/assets/thumb-plan-scope-it.webp)**Plan Scope**Riunisce progetti, attività e scadenze in un unico spazio.
+
 [Tutti i prodotti di G&G, con la suite Titanium e le app gratuite →](https://ggtechnologies.sm/prodotti/)
 
 *Progetto in sviluppo*
@@ -147,27 +157,11 @@ Il progetto mette alla prova **DigiSense®** in un ambiente domestico, con senso
 
 **G&G Technologies Srl** progetta e realizza tecnologia dalla Repubblica di San Marino. Alla guida c'è **Gian Angelo Geminiani**, che fa questo mestiere dal 1997. Attorno, una rete di collaboratori e partner tecnologici in più paesi: architetti software, progettisti elettronici, sistemisti, scelti in base al progetto. È il modo in cui una struttura piccola tiene insieme elettronica, robotica e AI: una competenza per volta, scelta sul progetto.
 
-Questo gruppo di persone ha digitalizzato processi di vendita, automatizzato fabbriche e progettato soluzioni wearable per il monitoraggio dei parametri vitali in ambito medicale e sportivo — in gran parte prima del 2022, anno di fondazione della società, lavorando all'interno delle aziende. Tutto poggia sul nostro framework **DigiSense®**, ed è su quello che abbiamo costruito **Podz.AI**, la postazione di lavoro con intelligenza artificiale per chi tratta dati riservati.
-
 Il lavoro sui wearable è entrato in due [studi con revisione paritaria](https://ggtechnologies.sm/servizi/wearable-medicale/) su «Sensors». Quello del 2024, firmato con il CNR e quattro università, ha seguito novecento operatori dell'emergenza per dodici mesi.
-
-Lavoriamo al fianco di imprenditori e professionisti: studiamo il processo e poi scegliamo la tecnologia adatta.
 
 #### Sede a San Marino
 
 Via Marino Moretti 23, 47899 Serravalle (RSM)
-
-#### In questo mestiere dal 1997
-
-Innovazione, software e automazione industriale
-
-#### Framework proprietario
-
-DigiSense®, la base di ogni nostra tecnologia
-
-#### Software europeo
-
-Progettato e sviluppato interamente in Europa
 
 #### Ricerca pubblicata
 
@@ -181,47 +175,7 @@ Gian Angelo Geminiani, nell'elenco ministeriale dal 2020
 
 Programma europeo EITCA/AI, 2025 · NVIDIA DLI, 2019
 
-*Da dove veniamo*
-
-## Il percorso professionale di Gian Angelo Geminiani.
-
-Dai processi di fabbrica ai dispositivi indossabili, dagli algoritmi alla ricerca universitaria. In ordine di tempo.
-
-1997 – 2002
-
-### Silcea Group, poi SkyLab
-
-Responsabile dei sistemi informativi in Silcea Group, con l'incarico di mettere in produzione il nuovo gestionale (ERP), che tiene insieme produzione, magazzino e amministrazione. Poi la fondazione di SkyLab, che assemblava computer per studi di architettura, con schede video scelte per i programmi di disegno tecnico (CAD). Dimensionare una macchina attorno al carico che deve sostenere è lo stesso mestiere di oggi, quando la domanda è quanta memoria deve avere la scheda grafica (GPU) per eseguire un modello in sede.
-
-2002 – 2020
-
-### Diciotto anni in Gruppo Fontanot
-
-Dal 2002 project manager e architetto software in Albini & Fontanot Informatica, poi responsabile dei sistemi informativi (CIO), poi responsabile dello sviluppo e manager dell'innovazione digitale del gruppo. Processi produttivi, logistica, gestione della rete vendita, configuratori di prodotto. Fra le cose progettate, sistemi di machine learning in produzione dai primi anni Duemila. Il primo sorvegliava un magazzino a scaffalature mobili — quelle che scorrono su binari e aprono un corridoio per volta: prima che il corridoio si richiudesse, una telecamera verificava che fosse libero, riconoscendo persone e ingombri in una luce di capannone che cambia da mattina a sera. Più tardi, machine learning applicato al controllo qualità.
-
-2007 – 2008
-
-### Ricerca a Scienze degli Alimenti, Università di Bologna
-
-Una piattaforma di tracciabilità per l'ortofrutta di quarta gamma: etichette intelligenti RFID lette sui prodotti, e un algoritmo modulare che risale la filiera partendo da qualunque documento, mostrando a ciascuno — consumatore, autorità di controllo, produttore — solo quello che gli compete.
-
-2015 – 2024
-
-### Botika, intelligenza artificiale applicata
-
-Geminiani ha co-fondato e guidato Botika — nata come FunnyGain — azienda che porta gli algoritmi dentro i processi industriali. Nel 2019 Confindustria Romagna l'ha scelta come primo partner tecnologico sammarinese del team SmartTech.
-
-2020 – 2024
-
-### Direzione tecnica in AccYouRate Group
-
-Quasi cinque anni da direttore tecnico (CTO) di un'azienda che progetta, brevetta e produce dispositivi indossabili per il monitoraggio dei parametri vitali. È una delle affiliazioni dello [studio pubblicato su «Sensors»](https://ggtechnologies.sm/servizi/wearable-medicale/).
-
-dal 2022
-
-### G&G Technologies
-
-La società nasce nel 2022 e porta quella competenza su **DigiSense®**, il framework registrato che sta sotto ogni implementazione con AI, sensori o robot, e su **Podz.AI**.
+[Il percorso professionale e le pubblicazioni →](https://ggtechnologies.sm/chi-siamo/)
 
 *Contatti*
 
