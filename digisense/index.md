@@ -27,7 +27,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Ogni cosa che consegniamo — un wearable medicale, una cella robotizzata, un'AI che legge documenti — poggia sullo stesso strato di tecnologia. Quello strato ha un nome: **DigiSense®**, il nostro framework, marchio registrato di G&G Technologies S.r.l.
 
-Lo usiamo per costruire il vostro progetto. È nato perché gli stessi problemi tornavano in settori diversi: prendere un dato da un sensore, ripulirlo, farlo leggere a un modello, far agire una macchina. Le soluzioni già collaudate si riutilizzano nei progetti successivi.
+Lo usiamo per costruire il vostro progetto. È nato perché gli stessi problemi tornavano in settori diversi: prendere un dato da un sensore, ripulirlo, farlo leggere a un modello, far agire una macchina. Le soluzioni già collaudate si riutilizzano nei progetti successivi. Fra i progetti che lo impiegano c'è il [robot per l'assistenza domiciliare](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/), oggi un prototipo in sviluppo.
 
 #### Marchio
 

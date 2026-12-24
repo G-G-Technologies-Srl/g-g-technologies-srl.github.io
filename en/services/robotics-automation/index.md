@@ -29,7 +29,7 @@ When the purchase comes before the analysis, the risk is a robotic island that w
 
 In industrial robotics we therefore start with the analysis. We look at where time is lost, where mistakes happen, and where a piece of data already exists but nobody reads it. Then we decide what to automate — and what to leave alone.
 
-This method comes from experience in the information systems of two manufacturing groups, where we built several systems. A process scheduler that reached down to the machine itself. An automated warehouse where a light comes on at the right location, instead of sending somebody to look a code up on a list. Production monitoring taken from the machines. And a system that followed the overhead conveyors — the lines parts travel along, hanging — to organise the work orders.
+This method comes from experience in the information systems of two manufacturing groups, where we built several systems. A process scheduler that reached down to the machine itself. An automated warehouse where a light comes on at the right location, instead of sending somebody to look a code up on a list. Production monitoring taken from the machines. And a system that followed the overhead conveyors — the lines parts travel along, hanging — to organise the work orders. The same expertise underpins our [home care robot](https://ggtechnologies.sm/en/projects/home-care-robot/), currently a prototype in development.
 
 #### Experience
 

@@ -111,7 +111,7 @@ If you are considering giving an AI assistant access to the mailbox, the documen
 - [LLM06:2025 Excessive Agency — OWASP GenAI Security Project](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) — the entry in the position it held before the 2026 edition.
 - [Agentic AI — Threats and Mitigations, OWASP Agentic Security Initiative, 17 February 2025](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/) — the threats specific to agents, memory poisoning among them.
 - [CVE-2025-32711 — National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2025-32711) — official record of the vulnerability, with both severity scores and the references.
-- [Aim Labs, "EchoLeak"](https://www.aim.security/lp/aim-labs-echoleak-m365) — the disclosure by the researchers who reported the vulnerability, cited by the CVE record.
+- [Aim Labs, "EchoLeak"](https://www.catonetworks.com/blog/breaking-down-echoleak/) — the disclosure by the researchers who reported the vulnerability, now available on the Cato Networks site.
 - [NIST AI 100-2e2025, "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations", March 2025](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) — the reference taxonomy for attacks on machine learning systems, indirect injection included.
 
 ---

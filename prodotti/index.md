@@ -73,6 +73,8 @@ In arrivo · A licenza · macOS
 - [Scheda di Titanium AI ↗](https://ggtechnologies.sm/gg-releases/it/titanium-ai/)
 - [Pagina dei download di Titanium ↗](https://ggtechnologies.sm/gg-releases/it/)
 
+[Come capire che cosa rallenta un Mac →](https://ggtechnologies.sm/insights/titanium-monitor-mac/) [Come usare più account di Claude →](https://ggtechnologies.sm/insights/piu-account-claude/)
+
 *Strumenti per l'attività*
 
 ## App gratuite per progetti, fatture, questionari e file CSV.

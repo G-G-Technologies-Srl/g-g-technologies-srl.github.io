@@ -73,6 +73,8 @@ Coming soon · Licensed · macOS
 - [Titanium AI details ↗](https://ggtechnologies.sm/gg-releases/titanium-ai/)
 - [Titanium download page ↗](https://ggtechnologies.sm/gg-releases/)
 
+[How to tell what is slowing a Mac down →](https://ggtechnologies.sm/en/insights/titanium-monitor-mac/) [How to use several Claude accounts →](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/)
+
 *Business tools*
 
 ## Free apps for projects, invoices, questionnaires and CSV files.

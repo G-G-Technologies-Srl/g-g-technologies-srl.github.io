@@ -27,7 +27,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 Everything we deliver — a medical wearable, a robotic cell, an AI that reads documents — sits on the same layer of technology. That layer has a name: **DigiSense®**, our framework, a registered trademark of G&G Technologies S.r.l.
 
-We built it because the same problems kept coming back in different sectors: take a reading from a sensor, clean it, let a model read it, make a machine act on it. Solutions that have already been proven are reused in later projects.
+We built it because the same problems kept coming back in different sectors: take a reading from a sensor, clean it, let a model read it, make a machine act on it. Solutions that have already been proven are reused in later projects. The projects that use it include the [home care robot](https://ggtechnologies.sm/en/projects/home-care-robot/), currently a prototype in development.
 
 #### Trademark
 

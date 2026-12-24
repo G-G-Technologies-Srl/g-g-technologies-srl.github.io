@@ -29,7 +29,7 @@ Quando l'acquisto precede l'analisi, si rischia di installare un'isola robotizza
 
 Nell'automazione industriale cominciamo quindi dall'analisi. Guardiamo dove si perde tempo, dove si sbaglia e dove un dato esiste già ma nessuno lo legge. Poi scegliamo cosa automatizzare — e cosa no.
 
-Questo metodo viene dall'esperienza nei sistemi informativi di due gruppi manifatturieri, dove abbiamo realizzato diversi sistemi. Uno schedulatore di processo che arriva fino al bordo macchina. Un magazzino automatico dove una luce si accende sull'ubicazione giusta, invece di mandare l'operatore a cercare il codice su un elenco. Il monitoraggio della produzione preso dalle macchine. E un sistema che seguiva le manovie — i trasportatori aerei su cui i pezzi viaggiano appesi lungo la linea — per organizzare le commesse.
+Questo metodo viene dall'esperienza nei sistemi informativi di due gruppi manifatturieri, dove abbiamo realizzato diversi sistemi. Uno schedulatore di processo che arriva fino al bordo macchina. Un magazzino automatico dove una luce si accende sull'ubicazione giusta, invece di mandare l'operatore a cercare il codice su un elenco. Il monitoraggio della produzione preso dalle macchine. E un sistema che seguiva le manovie — i trasportatori aerei su cui i pezzi viaggiano appesi lungo la linea — per organizzare le commesse. La stessa competenza è alla base del [robot per l'assistenza domiciliare](https://ggtechnologies.sm/progetti/robot-assistenza-domiciliare/), oggi un prototipo in sviluppo.
 
 #### Esperienza
 
