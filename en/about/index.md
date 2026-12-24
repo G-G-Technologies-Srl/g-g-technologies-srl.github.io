@@ -41,6 +41,10 @@ DigiSense® is a registered trademark of G&G Technologies S.r.l.
 
 The chief executive has been on the Italian ministry register of innovation managers since 2020, and completed the European EITCA/AI programme in 2025.
 
+#### 2026 publication
+
+Gian Angelo Geminiani is the second of seven authors of a contribution published in December 2026 in the supplement of [*European Heart Journal – Digital Health*](https://doi.org/10.1093/ehjdh/ztag188.170), a journal of the European Society of Cardiology. It proposes artificial intelligence for cardiology records, run on-premise or in a private cloud, with pseudonymised data, summaries linked to their sources and the physician's approval.
+
 #### Books
 
 By Gian Angelo Geminiani, in Italian: [*Oltre le dimissioni*](https://www.amazon.it/dp/B0CNPTQSTF) (2023), on people who build software without being programmers; [*Come trasformare telefoni dimenticati in strumenti straordinari*](https://www.lulu.com/shop/gian-angelo-geminiani/come-trasformare-telefoni-dimenticati-in-strumenti-straordinari/paperback/product-kv6zk47.html) (2026), on reusing old phones; and the public manual [*Claude: la guida completa*](https://angelogeminiani.github.io/claude-la-guida-completa/), which is updated with the product.
@@ -111,9 +115,9 @@ The European EITCA/AI programme in artificial intelligence, and the NVIDIA cours
 
 ### A product you can download
 
-Podz.AI is our own personal AI workstation. It installs in a minute and runs for a thirty-day trial, with every feature: it reads your documents on your own computer.
+Podz.AI is our AI workstation. It is installed on the computer and can be tried for thirty days, with every feature: it reads your documents where they already are.
 
-- Windows, macOS and Linux, with signed builds
+- Windows, macOS and Linux
 - Public price list and release history
 - [How it is built](https://ggtechnologies.sm/en/podz-ai/)
 

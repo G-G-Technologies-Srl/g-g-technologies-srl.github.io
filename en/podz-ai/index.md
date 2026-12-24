@@ -34,7 +34,7 @@ For anyone bound by the GDPR and the AI Act, the difference is a practical one. 
 
 #### Platforms
 
-Windows, macOS and Linux, with signed builds.
+Windows, macOS and Linux. Apple checks the macOS packages before release (notarisation).
 
 #### Trial
 

@@ -34,7 +34,7 @@ Licensed · Windows · macOS · Linux
 
 ### Titanium Monitor
 
-Titanium Monitor opens from the macOS menu bar and shows how the processor, graphics processor (GPU), memory, network and disk are being used. It indicates what is slowing the Mac down and frees space by moving caches and leftover files to the Trash. It is free, including future versions.
+Titanium Monitor shows from the menu bar which programs are running on the Mac, who signed them and what is slowing the computer down, and frees space through the Trash. With network monitoring switched on, it indicates which artificial intelligence services the apps send data to. It is free, including future versions.
 
 Free · macOS
 

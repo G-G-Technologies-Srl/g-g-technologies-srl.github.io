@@ -41,6 +41,10 @@ DigiSense® è un marchio registrato di G&G Technologies S.r.l.
 
 L'amministratore delegato è nell'elenco ministeriale degli Innovation Manager dal 2020, e ha completato il programma europeo EITCA/AI nel 2025.
 
+#### Pubblicazione del 2026
+
+Gian Angelo Geminiani è il secondo di sette autori di un contributo uscito a dicembre 2026 nel supplemento di [*European Heart Journal – Digital Health*](https://doi.org/10.1093/ehjdh/ztag188.170), rivista della Società europea di cardiologia. Propone un'intelligenza artificiale per le cartelle cardiologiche, eseguita in sede o in un cloud privato, con i dati pseudonimizzati, i riassunti collegati alle fonti e l'approvazione del medico.
+
 #### Libri
 
 Di Gian Angelo Geminiani: [*Oltre le dimissioni*](https://www.amazon.it/dp/B0CNPTQSTF) (2023), su chi costruisce applicazioni senza essere programmatore; [*Come trasformare telefoni dimenticati in strumenti straordinari*](https://www.lulu.com/shop/gian-angelo-geminiani/come-trasformare-telefoni-dimenticati-in-strumenti-straordinari/paperback/product-kv6zk47.html) (2026), sul riuso dei vecchi telefoni; e il manuale pubblico [*Claude: la guida completa*](https://angelogeminiani.github.io/claude-la-guida-completa/), che si aggiorna con il prodotto.
@@ -111,9 +115,9 @@ Il programma europeo EITCA/AI in intelligenza artificiale e il corso NVIDIA per 
 
 ### Un prodotto che si scarica
 
-Podz.AI è la nostra postazione di lavoro con intelligenza artificiale. Si installa in un minuto e si prova per trenta giorni, con tutte le funzionalità: legge i documenti direttamente sul vostro computer.
+Podz.AI è la nostra postazione di lavoro con intelligenza artificiale. Si installa sul computer e si prova per trenta giorni, con tutte le funzionalità: legge i documenti direttamente dove si trovano.
 
-- Windows, macOS e Linux, con build firmate
+- Windows, macOS e Linux
 - Listino e storico delle release pubblici
 - [Com'è fatto](https://ggtechnologies.sm/podz-ai/)
 

@@ -34,7 +34,7 @@ Per chi deve rispettare il GDPR e l'AI Act la differenza è pratica. Con il moto
 
 #### Piattaforme
 
-Windows, macOS e Linux, con build firmate.
+Windows, macOS e Linux. Apple verifica i pacchetti per macOS prima della pubblicazione (notarizzazione).
 
 #### Prova
 
