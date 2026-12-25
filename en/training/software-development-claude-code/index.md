@@ -39,7 +39,7 @@ Online or on site, at least 5 people.
 
 #### Tools
 
-Claude Pro, which includes Claude Code, installed before the first session with our help. A project to practise on is required.
+Claude Team or, for a professional working alone, Claude Pro: both include Claude Code, installed before the first session with our help. A project to practise on is required.
 
 #### Fee
 
@@ -49,7 +49,7 @@ From €100 per person, VAT excluded; on site plus €800. Paid in advance. [All
 
 ### An agent's boundary, in writing.
 
-The reasoning on an agent's permissions is published in the article [Before giving an AI agent the keys](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/), with vulnerability CVE-2025-32711 and its sources.
+The reasoning on an agent's permissions is published in the article [AI agents: actions, access and credentials](https://ggtechnologies.sm/en/insights/autonomous-agents-boundaries/), with vulnerability CVE-2025-32711 and its sources.
 
 *The programme*
 
@@ -78,6 +78,7 @@ The materials produced in the two sessions are exported to the participant's own
 - The project's instruction file and a verified change
 - A workflow with review and the list of permissions
 - The course materials
+- The statement of attendance with the date, the hours and the programme
 
 *How it works*
 
@@ -113,11 +114,11 @@ It opens by reviewing that application and continues with the second module. At 
 
 ### Can I attend with ChatGPT Plus?
 
-No. The course uses Claude Code, which is included in the Claude Pro plan.
+No. The course uses Claude Code, which is included in the Claude Team and Claude Pro plans.
 
 ### What project should I bring?
 
-A project you are free to work on, even a small one, in a commonly used language.
+A project you are free to work on, even a small one, in a commonly used language. If you use Claude Pro, which is a personal plan, bring a practice project: company code calls for Claude Team.
 
 ### How do I enrol?
 

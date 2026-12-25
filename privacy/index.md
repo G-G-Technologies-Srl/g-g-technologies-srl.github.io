@@ -13,7 +13,7 @@ translation: https://ggtechnologies.sm/en/privacy/index.md
 
 Quali dati personali tratta G&G Technologies, per quali finalità e per quanto tempo, e come esercitare i vostri diritti.
 
-Ultimo aggiornamento: 6 ottobre 2026
+Ultimo aggiornamento: 25 dicembre 2026
 
 Questa informativa descrive come G&G Technologies S.r.l. tratta i dati personali di chi visita il sito ggtechnologies.sm, di chi contatta l'azienda, dei clienti e dei partecipanti ai corsi. È resa ai sensi dell'articolo 13 della Legge 21 dicembre 2018 n. 171 della Repubblica di San Marino e, per le persone che si trovano nell'Unione europea, dell'articolo 13 del Regolamento (UE) 2016/679 (GDPR).
 
@@ -25,7 +25,7 @@ G&G Technologies S.r.l., Via Marino Moretti 23, 47899 Serravalle, Repubblica di 
 
 - **Navigazione.** GitHub, che ospita il sito, registra l'indirizzo IP dei visitatori e i dati tecnici della richiesta per la sicurezza del servizio. Base giuridica: legittimo interesse alla sicurezza del sito. G&G Technologies non riceve questi dati, che GitHub conserva secondo la propria [informativa privacy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Richieste di contatto.** Nome, recapiti e contenuto dei messaggi inviati per email o telefono, trattati per rispondere e, se richiesto, per preparare un'offerta. Base giuridica: misure precontrattuali richieste da chi scrive e legittimo interesse a rispondere. Conservazione: 12 mesi dall'ultimo scambio, se non segue un rapporto commerciale.
-- **Clienti e partecipanti ai corsi.** Dati anagrafici e di fatturazione, recapiti, estremi dei pagamenti e corrispondenza, trattati per eseguire il contratto e adempiere agli obblighi contabili e fiscali. Basi giuridiche: esecuzione del contratto e obbligo di legge. Conservazione: per la durata del rapporto e, in seguito, per il periodo previsto dalla normativa fiscale e civilistica.
+- **Clienti e partecipanti ai corsi.** Dati anagrafici e di fatturazione, recapiti, estremi dei pagamenti e corrispondenza. Per i corsi si registra anche la presenza agli incontri, che serve a rilasciare l'attestato di partecipazione. I dati sono trattati per eseguire il contratto e adempiere agli obblighi contabili e fiscali. Basi giuridiche: esecuzione del contratto e obbligo di legge. Conservazione: per la durata del rapporto e, in seguito, per il periodo previsto dalla normativa fiscale e civilistica.
 
 Il conferimento dei dati è facoltativo per le richieste di contatto e necessario per concludere ed eseguire un contratto: senza i dati non è possibile rispondere o dare seguito al rapporto.
 

@@ -39,7 +39,7 @@ Online oppure in sede, minimo 5 persone.
 
 #### Strumenti
 
-Claude Pro o ChatGPT Plus. Il corso si svolge interamente dal browser.
+Claude Team, che si attiva con almeno due utenti, o ChatGPT Plus. Il corso si svolge interamente dal browser.
 
 #### Quota
 
@@ -78,6 +78,7 @@ I materiali prodotti nei due incontri si esportano in file del partecipante, con
 - Un'analisi ripetibile su un file di produzione
 - Un modello di rapporto e le regole di segnalazione
 - Il materiale didattico del corso
+- L'attestato di partecipazione con data, ore e programma
 
 *Come si svolge*
 

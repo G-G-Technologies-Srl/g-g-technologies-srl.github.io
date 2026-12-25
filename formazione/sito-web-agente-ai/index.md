@@ -93,7 +93,7 @@ Sceglie una ricerca per ogni pagina, cura dati strutturati e Search Console, pia
 
 Il corso insegna a impostare in Claude Cowork un gruppo di agenti che costruisce il sito web, lo aggiorna e lo posiziona secondo regole scritte. Il sito è statico, cioè composto da pagine già pronte, e si pubblica su GitHub Pages: alla fine del primo incontro è già online.
 
-**Costi di gestione.** Hosting e statistiche gratuiti; una pagina nuova o un articolo non richiedono interventi esterni a pagamento. Restano l'abbonamento Claude Pro e, se lo desiderate, il dominio.
+**Costi di gestione.** Hosting e statistiche gratuiti; una pagina nuova o un articolo non richiedono interventi esterni a pagamento. Restano l'abbonamento a Claude e, se lo desiderate, il dominio.
 
 **Tempi di modifica.** Una modifica semplice, come un orario o un testo, si richiede all'agente, si controlla in anteprima e si pubblica.
 
@@ -111,7 +111,7 @@ Solo online, minimo 5 persone, anche di aziende diverse.
 
 #### Strumenti
 
-Claude Pro, che include Claude Cowork, con l'app desktop; GitHub Desktop; account gratuiti GitHub, Google e GoatCounter. Nelle sessioni di lavoro più lunghe può presentarsi il limite d'uso del piano, che si rinnova dopo alcune ore: il corso mostra come organizzare il lavoro per restare entro quei confini.
+Claude Team o, per il professionista che lavora da solo, Claude Pro: entrambi includono Claude Cowork, che si usa con l'app desktop. Servono inoltre GitHub Desktop e gli account gratuiti GitHub, Google e GoatCounter. Nelle sessioni di lavoro più lunghe può presentarsi il limite d'uso del piano, che si rinnova dopo alcune ore: il corso mostra come organizzare il lavoro per restare entro quei confini.
 
 #### Quota
 
@@ -186,15 +186,15 @@ Un clic in GitHub Desktop. Dopo qualche minuto la modifica è online.
 
 ### Che cosa mi resta alla fine del corso?
 
-Il sito pubblicato, sul vostro dominio se lo avete; il brandbook; le quattro skill e il file di istruzioni nel vostro account; la SEO impostata con Search Console; le statistiche GoatCounter; il piano editoriale e il primo articolo. Tutto resta sui vostri account.
+Il sito pubblicato, sul vostro dominio se lo avete; il brandbook; le quattro skill e il file di istruzioni nel vostro account; la SEO impostata con Search Console; le statistiche GoatCounter; il piano editoriale e il primo articolo. Tutto resta sui vostri account. Ricevete inoltre un attestato di partecipazione con data, ore e programma.
 
-### È sufficiente Claude Pro?
+### Quale piano di Claude mi serve?
 
-Sì, per il corso e per la gestione ordinaria del sito. Nelle giornate di lavoro più intense può presentarsi il limite d'uso del piano, che si rinnova dopo alcune ore; in aula vediamo come organizzare le richieste per sfruttarlo al meglio.
+Claude Team, che si attiva con almeno due utenti. Se lavorate da soli, potete seguire il corso con Claude Pro, che è un piano personale. Per gestire poi il sito della vostra attività serve un piano aziendale: le condizioni sono descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/). Nelle giornate di lavoro più intense può presentarsi il limite d'uso del piano, che si rinnova dopo alcune ore; in aula vediamo come organizzare le richieste per sfruttarlo al meglio.
 
 ### Quanto costa mantenere il sito dopo il corso?
 
-L'hosting e le statistiche sono gratuiti; restano l'abbonamento Claude Pro e, se lo desiderate, un dominio proprio. Le modifiche, le pagine nuove e gli articoli li gestite voi, con gli agenti impostati durante il corso.
+L'hosting e le statistiche sono gratuiti; restano l'abbonamento a Claude e, se lo desiderate, un dominio proprio. Le modifiche, le pagine nuove e gli articoli li gestite voi, con gli agenti impostati durante il corso.
 
 ### Ho già un sito: posso rifarlo durante il corso?
 

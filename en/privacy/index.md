@@ -13,7 +13,7 @@ translation: https://ggtechnologies.sm/privacy/index.md
 
 Which personal data G&G Technologies processes, for what purposes and for how long, and how to exercise your rights.
 
-Last updated: 6 October 2026
+Last updated: 25 December 2026
 
 This notice describes how G&G Technologies S.r.l. processes the personal data of visitors to the ggtechnologies.sm website, of people who contact the company, of clients and of course participants. It is provided under Article 13 of Law no. 171 of 21 December 2018 of the Republic of San Marino and, for people located in the European Union, under Article 13 of Regulation (EU) 2016/679 (GDPR).
 
@@ -25,7 +25,7 @@ G&G Technologies S.r.l., Via Marino Moretti 23, 47899 Serravalle, Republic of Sa
 
 - **Browsing.** GitHub, which hosts the website, logs the IP address of visitors and the technical data of the request for the security of the service. Legal basis: legitimate interest in the security of the website. G&G Technologies does not receive these data, which GitHub keeps according to its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Enquiries.** Name, contact details and content of the messages sent by email or telephone, processed to reply and, if requested, to prepare a quotation. Legal basis: pre-contractual steps requested by the sender and legitimate interest in replying. Retention: 12 months from the last exchange, if no business relationship follows.
-- **Clients and course participants.** Identification and billing data, contact details, payment references and correspondence, processed to perform the contract and comply with accounting and tax obligations. Legal bases: performance of the contract and legal obligation. Retention: for the duration of the relationship and, afterwards, for the period required by tax and civil law.
+- **Clients and course participants.** Identification and billing data, contact details, payment references and correspondence. For courses, attendance at the sessions is also recorded, as it is needed to issue the statement of attendance. The data are processed to perform the contract and comply with accounting and tax obligations. Legal bases: performance of the contract and legal obligation. Retention: for the duration of the relationship and, afterwards, for the period required by tax and civil law.
 
 Providing the data is optional for enquiries and necessary to conclude and perform a contract: without the data it is not possible to reply or to follow up the relationship.
 

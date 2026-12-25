@@ -39,7 +39,7 @@ Online or on site, at least 5 people.
 
 #### Tools
 
-Claude Pro or ChatGPT Plus; LM Studio or Ollama, installed before the second session. A computer with at least 16 GB of memory is recommended.
+Claude Team, which requires at least two users, or ChatGPT Plus; LM Studio or Ollama, installed before the second session. A computer with at least 16 GB of memory is recommended.
 
 #### Fee
 
@@ -78,6 +78,7 @@ The materials produced in the two sessions are exported to the participant's own
 - A comparison table and the criteria for updating it
 - A reasoned choice between cloud, local and hybrid
 - The course materials
+- The statement of attendance with the date, the hours and the programme
 
 *How it works*
 

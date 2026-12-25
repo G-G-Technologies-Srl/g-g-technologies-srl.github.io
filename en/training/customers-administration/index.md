@@ -39,7 +39,7 @@ Online or on site, at least 5 people.
 
 #### Tools
 
-Claude Pro or ChatGPT Plus. The course runs entirely in the browser.
+Claude Team, which requires at least two users, or ChatGPT Plus. The course runs entirely in the browser.
 
 #### Fee
 
@@ -78,6 +78,7 @@ The materials produced in the two sessions are exported to the participant's own
 - A collection of requests for customer management
 - A complete procedure for a recurring task
 - The course materials
+- The statement of attendance with the date, the hours and the programme
 
 *How it works*
 
@@ -117,7 +118,7 @@ No. The method applies to the documents any management system produces: exports,
 
 ### May I upload real invoices?
 
-No. Claude Pro and ChatGPT Plus are personal plans, and the course uses practice documents only. Clients' invoices call for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/).
+No. The course uses practice documents only, whatever the plan. Clients' invoices call for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/).
 
 ### How do I enrol?
 

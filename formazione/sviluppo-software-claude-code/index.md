@@ -39,7 +39,7 @@ Online oppure in sede, minimo 5 persone.
 
 #### Strumenti
 
-Claude Pro, che include Claude Code, da installare prima del primo incontro con la nostra assistenza. Serve un progetto su cui esercitarsi.
+Claude Team o, per il professionista che lavora da solo, Claude Pro: entrambi includono Claude Code, da installare prima del primo incontro con la nostra assistenza. Serve un progetto su cui esercitarsi.
 
 #### Quota
 
@@ -78,6 +78,7 @@ I materiali prodotti nei due incontri si esportano in file del partecipante, con
 - Il file di istruzioni del progetto e una modifica verificata
 - Un flusso di lavoro con revisione e l'elenco dei permessi
 - Il materiale didattico del corso
+- L'attestato di partecipazione con data, ore e programma
 
 *Come si svolge*
 
@@ -113,11 +114,11 @@ Si apre con la verifica dell'applicazione e prosegue con il secondo modulo. Al t
 
 ### Posso seguirlo con ChatGPT Plus?
 
-No. Il corso usa Claude Code, incluso nel piano Claude Pro.
+No. Il corso usa Claude Code, incluso nei piani Claude Team e Claude Pro.
 
 ### Che progetto devo portare?
 
-Un progetto su cui è possibile lavorare liberamente, anche di piccole dimensioni, in un linguaggio di uso comune.
+Un progetto su cui è possibile lavorare liberamente, anche di piccole dimensioni, in un linguaggio di uso comune. Se usate Claude Pro, che è un piano personale, portate un progetto di esercitazione: per il codice dell'azienda serve Claude Team.
 
 ### Come mi iscrivo?
 

@@ -29,9 +29,13 @@ I corsi di intelligenza artificiale del catalogo hanno obiettivi, contenuti e ri
 
 Ciascun incontro produce uno strumento utilizzabile dal giorno successivo: richieste verificate, un assistente configurato, un modello di rapporto, una procedura. Fra il primo e il secondo incontro è prevista una breve applicazione sulle attività quotidiane.
 
-Al termine, quanto prodotto viene esportato in file del partecipante, consultabili con qualsiasi programma. L'account resta suo, con tutto quanto vi è stato configurato.
+Al termine, quanto prodotto viene esportato in file del partecipante, consultabili con qualsiasi programma. L'account resta al partecipante o alla sua azienda, con tutto quanto vi è stato configurato.
 
-Gli strumenti sono Claude Pro, che consigliamo, oppure ChatGPT Plus; due corsi richiedono Claude Pro. Sono piani personali: nelle esercitazioni si usano solo dati di esempio, mai dati personali di clienti o dipendenti. Per il lavoro sui dati reali servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/). Quattro corsi su sette si svolgono interamente dal browser, e sono quindi compatibili con i computer aziendali gestiti centralmente.
+Ciascun partecipante riceve inoltre un attestato di partecipazione con data, ore e programma. L'[articolo 4 dell'AI Act](https://ggtechnologies.sm/servizi/ai-act/) chiede a chi usa sistemi di AI per lavoro di adottare misure a sostegno delle competenze del personale: l'attestato documenta la formazione svolta e aiuta a dimostrare le misure adottate.
+
+Gli strumenti sono Claude Team, che consigliamo, oppure ChatGPT Plus. Claude Team è un piano per le organizzazioni e si attiva con almeno due utenti. Due corsi su sette richiedono Claude: il professionista che lavora da solo li segue con Claude Pro. Quattro corsi si svolgono interamente dal browser, e sono quindi compatibili con i computer aziendali gestiti centralmente.
+
+Qualunque sia il piano, nelle esercitazioni si usano solo dati di esempio, mai dati personali di clienti o dipendenti. ChatGPT Plus e Claude Pro sono piani personali: per il lavoro sui dati reali e per l'uso professionale di Claude servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/).
 
 #### Durata
 
@@ -47,7 +51,7 @@ Minimo 5 persone, anche di aziende diverse. Il calendario si concorda su richies
 
 #### Strumenti
 
-Claude Pro, consigliato, oppure ChatGPT Plus, sull'account del partecipante.
+Claude Team, consigliato, oppure ChatGPT Plus. Due corsi richiedono Claude.
 
 #### Quote
 
@@ -138,11 +142,11 @@ Anticipato, all'atto dell'iscrizione.
 
 #### La quota comprende
 
-Gli incontri, il materiale didattico, i documenti di esercitazione e l'assistenza per l'attivazione degli accessi.
+Gli incontri, il materiale didattico, i documenti di esercitazione, l'assistenza per l'attivazione degli accessi e l'attestato di partecipazione.
 
 #### Da attivare a parte
 
-L'abbonamento a Claude Pro o a ChatGPT Plus, sull'account del partecipante.
+L'abbonamento a Claude o a ChatGPT, intestato al partecipante o alla sua azienda.
 
 *Come si svolge*
 
@@ -186,11 +190,11 @@ No, per sei corsi su sette. Il corso sullo sviluppo software è rivolto a chi sc
 
 ### Posso usare ChatGPT invece di Claude?
 
-Sì, per cinque corsi su sette. Le esercitazioni sono costruite su Claude, che consigliamo. Il corso sullo sviluppo software richiede Claude Pro, che include Claude Code; quello sul sito web richiede Claude Pro, che include Claude Cowork.
+Sì, per cinque corsi su sette, con ChatGPT Plus. Le esercitazioni sono costruite su Claude, che consigliamo. Il corso sullo sviluppo software usa Claude Code e quello sul sito web Claude Cowork, entrambi inclusi nei piani Claude Team e Claude Pro.
 
 ### Posso iscrivermi da solo?
 
-Sì. I corsi online si attivano al raggiungimento di 5 iscritti, anche di aziende diverse. Vi comunichiamo le date quando il gruppo è completo.
+Sì. I corsi online si attivano al raggiungimento di 5 iscritti, anche di aziende diverse. Vi comunichiamo le date quando il gruppo è completo. Se lavorate da soli, gli strumenti sono ChatGPT Plus e, nei due corsi che richiedono Claude, Claude Pro.
 
 ### Il mio computer aziendale non consente di installare programmi. Posso partecipare?
 

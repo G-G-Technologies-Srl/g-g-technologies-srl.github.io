@@ -39,7 +39,7 @@ Online oppure in sede, minimo 5 persone.
 
 #### Strumenti
 
-Claude Pro o ChatGPT Plus; LM Studio od Ollama, da installare prima del secondo incontro. Consigliato un computer con almeno 16 GB di memoria.
+Claude Team, che si attiva con almeno due utenti, o ChatGPT Plus; LM Studio od Ollama, da installare prima del secondo incontro. Consigliato un computer con almeno 16 GB di memoria.
 
 #### Quota
 
@@ -78,6 +78,7 @@ I materiali prodotti nei due incontri si esportano in file del partecipante, con
 - Una tabella di confronto e i criteri per aggiornarla
 - Una scelta motivata fra cloud, locale e ibrido
 - Il materiale didattico del corso
+- L'attestato di partecipazione con data, ore e programma
 
 *Come si svolge*
 

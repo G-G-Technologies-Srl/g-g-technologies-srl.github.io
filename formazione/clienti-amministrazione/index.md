@@ -39,7 +39,7 @@ Online oppure in sede, minimo 5 persone.
 
 #### Strumenti
 
-Claude Pro o ChatGPT Plus. Il corso si svolge interamente dal browser.
+Claude Team, che si attiva con almeno due utenti, o ChatGPT Plus. Il corso si svolge interamente dal browser.
 
 #### Quota
 
@@ -78,6 +78,7 @@ I materiali prodotti nei due incontri si esportano in file del partecipante, con
 - Una raccolta di richieste per la gestione dei clienti
 - Una procedura completa per un'attività ricorrente
 - Il materiale didattico del corso
+- L'attestato di partecipazione con data, ore e programma
 
 *Come si svolge*
 
@@ -117,7 +118,7 @@ No. Il metodo si applica ai documenti che qualunque gestionale produce: esportaz
 
 ### Posso caricare fatture reali?
 
-No. Claude Pro e ChatGPT Plus sono piani personali, e nel corso si usano solo documenti di esercitazione. Per le fatture dei clienti servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/).
+No. Nel corso si usano solo documenti di esercitazione, qualunque sia il piano. Per le fatture dei clienti servono le condizioni descritte nella pagina [Claude e ChatGPT in azienda](https://ggtechnologies.sm/servizi/claude-chatgpt-gdpr/).
 
 ### Come mi iscrivo?
 

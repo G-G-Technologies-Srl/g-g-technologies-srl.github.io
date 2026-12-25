@@ -93,7 +93,7 @@ Chooses one search for each page, looks after structured data and Search Console
 
 The course teaches how to set up, in Claude Cowork, a group of agents that builds the website, updates it and positions it according to written rules. The site is static, that is, made of ready-made pages, and is published on GitHub Pages: by the end of the first session it is already online.
 
-**Running costs.** Hosting and statistics are free; a new page or an article needs no paid outside work. What remains is the Claude Pro subscription and, if you wish, the domain.
+**Running costs.** Hosting and statistics are free; a new page or an article needs no paid outside work. What remains is the Claude subscription and, if you wish, the domain.
 
 **Making changes.** A simple change, such as opening hours or a text, is requested from the agent, checked in preview and published.
 
@@ -111,7 +111,7 @@ Online only, at least 5 people, including from different organisations.
 
 #### Tools
 
-Claude Pro, which includes Claude Cowork, with the desktop app; GitHub Desktop; free GitHub, Google and GoatCounter accounts. In longer working sessions the plan's usage limit may be reached; it resets after a few hours, and the course shows how to organise the work to stay within it.
+Claude Team or, for a professional working alone, Claude Pro: both include Claude Cowork, used with the desktop app. GitHub Desktop and free GitHub, Google and GoatCounter accounts are also needed. In longer working sessions the plan's usage limit may be reached; it resets after a few hours, and the course shows how to organise the work to stay within it.
 
 #### Fee
 
@@ -186,15 +186,15 @@ One click in GitHub Desktop. A few minutes later the change is online.
 
 ### What do I keep at the end of the course?
 
-The published website, on your own domain if you have one; the brand book; the four skills and the instruction file in your account; SEO in place with Search Console; GoatCounter statistics; the editorial plan and the first article. Everything stays on your own accounts.
+The published website, on your own domain if you have one; the brand book; the four skills and the instruction file in your account; SEO in place with Search Console; GoatCounter statistics; the editorial plan and the first article. Everything stays on your own accounts. You also receive a statement of attendance with the date, the hours and the programme.
 
-### Is Claude Pro enough?
+### Which Claude plan do I need?
 
-Yes, for the course and for the everyday running of the website. On the most intensive working days the plan's usage limit may be reached; it resets after a few hours, and in the sessions we show how to organise requests to make the most of it.
+Claude Team, which requires at least two users. If you work alone, you can attend the course with Claude Pro, which is a personal plan. Running your business website afterwards calls for a business plan: the conditions are described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/). On the most intensive working days the plan's usage limit may be reached; it resets after a few hours, and in the sessions we show how to organise requests to make the most of it.
 
 ### How much does the website cost to run after the course?
 
-Hosting and statistics are free; what remains is the Claude Pro subscription and, if you wish, a domain of your own. Changes, new pages and articles are handled by you, with the agents set up during the course.
+Hosting and statistics are free; what remains is the Claude subscription and, if you wish, a domain of your own. Changes, new pages and articles are handled by you, with the agents set up during the course.
 
 ### I already have a website: can I rebuild it during the course?
 

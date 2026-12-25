@@ -39,7 +39,7 @@ Online or on site, at least 5 people.
 
 #### Tools
 
-Claude Pro or ChatGPT Plus. The course runs entirely in the browser.
+Claude Team, which requires at least two users, or ChatGPT Plus. The course runs entirely in the browser.
 
 #### Fee
 
@@ -78,6 +78,7 @@ The materials produced in the two sessions are exported to the participant's own
 - A repeatable analysis of a production file
 - A report template and the alert rules
 - The course materials
+- The statement of attendance with the date, the hours and the programme
 
 *How it works*
 

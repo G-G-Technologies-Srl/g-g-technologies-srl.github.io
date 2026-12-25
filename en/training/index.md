@@ -29,9 +29,13 @@ The artificial intelligence courses in the catalogue have objectives, content an
 
 Each session produces a tool that can be used the next day: verified requests, a configured assistant, a report template, a procedure. Between the first and the second session there is a short application to day-to-day work.
 
-At the end, everything produced is exported to the participant's own files, which open in any program. The account remains the participant's, with everything configured in it.
+At the end, everything produced is exported to the participant's own files, which open in any program. The account remains with the participant or their company, together with everything configured in it.
 
-The tools are Claude Pro, which we recommend, or ChatGPT Plus; two courses require Claude Pro. They are personal plans: the exercises use sample data only, never the personal data of clients or employees. Work on real data calls for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/). Four courses out of seven run entirely in the browser, so they work on centrally managed company computers.
+Each participant also receives a statement of attendance with the date, the hours and the programme. [Article 4 of the AI Act](https://ggtechnologies.sm/en/services/ai-act/) asks anyone using AI systems at work to take measures supporting the skills of their staff: the statement records the training carried out and helps to demonstrate the measures taken.
+
+The tools are Claude Team, which we recommend, or ChatGPT Plus. Claude Team is a plan for organisations and requires at least two users. Two courses out of seven require Claude: a professional working alone attends them with Claude Pro. Four courses run entirely in the browser, so they work on centrally managed company computers.
+
+Whatever the plan, the exercises use sample data only, never the personal data of clients or employees. ChatGPT Plus and Claude Pro are personal plans: work on real data and the professional use of Claude call for the conditions described on the page [Claude and ChatGPT at work](https://ggtechnologies.sm/en/services/claude-chatgpt-gdpr/).
 
 #### Duration
 
@@ -47,7 +51,7 @@ At least 5 people, including from different organisations. Dates are agreed on r
 
 #### Tools
 
-Claude Pro, which we recommend, or ChatGPT Plus, on the participant's own account.
+Claude Team, which we recommend, or ChatGPT Plus. Two courses require Claude.
 
 #### Fees
 
@@ -138,11 +142,11 @@ In advance, on enrolment.
 
 #### The fee includes
 
-The sessions, course materials, practice documents and help with activating access.
+The sessions, course materials, practice documents, help with activating access and the statement of attendance.
 
 #### Not included
 
-The Claude Pro or ChatGPT Plus subscription, on the participant's own account.
+The Claude or ChatGPT subscription, in the name of the participant or their company.
 
 *How it works*
 
@@ -186,11 +190,11 @@ No, for six courses out of seven. The software development course is for people 
 
 ### Can I use ChatGPT instead of Claude?
 
-Yes, for five courses out of seven. The exercises are built on Claude, which we recommend. The software development course requires Claude Pro, which includes Claude Code; the website course requires Claude Pro, which includes Claude Cowork.
+Yes, for five courses out of seven, with ChatGPT Plus. The exercises are built on Claude, which we recommend. The software development course uses Claude Code and the website course uses Claude Cowork, both included in the Claude Team and Claude Pro plans.
 
 ### Can I enrol on my own?
 
-Yes. Online courses start once 5 people have enrolled, including from different organisations. We send the dates when the group is complete.
+Yes. Online courses start once 5 people have enrolled, including from different organisations. We send the dates when the group is complete. If you work alone, the tools are ChatGPT Plus and, for the two courses that require Claude, Claude Pro.
 
 ### My company computer does not allow installing software. Can I attend?
 
