@@ -39,6 +39,10 @@ Podz.AI; della suite Titanium, Titanium Profiles e, in arrivo, Titanium Fences.
 
 Claude è un marchio di Anthropic, ChatGPT di OpenAI. G&G Technologies non è affiliata ai due fornitori.
 
+#### Avvertenza
+
+I testi di questa pagina hanno finalità informative e non costituiscono parere legale.
+
 *Gli strumenti*
 
 ## Gli strumenti che mettono in pratica queste scelte.

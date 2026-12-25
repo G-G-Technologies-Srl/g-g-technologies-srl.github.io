@@ -41,7 +41,7 @@ The compliance assessment belongs to the data controller. We provide the tools a
 
 #### Last review
 
-Legal position checked on 19 December 2026.
+Legal position checked on 19 December 2026. The texts on this page are for information only and do not constitute legal advice.
 
 *The tools*
 

@@ -41,7 +41,7 @@ Software designed and developed in Europe, in the Republic of San Marino.
 
 #### Last review
 
-Legal position checked on 19 December 2026.
+Legal position checked on 19 December 2026. The texts on this page are for information only and do not constitute legal advice.
 
 *Levels of control*
 

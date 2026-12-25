@@ -5,7 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-12-04
-updated: 2026-12-23
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/en/insights/switching-claude-accounts/
 translation: https://ggtechnologies.sm/insights/cambiare-account-claude/index.md
 tags: [software, ia]
@@ -47,7 +47,7 @@ When the computer starts, the profiles needed every day open by themselves, for 
 
 At nine a client's request arrives. The shortcut of the ‘Firm’ profile brings its window to the front, from any application. The contract is opened there, in the account the firm has subscribed to, and the conversation stays there.
 
-Mid-morning, it is time for the notes for a conference. Another shortcut brings the ‘Personal’ profile to the front. The firm's window stays open exactly as it was, ready for the next request.
+Mid-morning, there is a family trip to organise. Another shortcut brings the ‘Personal’ profile to the front. The firm's window stays open exactly as it was, ready for the next request.
 
 In the afternoon, a long piece of work with Claude Code, the Anthropic tool that writes and edits program code, uses up a good part of the plan. The Titanium Profiles overview shows, for each profile, how much of the 5-hour and weekly limits has been used, and at what time a limit that has been reached resets. It is known in advance which account still has room, and the work is organised accordingly.
 

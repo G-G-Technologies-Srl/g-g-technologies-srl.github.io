@@ -43,7 +43,7 @@ It is the project's open question, and we settle it with the people who live the
 
 #### Base
 
-Reachy Mini, the open-source platform by Pollen Robotics (Hugging Face group).
+Reachy Mini, the platform with open-source software by Pollen Robotics (Hugging Face group).
 
 ![An elderly woman sitting in a living room looks at a small white robot with two antennas, resting on the table in front of her.](https://ggtechnologies.sm/assets/robot-assistenza-domiciliare-1800.jpg)
 
@@ -51,15 +51,15 @@ Reachy Mini, the open-source platform by Pollen Robotics (Hugging Face group).
 
 *How it is built*
 
-## The prototype combines an open-source robot, voice commands and an on-board AI model.
+## The prototype combines a robot with open-source software, voice commands and an on-board AI model.
 
 *Where the robot's data goes.* Camera, microphone, temperature and humidity feed the robot. The model runs on board and answers by voice. Audio and video never leave the house.
 
-### Open-source base
+### A base with open-source software
 
-We start from [Reachy Mini](https://pollen-robotics.com/reachy-mini/), the open-source robotic platform by Pollen Robotics, rather than building the mechanics from scratch: the work goes into the capabilities.
+We start from [Reachy Mini](https://pollen-robotics.com/reachy-mini/), the robotic platform with open-source software by Pollen Robotics, rather than building the mechanics from scratch: the work goes into the capabilities.
 
-- Open-source robotic platform
+- Robotic platform with open-source software
 - Hardware changes documented
 - Hardware and suppliers stay replaceable
 

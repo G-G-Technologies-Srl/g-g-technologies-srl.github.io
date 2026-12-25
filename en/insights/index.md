@@ -35,7 +35,7 @@ Software · 27 November 2026
 
 How to use several Claude Desktop accounts on one computer, with examples for lawyers, developers and managers, and the Claude Code cost estimate.
 
-9 minute read
+8 minute read
 
 Software · AI
 

@@ -35,7 +35,7 @@ Software · 27 novembre 2026
 
 Come usare più account di Claude Desktop sullo stesso computer, con esempi per avvocati, sviluppatori e manager, e la stima del costo di Claude Code.
 
-9 minuti di lettura
+8 minuti di lettura
 
 Software · IA
 

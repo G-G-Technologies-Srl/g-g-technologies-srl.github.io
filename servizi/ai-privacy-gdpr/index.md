@@ -41,7 +41,7 @@ La valutazione di conformità spetta al titolare del trattamento. Noi forniamo g
 
 #### Aggiornamento
 
-Stato delle norme verificato il 19 dicembre 2026.
+Stato delle norme verificato il 19 dicembre 2026. I testi di questa pagina hanno finalità informative e non costituiscono parere legale.
 
 *Gli strumenti*
 

@@ -5,6 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-11-27
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/en/insights/multiple-claude-accounts/
 translation: https://ggtechnologies.sm/insights/piu-account-claude/index.md
 tags: [software, ia]
@@ -18,7 +19,7 @@ Why keep Claude accounts separate, with examples for lawyers, developers, assist
 
 ## Why more than one Claude account can be needed
 
-Many professionals use Claude with more than one account. One is the account the company or the practice pays for the team, under the terms the organisation has agreed to. Another is a personal subscription, used for training, for personal projects or for a second engagement. People who work for several clients sometimes have one account for each.
+Many professionals use Claude with more than one account. One is the account the company or the practice pays for the team, under the terms the organisation has agreed to. Another is a personal subscription, used for activities unrelated to work. People who work for several clients sometimes have one account for each.
 
 Keeping the accounts separate meets three needs. The first is confidentiality: a client's documents stay in the account of the organisation that is responsible for them. The second is order: each account keeps its own history, its own projects and its own connections to other services. The third is cost: the usage is borne by whoever has to pay for it.
 
@@ -38,7 +39,7 @@ The people described below have different needs. For each of them, the example s
 
 ## A law firm keeps client documents in the firm's account
 
-A lawyer in a partnership uses the firm's team account for case files: contracts to review, pleadings to summarise, correspondence to prepare. To write an article for a journal or prepare a lecture, the same lawyer uses a personal subscription instead.
+A lawyer in a partnership uses the firm's team account for case files: contracts to review, pleadings to summarise, correspondence to prepare. For private matters, the same lawyer uses a personal subscription instead.
 
 With Titanium Profiles the two accounts become two profiles, for example ‘Firm’ in blue and ‘Personal’ in green. Name and colour tell the profiles apart in the overview and in the menu, so the account is chosen before the document is opened. A client contract is thus opened in the firm's account, and remains subject to the terms the firm has agreed with Anthropic. The conversations about case files stay in the firm's history, and personal material stays in the personal one.
 

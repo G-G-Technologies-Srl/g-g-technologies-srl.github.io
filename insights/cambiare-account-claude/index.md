@@ -5,7 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-12-04
-updated: 2026-12-23
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/insights/cambiare-account-claude/
 translation: https://ggtechnologies.sm/en/insights/switching-claude-accounts/index.md
 tags: [software, ia]
@@ -47,7 +47,7 @@ All'accensione del computer si avviano da soli i profili che servono ogni giorno
 
 Alle nove arriva la richiesta di un cliente. La scorciatoia del profilo «Studio» porta la sua finestra in primo piano, da qualunque applicazione. Il contratto si apre lì, nell'account che lo studio ha sottoscritto, e lì resta la conversazione.
 
-A metà mattina tocca agli appunti per una conferenza. Un'altra scorciatoia porta in primo piano il profilo «Personale». La finestra dello studio resta aperta esattamente com'era, pronta per la richiesta successiva.
+A metà mattina c'è un viaggio di famiglia da organizzare. Un'altra scorciatoia porta in primo piano il profilo «Personale». La finestra dello studio resta aperta esattamente com'era, pronta per la richiesta successiva.
 
 Nel pomeriggio un lavoro lungo con Claude Code, lo strumento di Anthropic che scrive e modifica il codice dei programmi, consuma buona parte del piano. La panoramica di Titanium Profiles mostra, per ogni profilo, quanto è stato usato dei limiti di 5 ore e settimanale, e a che ora si azzera un limite raggiunto. Si sa in anticipo quale account ha ancora margine, e il lavoro si organizza di conseguenza.
 

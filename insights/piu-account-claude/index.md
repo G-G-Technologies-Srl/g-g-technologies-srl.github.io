@@ -5,6 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-11-27
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/insights/piu-account-claude/
 translation: https://ggtechnologies.sm/en/insights/multiple-claude-accounts/index.md
 tags: [software, ia]
@@ -18,7 +19,7 @@ Perché tenere separati gli account di Claude, con esempi per avvocati, sviluppa
 
 ## Perché può servire più di un account di Claude
 
-Molti professionisti usano Claude con più di un account. Uno è l'account che l'azienda o lo studio paga per il team, con le condizioni che l'organizzazione ha sottoscritto. Un altro è l'abbonamento personale, usato per la formazione, per i progetti propri o per un secondo incarico. Chi lavora per più clienti ha a volte un account per ciascuno.
+Molti professionisti usano Claude con più di un account. Uno è l'account che l'azienda o lo studio paga per il team, con le condizioni che l'organizzazione ha sottoscritto. Un altro è l'abbonamento personale, usato per attività estranee al lavoro. Chi lavora per più clienti ha a volte un account per ciascuno.
 
 Tenere separati gli account risponde a tre esigenze. La prima è la riservatezza: i documenti di un cliente restano nell'account dell'organizzazione che ne risponde. La seconda è l'ordine: ogni account conserva la propria cronologia, i propri progetti e i propri collegamenti ad altri servizi. La terza riguarda i costi: l'uso resta a carico di chi lo deve sostenere.
 
@@ -38,7 +39,7 @@ Le persone descritte qui sotto hanno esigenze diverse. Per ognuna, l'esempio ind
 
 ## Lo studio legale tiene i documenti dei clienti nell'account dello studio
 
-Un avvocato di uno studio associato usa l'account del team dello studio per i fascicoli: contratti da rivedere, atti da riassumere, corrispondenza da preparare. Per scrivere un articolo per una rivista o preparare una lezione usa invece il proprio abbonamento personale.
+Un avvocato di uno studio associato usa l'account del team dello studio per i fascicoli: contratti da rivedere, atti da riassumere, corrispondenza da preparare. Per le attività private usa invece il proprio abbonamento personale.
 
 Con Titanium Profiles i due account diventano due profili, per esempio «Studio» in blu e «Personale» in verde. Nome e colore distinguono i profili nella panoramica e nel menu, quindi l'account si sceglie prima di aprire il documento. Il contratto di un cliente si apre così nell'account dello studio, e resta soggetto alle condizioni che lo studio ha sottoscritto con Anthropic. Le conversazioni sui fascicoli restano nella cronologia dello studio, e il materiale personale resta in quella personale.
 

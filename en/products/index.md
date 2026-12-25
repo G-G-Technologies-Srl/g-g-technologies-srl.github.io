@@ -44,7 +44,7 @@ Free · macOS
 
 ### Titanium Profiles
 
-Titanium Profiles keeps several Claude Desktop accounts open on the same computer, each with its own login and its own data. It shows how much of the plan's limits has already been used and estimates the cost of Claude Code at API list prices. It is an unofficial tool, not affiliated with Anthropic.
+Titanium Profiles keeps several Claude Desktop accounts open on the same computer, each with its own login and its own data. It shows how much of the plan's limits has already been used and estimates the cost of Claude Code at API list prices. The statistics are for managing your own accounts, not for assessing workers. It is an unofficial tool, not affiliated with Anthropic.
 
 Free · macOS · Windows
 

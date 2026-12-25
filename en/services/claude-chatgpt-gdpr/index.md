@@ -39,6 +39,10 @@ Podz.AI; from the Titanium suite, Titanium Profiles and, coming soon, Titanium F
 
 Claude is a trademark of Anthropic, ChatGPT of OpenAI. G&G Technologies is not affiliated with either provider.
 
+#### Please note
+
+The texts on this page are for information only and do not constitute legal advice.
+
 *The tools*
 
 ## The tools that put these choices into practice.
