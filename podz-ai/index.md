@@ -112,6 +112,10 @@ Preventivi, contratti e corrispondenza: l'AI lavora dove i dati stanno già, e l
 
 G&G Technologies S.r.l., che progetta e realizza tecnologia dalla Repubblica di San Marino. Podz.AI è costruito sul nostro framework DigiSense® ed è progettato e sviluppato in Europa.
 
+### A che cosa serve Podz.AI, e per quali usi non è destinato?
+
+Podz.AI serve a lavorare su documenti, corrispondenza e ricerche, e la decisione resta a una persona. Non è destinato alla selezione e alla valutazione del personale, alla valutazione del merito creditizio delle persone, alla diagnosi e alla terapia, né alla decisione di controversie.
+
 ### Podz.AI rende conforme al GDPR?
 
 No, e nessun software può farlo da solo: la valutazione di conformità spetta al titolare del trattamento. Podz.AI la rende più semplice, perché riduce i dati che escono dal computer e mostra in ogni conversazione che cosa è stato protetto.
@@ -128,9 +132,17 @@ Sì, con la vostra chiave API di Anthropic o di OpenAI. G&G non rivende il servi
 
 La licenza costa 199 € l'anno per postazione, IVA esclusa, e comprende le nuove versioni. L'avvio in studio è facoltativo e costa 1.600 €: comprende una giornata nella vostra sede, due ore di formazione e sessanta giorni di assistenza. Il listino completo è nella pagina [prezzi e condizioni](https://ggtechnologies.sm/digisense-releases/pricing.html).
 
+### Per quanto tempo ricevo gli aggiornamenti di sicurezza?
+
+Gli aggiornamenti di sicurezza arrivano per tutta la durata della licenza, insieme alle nuove versioni.
+
 ### Dove trovo download e documentazione?
 
 Sul sito di prodotto: build per Windows, macOS e Linux, pagina privacy e storico delle release. Da lì si scarica anche la prova gratuita di 30 giorni.
+
+### Come segnalo un difetto o un problema di sicurezza?
+
+Scrivete a [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm) indicando la versione di Podz.AI, il sistema operativo e i passaggi che producono l'errore. Rispondiamo entro sette giorni lavorativi. Nella segnalazione non inserite dati personali né documenti dei clienti. Per un problema di sicurezza usate lo stesso indirizzo e scrivete «Sicurezza» nell'oggetto.
 
 ### Che rapporto c'è fra Podz.AI e DigiSense®?
 

@@ -112,6 +112,10 @@ Quotations, contracts and correspondence: the AI works where the data already li
 
 G&G Technologies S.r.l., which designs and builds technology from the Republic of San Marino. Podz.AI is built on our DigiSense® framework and is designed and developed in Europe.
 
+### What is Podz.AI for, and which uses is it not intended for?
+
+Podz.AI is for working on documents, correspondence and research, and the decision stays with a person. It is not intended for selecting or assessing staff, for assessing people's creditworthiness, for diagnosis and treatment, or for deciding disputes.
+
 ### Does Podz.AI make me GDPR compliant?
 
 No, and no software can do that on its own: the compliance assessment belongs to the data controller. Podz.AI makes it easier, because it reduces the data that leaves the computer and shows in every conversation what was protected.
@@ -128,9 +132,17 @@ Yes, with your own Anthropic or OpenAI API key. G&G does not resell the service:
 
 The licence costs €199 a year per seat, VAT excluded, and includes new versions. The on-site setup is optional and costs €1,600: it includes one day at your office, two hours of training and sixty days of assistance. The full price list is on the page [prices and terms](https://ggtechnologies.sm/digisense-releases/pricing.html).
 
+### How long do I receive security updates?
+
+Security updates arrive for the whole term of the licence, together with new versions.
+
 ### Where do I find downloads and documentation?
 
 On the product site: builds for Windows, macOS and Linux, the privacy page and the release history. The 30-day free trial is downloaded from there too.
+
+### How do I report a defect or a security problem?
+
+Write to [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm) stating the Podz.AI version, the operating system and the steps that produce the error. We reply within seven working days. Do not include personal data or client documents in the report. For a security problem, use the same address and write “Security” in the subject line.
 
 ### How are Podz.AI and DigiSense® related?
 
