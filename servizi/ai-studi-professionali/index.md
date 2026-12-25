@@ -21,19 +21,19 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Che cosa chiede la legge a chi esercita una professione.
 
-Dal 10 ottobre 2025 l'articolo 13 della legge 132/2025 regola l'uso dell'intelligenza artificiale nelle professioni intellettuali. L'AI può svolgere attività strumentali e di supporto, il lavoro intellettuale del professionista deve restare prevalente, e il cliente va informato sui sistemi usati con un linguaggio chiaro, semplice ed esaustivo.
+Dal 10 ottobre 2025 l'articolo 13 della legge 132/2025 regola l'uso dell'intelligenza artificiale nelle professioni intellettuali. L'AI può svolgere attività strumentali e di supporto, il lavoro intellettuale del professionista deve restare prevalente, e il cliente va informato sui sistemi usati con un linguaggio chiaro, semplice ed esaustivo. L'articolo 47 del decreto legislativo 179/2026 prevede inoltre percorsi sull'AI nei corsi di formazione degli ordini professionali, con regole da adottare entro sei mesi dal 23 ottobre 2026.
 
-A questa regola si aggiungono il segreto professionale, il GDPR e le indicazioni di ciascun ordine. La domanda pratica è la stessa per tutti: dove finiscono i dati del cliente quando si usa un assistente AI, e come si dimostra di averli protetti.
+A queste regole si aggiungono il segreto professionale, il GDPR e le indicazioni di ciascun ordine. La domanda pratica è la stessa per tutti: dove finiscono i dati del cliente quando si usa un assistente AI, e come si dimostra di averli protetti.
 
 Progettiamo strumenti e procedure che danno una risposta a questa domanda: modelli eseguiti sul computer dello studio, dati personali sostituiti con segnaposto prima di un invio al cloud, account di lavoro separati da quelli personali e regole d'uso scritte. La valutazione di conformità resta al professionista, come titolare del trattamento.
 
 #### Norme
 
-Legge 132/2025 (articoli 7 e 13), GDPR e AI Act. La pagina riguarda i professionisti che esercitano in Italia.
+Legge 132/2025 (articoli 7 e 13), decreto legislativo 179/2026 (articolo 47), GDPR e AI Act. La pagina riguarda i professionisti che esercitano in Italia.
 
 #### Fonti
 
-[Legge 132/2025 in Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), [codice deontologico dei commercialisti](https://commercialisti.it/wp-content/uploads/2025/12/Codice-Deontologico_modifiche-2025_def.pdf), [guida CCBE per gli avvocati](https://www.consiglionazionaleforense.it/documents/20182/3593400/Guida+del+CCBE+sull%E2%80%99uso+dell%E2%80%99intelligenza+artificiale+generativa+da+parte+degli+avvocati.pdf/0fdee427-fb50-7e41-fbd6-5bae7acec75c?t=1763380452292), [schema di informativa del CNF](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), [indicazioni per i consulenti del lavoro](https://www.consulentidellavoro.it/home/storico-articoli/18989-trasparenza-e-responsabilita-nell-utilizzo-dell-ai-le-indicazioni-del-cno), [comunicazione FNOMCeO ai medici](https://portale.fnomceo.it/wp-content/uploads/2025/09/COM-92-2025.pdf).
+[Legge 132/2025 in Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), [decreto legislativo 179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED), [codice deontologico dei commercialisti](https://commercialisti.it/wp-content/uploads/2025/12/Codice-Deontologico_modifiche-2025_def.pdf) e [codice delle sanzioni disciplinari](https://commercialisti.it/wp-content/uploads/2025/12/Regolamento-sanzioni_modifiche-2025_def.pdf), [guida CCBE per gli avvocati](https://www.consiglionazionaleforense.it/documents/20182/3593400/Guida+del+CCBE+sull%E2%80%99uso+dell%E2%80%99intelligenza+artificiale+generativa+da+parte+degli+avvocati.pdf/0fdee427-fb50-7e41-fbd6-5bae7acec75c?t=1763380452292), [schema di informativa del CNF](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), [indicazioni per i consulenti del lavoro](https://www.consulentidellavoro.it/home/storico-articoli/18989-trasparenza-e-responsabilita-nell-utilizzo-dell-ai-le-indicazioni-del-cno), [comunicazione FNOMCeO ai medici](https://portale.fnomceo.it/wp-content/uploads/2025/09/COM-92-2025.pdf).
 
 #### Prodotti
 
@@ -41,7 +41,7 @@ Podz.AI per lavorare sui documenti; della suite Titanium, Titanium Profiles per 
 
 #### Aggiornamento
 
-Regole e indicazioni verificate il 23 dicembre 2026.
+Regole e indicazioni verificate il 25 dicembre 2026. I testi di questa pagina hanno finalità informative e non costituiscono parere legale.
 
 *Le indicazioni per professione*
 
@@ -57,7 +57,7 @@ La guida degli ordini forensi europei (CCBE), tradotta dal Consiglio Nazionale F
 
 ### Commercialisti
 
-Il codice deontologico regola l'AI dal 21 novembre 2025, all'articolo 21, commi 8, 9 e 10. Il professionista mantiene il controllo del risultato e ne risponde pienamente.
+Il codice deontologico regola l'AI dal 21 novembre 2025, all'articolo 21, commi 8, 9 e 10. Il professionista mantiene il controllo del risultato e ne risponde pienamente. La sospensione arriva fino a sei mesi per chi sostituisce con l'AI il proprio lavoro intellettuale o non verifica fonti e dati, e fino a tre mesi per chi non informa il cliente.
 
 - Controllo delle fonti e dell'attendibilità dei dati
 - Strumenti con misure adeguate di sicurezza e riservatezza
@@ -129,7 +129,7 @@ No. Podz.AI non è un dispositivo medico. In uno studio medico serve a lavorare 
 
 ### Devo formare i collaboratori dello studio?
 
-Sì. L'articolo 4 dell'AI Act chiede a chi usa sistemi di AI per lavoro di adottare misure che sviluppino le competenze del personale, anche in uno studio di poche persone. I [corsi di formazione](https://ggtechnologies.sm/formazione/) comprendono un programma sull'uso professionale dell'AI.
+L'articolo 4 dell'AI Act chiede a chi usa sistemi di AI per lavoro di adottare misure a sostegno delle competenze del personale, anche in uno studio di poche persone. Non fissa un livello da raggiungere: le misure tengono conto delle conoscenze di ciascuno e del contesto d'uso. Un corso documentato è una di queste misure. I [corsi di formazione](https://ggtechnologies.sm/formazione/) comprendono un programma sull'uso professionale dell'AI.
 
 *Insights*
 

@@ -105,7 +105,7 @@ In base alla classificazione si sceglie fra un modello locale, un fornitore euro
 
 ### Installare e documentare
 
-Si installano gli strumenti, si formano le persone che li useranno, come chiede l'articolo 4 dell'AI Act, e si prepara la documentazione per il titolare del trattamento.
+Si installano gli strumenti, si formano le persone che li useranno e si prepara la documentazione per il titolare del trattamento. La formazione è una delle misure con cui si applica l'articolo 4 dell'AI Act.
 
 *FAQ*
 
@@ -129,7 +129,7 @@ Se esercitate una professione intellettuale, sì. L'articolo 13 della legge 132/
 
 ### Che cosa devo poter dimostrare in caso di controllo?
 
-Quali strumenti si usano, su quali dati, con quale base giuridica e con quali misure di sicurezza. Per questo gli strumenti che proponiamo lasciano traccia delle decisioni: Podz.AI mostra in ogni conversazione che cosa è stato protetto, e Titanium Fences registrerà ogni connessione consentita o bloccata.
+Quali strumenti si usano, su quali dati, con quale base giuridica e con quali misure di sicurezza. Per questo gli strumenti che proponiamo lasciano traccia delle decisioni: Podz.AI mostra in ogni conversazione che cosa è stato protetto, e Titanium Fences, in arrivo, registra ogni connessione consentita o bloccata.
 
 *Insights*
 

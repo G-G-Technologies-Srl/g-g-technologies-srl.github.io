@@ -1,6 +1,6 @@
 ---
 title: "Adeguamento all'AI Act e Digital Omnibus — G&G Technologies"
-description: "L'adeguamento all'AI Act dopo il Digital Omnibus: scadenze in vigore, formazione del personale, trasparenza e strumenti per documentare l'uso dell'AI."
+description: "L'adeguamento all'AI Act dopo il Digital Omnibus: scadenze in vigore, decreti italiani del 2026, formazione, trasparenza e documentazione dell'uso dell'AI."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/servizi/ai-act/
@@ -29,6 +29,10 @@ Gli obblighi per i sistemi ad alto rischio dell'Allegato III, per esempio quelli
 
 In Italia l'AI Act si affianca alla legge 132/2025, in vigore dal 10 ottobre 2025, e al decreto legislativo 179/2026, in vigore dal 23 ottobre 2026, che disciplina le sanzioni e individua le autorità: l'Agenzia per la cybersicurezza nazionale (ACN) vigila sul mercato ed è il punto di contatto con l'Unione europea, l'Agenzia per l'Italia digitale (AgID) è l'autorità di notifica. La legge 132/2025 detta regole per il lavoro, la sanità, le professioni intellettuali e la pubblica amministrazione, senza aggiungere obblighi per i sistemi di AI rispetto all'AI Act.
 
+Nel 2026 sono entrati in vigore altri tre decreti legislativi. Il 160/2026, dal 30 settembre, introduce un reato per i soli sistemi ad alto rischio: è punita l'omissione delle misure di sicurezza, anche per colpa grave, quando ne deriva un pericolo per la vita o l'incolumità delle persone. Per l'utilizzatore professionale è punita l'omissione intenzionale della sorveglianza umana. Nelle cause per i danni causati da qualsiasi sistema di AI, inoltre, il giudice può ordinare di esibire registri e documentazione, anche a un terzo.
+
+Il 208/2026, dal 2 dicembre, inserisce nella valutazione dei rischi sul lavoro quelli che derivano dai sistemi automatizzati di monitoraggio e di decisione. Il 211/2026, dal 6 dicembre, considera anche il software un prodotto ai fini della responsabilità per difetti, prevista a tutela delle persone fisiche. Le nuove regole valgono per i prodotti immessi sul mercato dal 9 dicembre 2026.
+
 #### AI Act
 
 Regolamento UE 2024/1689, modificato dal Regolamento UE 2026/1744 (Digital Omnibus sull'AI), in vigore dal 27 luglio 2026.
@@ -39,11 +43,15 @@ Sistemi dell'Allegato III dal 2 dicembre 2027; sistemi incorporati in prodotti r
 
 #### In Italia
 
-Legge 132/2025 e decreto legislativo 179/2026; ACN per la vigilanza del mercato, AgID come autorità di notifica.
+Legge 132/2025 e decreti legislativi 160, 179, 208 e 211 del 2026; ACN per la vigilanza del mercato, AgID come autorità di notifica.
+
+#### Fonti
+
+[Regolamento UE 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/ita), [legge 132/2025](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), decreti legislativi [160/2026](https://www.normattiva.it/eli/id/2026/09/15/26G00179/CONSOLIDATED), [179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED), [208/2026](https://www.normattiva.it/eli/id/2026/11/14/26G00224/CONSOLIDATED) e [211/2026](https://www.normattiva.it/eli/id/2026/11/21/26G00231/CONSOLIDATED).
 
 #### Aggiornamento
 
-Calendario verificato il 19 dicembre 2026.
+Calendario e norme italiane verificati il 25 dicembre 2026. I testi di questa pagina hanno finalità informative e non costituiscono parere legale.
 
 *Gli obblighi in vigore*
 
@@ -51,7 +59,7 @@ Calendario verificato il 19 dicembre 2026.
 
 ### Alfabetizzazione del personale
 
-L'articolo 4, riscritto dal Digital Omnibus, chiede a chi usa sistemi di AI di adottare misure a sostegno delle competenze del personale. Non fissa un livello minimo, ma le misure devono poter essere dimostrate.
+L'articolo 4, riscritto dal Digital Omnibus, chiede a chi usa sistemi di AI di adottare misure a sostegno delle competenze del personale. Non fissa un livello da raggiungere. Un registro delle attività svolte aiuta a dimostrare le misure adottate.
 
 - Formazione adatta al ruolo e al contesto d'uso
 - Documentazione delle attività svolte
@@ -101,7 +109,7 @@ Per ciascun sistema si stabiliscono il ruolo dell'organizzazione, fornitore o de
 
 ### Formare il personale
 
-Le persone che usano i sistemi seguono corsi adatti al loro ruolo, come chiede l'articolo 4, e le attività svolte vengono documentate.
+Le persone che usano i sistemi seguono corsi adatti al loro ruolo. La formazione è una delle misure con cui si applica l'articolo 4, e le attività svolte vengono documentate.
 
 04
 
@@ -123,11 +131,11 @@ Sì, in misura limitata. Come utilizzatore siete tenuti all'obbligo di alfabetiz
 
 ### Quali sanzioni prevede l'AI Act?
 
-Fino a 35 milioni di euro o al 7% del fatturato mondiale annuo per le pratiche vietate, fino a 15 milioni o al 3% per gli altri obblighi, fino a 7,5 milioni o all'1% per le informazioni inesatte fornite alle autorità. Per le PMI si applica il minore fra i due importi. In Italia le sanzioni sono disciplinate dal decreto legislativo 179/2026.
+Fino a 35 milioni di euro o al 7% del fatturato mondiale annuo per le pratiche vietate, fino a 15 milioni o al 3% per gli obblighi sull'alto rischio e sulla trasparenza, fino a 7,5 milioni o all'1% per le informazioni inesatte fornite alle autorità. Per le PMI si applica il minore fra i due importi. In Italia le sanzioni sono disciplinate dal decreto legislativo 179/2026. A queste si aggiunge la responsabilità per danni: se il danno deriva dalla violazione di un obbligo dell'AI Act, il nesso di causalità è presunto, salvo prova contraria (decreto legislativo 160/2026, articolo 18).
 
 ### La legge italiana aggiunge obblighi all'AI Act?
 
-Per i sistemi di AI no: l'articolo 3 della legge 132/2025 lo esclude. Detta però regole di settore: il datore di lavoro informa i lavoratori dell'uso dell'AI, il professionista informa il cliente, e in sanità e nella pubblica amministrazione la decisione resta a una persona.
+La legge 132/2025 non ne aggiunge per i sistemi di AI: lo esclude l'articolo 3. Detta però regole di settore. Il professionista informa il cliente, e in sanità e nella pubblica amministrazione la decisione resta a una persona. Il datore di lavoro informa i lavoratori nei casi previsti dall'articolo 1-bis del decreto legislativo 152/1997, cioè quando usa sistemi decisionali o di monitoraggio integralmente automatizzati. Il decreto legislativo 179/2026 riserva a una persona anche le decisioni finali sul rapporto di lavoro. La ricerca e la selezione dei candidati non rientrano fra queste decisioni, ma per l'AI Act sono un uso ad alto rischio.
 
 *Insights*
 

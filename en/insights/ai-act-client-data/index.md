@@ -5,7 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: en
 published: 2026-08-07
-updated: 2026-12-23
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/en/insights/ai-act-client-data/
 translation: https://ggtechnologies.sm/insights/ai-act-dati-clienti/index.md
 tags: [ia]
@@ -16,6 +16,14 @@ tags: [ia]
 The AI Act deadlines, the penalties in force and the rules that apply together to anyone handling client data, with seven measures to adopt.
 
 *For law firms, accountants and companies handling confidential data.*
+
+> **Update of 25 December 2026.** Since this article was published, three Italian legislative decrees that also concern artificial intelligence have entered into force. The text below this box remains as already published. The links lead to the official texts, in Italian.
+>
+> **From 30 September 2026, [Legislative Decree 160/2026](https://www.normattiva.it/eli/id/2026/09/15/26G00179/CONSOLIDATED).** In claims for damage caused by an AI system, the judge may order records and documentation to be produced, including by a third party. Where the damage results from a breach of the AI Act, the causal link is presumed unless proven otherwise. The new offence of failing to adopt security measures concerns high-risk systems only.
+>
+> **From 23 October 2026, [Legislative Decree 179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED).** The decree sets out the Italian penalties. The National Cybersecurity Agency (ACN) supervises the market, and the Agency for Digital Italy (AgID) is the notifying authority. Final decisions on the employment relationship rest with a person.
+>
+> **From 6 December 2026, [Legislative Decree 211/2026](https://www.normattiva.it/eli/id/2026/11/21/26G00231/CONSOLIDATED).** Software too is a product for the purposes of liability for defects, which protects natural persons. The new rules apply to products placed on the market from 9 December 2026.
 
 New AI Act obligations have applied since 2 August 2026, while the deadlines for high-risk systems have been postponed to 2027 and 2028. The postponement has led to opposite interpretations: for some, anyone using ChatGPT risks a €35 million fine; for others, every obligation can wait until 2027. Both are inaccurate.
 

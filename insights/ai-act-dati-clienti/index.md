@@ -5,7 +5,7 @@ author: "Gian Angelo Geminiani"
 publisher: "G&G Technologies"
 lang: it
 published: 2026-08-07
-updated: 2026-12-23
+updated: 2026-12-25
 canonical: https://ggtechnologies.sm/insights/ai-act-dati-clienti/
 translation: https://ggtechnologies.sm/en/insights/ai-act-client-data/index.md
 tags: [ia]
@@ -16,6 +16,14 @@ tags: [ia]
 Le scadenze dell'AI Act, le sanzioni in vigore e le norme che si applicano insieme a chi tratta dati di clienti, con sette misure da adottare.
 
 *Per studi legali, commercialisti e aziende che trattano dati riservati.*
+
+> **Aggiornamento del 25 dicembre 2026.** Dopo la pubblicazione di questo articolo sono entrati in vigore tre decreti legislativi che riguardano anche l'intelligenza artificiale. Il testo che segue il riquadro resta quello già pubblicato.
+>
+> **Dal 30 settembre 2026, [decreto legislativo 160/2026](https://www.normattiva.it/eli/id/2026/09/15/26G00179/CONSOLIDATED).** Nelle cause per i danni causati da un sistema di AI, il giudice può ordinare di esibire registri e documentazione, anche a un terzo. Se il danno deriva dalla violazione dell'AI Act, il nesso di causalità è presunto, salvo prova contraria. Il nuovo reato di omissione delle misure di sicurezza riguarda solo i sistemi ad alto rischio.
+>
+> **Dal 23 ottobre 2026, [decreto legislativo 179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED).** Il decreto disciplina le sanzioni italiane. L'Agenzia per la cybersicurezza nazionale (ACN) vigila sul mercato, l'Agenzia per l'Italia digitale (AgID) è l'autorità di notifica. Le decisioni finali sul rapporto di lavoro spettano a una persona.
+>
+> **Dal 6 dicembre 2026, [decreto legislativo 211/2026](https://www.normattiva.it/eli/id/2026/11/21/26G00231/CONSOLIDATED).** Anche il software è un prodotto ai fini della responsabilità per difetti, prevista a tutela delle persone fisiche. Le nuove regole valgono per i prodotti immessi sul mercato dal 9 dicembre 2026.
 
 Dal 2 agosto 2026 si applicano nuovi obblighi dell'AI Act, mentre le scadenze per i sistemi ad alto rischio sono state rinviate al 2027 e al 2028. Il rinvio ha generato interpretazioni opposte: per alcuni chiunque usi ChatGPT rischia sanzioni da 35 milioni di euro, per altri ogni adempimento può attendere il 2027. Entrambe sono inesatte.
 

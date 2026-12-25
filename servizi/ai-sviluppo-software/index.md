@@ -35,7 +35,7 @@ Per questo il lavoro comincia dal processo e non dallo strumento: dove sta il co
 
 #### Le app
 
-Le applicazioni del catalogo sono pubblicate con il codice e i loro test: [si leggono e si provano](https://ggtechnologies.sm/app/). La licenza è Apache-2.0, e PolyForm Shield per le app gestionali.
+Le applicazioni del catalogo sono pubblicate con il codice e i loro test: [si leggono e si provano](https://ggtechnologies.sm/app/). La licenza è PolyForm Shield 1.0.0 per Survey Scope, Invoice Scope e Plan Scope, e Apache-2.0 per CSV Scope.
 
 #### Il corso
 

@@ -137,7 +137,7 @@ AI Act · 7 agosto 2026
 
 Che cosa rischia uno studio che usa l'AI sui dati dei clienti, fra AI Act, GDPR e legge 132/2025, e quali misure può adottare subito.
 
-13 minuti di lettura · IA
+14 minuti di lettura · IA
 
 *Come sono scritti*
 

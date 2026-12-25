@@ -21,19 +21,19 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## What Italian law asks of regulated professions.
 
-Since 10 October 2025, Article 13 of Italian Law 132/2025 has governed the use of artificial intelligence in the intellectual professions. AI may carry out instrumental and supporting tasks, the professional's own intellectual work must remain predominant, and the client must be told which systems are used, in clear, simple and complete language.
+Since 10 October 2025, Article 13 of Italian Law 132/2025 has governed the use of artificial intelligence in the intellectual professions. AI may carry out instrumental and supporting tasks, the professional's own intellectual work must remain predominant, and the client must be told which systems are used, in clear, simple and complete language. Article 47 of Legislative Decree 179/2026 also provides for modules on AI in the training courses of the professional bodies, with the rules to be adopted within six months of 23 October 2026.
 
-Client confidentiality, the GDPR and the guidance of each professional body add to this rule. The practical question is the same for everyone: where client data goes when an AI assistant is used, and how to show that it was protected.
+Client confidentiality, the GDPR and the guidance of each professional body add to these rules. The practical question is the same for everyone: where client data goes when an AI assistant is used, and how to show that it was protected.
 
 We design tools and procedures that answer this question: models that run on the firm's own computer, personal data replaced with placeholders before anything is sent to the cloud, work accounts kept separate from personal ones, and written rules of use. The compliance assessment remains with the professional, as data controller.
 
 #### Legal framework
 
-Italian Law 132/2025 (Articles 7 and 13), the GDPR and the AI Act. The page concerns professionals practising in Italy.
+Italian Law 132/2025 (Articles 7 and 13), Legislative Decree 179/2026 (Article 47), the GDPR and the AI Act. The page concerns professionals practising in Italy.
 
 #### Sources
 
-In Italian: [Law 132/2025 in the Official Gazette](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), [the accountants' code of conduct](https://commercialisti.it/wp-content/uploads/2025/12/Codice-Deontologico_modifiche-2025_def.pdf), [the CCBE guide for lawyers](https://www.consiglionazionaleforense.it/documents/20182/3593400/Guida+del+CCBE+sull%E2%80%99uso+dell%E2%80%99intelligenza+artificiale+generativa+da+parte+degli+avvocati.pdf/0fdee427-fb50-7e41-fbd6-5bae7acec75c?t=1763380452292), [the CNF model client notice](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), [guidance for employment consultants](https://www.consulentidellavoro.it/home/storico-articoli/18989-trasparenza-e-responsabilita-nell-utilizzo-dell-ai-le-indicazioni-del-cno), [the FNOMCeO notice to doctors](https://portale.fnomceo.it/wp-content/uploads/2025/09/COM-92-2025.pdf).
+In Italian: [Law 132/2025 in the Official Gazette](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), [Legislative Decree 179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED), [the accountants' code of conduct](https://commercialisti.it/wp-content/uploads/2025/12/Codice-Deontologico_modifiche-2025_def.pdf) and [disciplinary code](https://commercialisti.it/wp-content/uploads/2025/12/Regolamento-sanzioni_modifiche-2025_def.pdf), [the CCBE guide for lawyers](https://www.consiglionazionaleforense.it/documents/20182/3593400/Guida+del+CCBE+sull%E2%80%99uso+dell%E2%80%99intelligenza+artificiale+generativa+da+parte+degli+avvocati.pdf/0fdee427-fb50-7e41-fbd6-5bae7acec75c?t=1763380452292), [the CNF model client notice](https://www.consiglionazionaleforense.it/documents/20182/0/schema+informativa+IA.docx/92bb4ec3-ee73-805e-ebc2-fc47c520c95f?t=1760361608874), [guidance for employment consultants](https://www.consulentidellavoro.it/home/storico-articoli/18989-trasparenza-e-responsabilita-nell-utilizzo-dell-ai-le-indicazioni-del-cno), [the FNOMCeO notice to doctors](https://portale.fnomceo.it/wp-content/uploads/2025/09/COM-92-2025.pdf).
 
 #### Products
 
@@ -41,7 +41,7 @@ Podz.AI for working on documents; from the Titanium suite, Titanium Profiles for
 
 #### Last review
 
-Rules and guidance checked on 23 December 2026.
+Rules and guidance checked on 25 December 2026. The texts on this page are for information only and do not constitute legal advice.
 
 *Guidance by profession*
 
@@ -57,7 +57,7 @@ The guide of the European bars (CCBE), translated by the Italian National Bar Co
 
 ### Accountants
 
-The code of conduct has governed AI since 21 November 2025, in Article 21, paragraphs 8, 9 and 10. The professional keeps control of the result and is fully responsible for it.
+The code of conduct has governed AI since 21 November 2025, in Article 21, paragraphs 8, 9 and 10. The professional keeps control of the result and is fully responsible for it. Suspension can last up to six months for those who let AI replace their own intellectual work or do not check sources and data, and up to three months for those who do not inform the client.
 
 - Sources and the reliability of the data are checked
 - Tools have adequate security and confidentiality measures
@@ -129,7 +129,7 @@ No. Podz.AI is not a medical device. In a medical practice it is used to work on
 
 ### Do I have to train the people in my firm?
 
-Yes. Article 4 of the AI Act asks anyone using AI systems at work to take measures that develop the skills of their staff, even in a firm of a few people. The [training courses](https://ggtechnologies.sm/en/training/) include a programme on the professional use of AI.
+Article 4 of the AI Act asks anyone using AI systems at work to take measures supporting the skills of their staff, even in a firm of a few people. It sets no level to be reached: the measures take into account each person's knowledge and the context of use. A documented course is one of these measures. The [training courses](https://ggtechnologies.sm/en/training/) include a programme on the professional use of AI.
 
 *Insights*
 

@@ -35,7 +35,7 @@ So the work starts from the process rather than the tool: where the code lives, 
 
 #### The apps
 
-The applications in the catalogue are published with their code and tests: [read them and try them](https://ggtechnologies.sm/en/app/). The licence is Apache-2.0, and PolyForm Shield for the business apps.
+The applications in the catalogue are published with their code and tests: [read them and try them](https://ggtechnologies.sm/en/app/). The licence is PolyForm Shield 1.0.0 for Survey Scope, Invoice Scope and Plan Scope, and Apache-2.0 for CSV Scope.
 
 #### The course
 

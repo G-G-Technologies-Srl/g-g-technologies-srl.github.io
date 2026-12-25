@@ -1,6 +1,6 @@
 ---
 title: "AI Act compliance after the Digital Omnibus — G&G Technologies"
-description: "AI Act compliance after the Digital Omnibus: the deadlines in force, staff training, transparency and the tools for documenting the use of AI."
+description: "AI Act compliance after the Digital Omnibus: the deadlines in force, Italy's 2026 decrees, training, transparency and tools for documenting the use of AI."
 publisher: "G&G Technologies"
 lang: en
 canonical: https://ggtechnologies.sm/en/services/ai-act/
@@ -29,6 +29,10 @@ The obligations for high-risk systems listed in Annex III, such as those used in
 
 In Italy the AI Act sits alongside Law 132/2025, in force since 10 October 2025, and Legislative Decree 179/2026, in force since 23 October 2026, which sets out the penalties and names the authorities: the National Cybersecurity Agency (ACN) supervises the market and is the contact point with the European Union, the Agency for Digital Italy (AgID) is the notifying authority. Law 132/2025 lays down rules for employment, healthcare, the liberal professions and public administration, without adding obligations for AI systems beyond the AI Act.
 
+Three further legislative decrees entered into force in 2026. Decree 160/2026, since 30 September, introduces a criminal offence for high-risk systems only: it punishes failure to adopt the security measures, including through gross negligence, where this endangers people's lives or safety. For professional users it punishes the intentional failure to provide human oversight. In claims for damage caused by any AI system, moreover, the judge may order records and documentation to be produced, including by a third party.
+
+Decree 208/2026, since 2 December, includes in the workplace risk assessment the risks arising from automated monitoring and decision-making systems. Decree 211/2026, since 6 December, treats software too as a product for the purposes of liability for defects, which protects natural persons. The new rules apply to products placed on the market from 9 December 2026.
+
 #### AI Act
 
 Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI), in force since 27 July 2026.
@@ -39,11 +43,15 @@ Annex III systems from 2 December 2027; systems built into regulated products fr
 
 #### In Italy
 
-Law 132/2025 and Legislative Decree 179/2026; ACN for market surveillance, AgID as notifying authority.
+Law 132/2025 and Legislative Decrees 160, 179, 208 and 211 of 2026; ACN for market surveillance, AgID as notifying authority.
+
+#### Sources
+
+[Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng). In Italian: [Law 132/2025](https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf), Legislative Decrees [160/2026](https://www.normattiva.it/eli/id/2026/09/15/26G00179/CONSOLIDATED), [179/2026](https://www.normattiva.it/eli/id/2026/10/08/26G00200/CONSOLIDATED), [208/2026](https://www.normattiva.it/eli/id/2026/11/14/26G00224/CONSOLIDATED) and [211/2026](https://www.normattiva.it/eli/id/2026/11/21/26G00231/CONSOLIDATED).
 
 #### Last review
 
-Timeline checked on 19 December 2026.
+Timeline and Italian rules checked on 25 December 2026. The texts on this page are for information only and do not constitute legal advice.
 
 *The obligations in force*
 
@@ -51,7 +59,7 @@ Timeline checked on 19 December 2026.
 
 ### Staff AI literacy
 
-Article 4, rewritten by the Digital Omnibus, requires organisations that use AI systems to take measures supporting their staff's skills. It sets no minimum level, but the measures must be demonstrable.
+Article 4, rewritten by the Digital Omnibus, requires organisations that use AI systems to take measures supporting their staff's skills. It sets no level to be reached. A record of the activities carried out helps to demonstrate the measures taken.
 
 - Training suited to the role and the context of use
 - Records of the activities carried out
@@ -101,7 +109,7 @@ For each system, the organisation's role is established, provider or deployer (t
 
 ### Train the staff
 
-The people who use the systems attend courses suited to their role, as Article 4 requires, and the activities carried out are recorded.
+The people who use the systems attend courses suited to their role. Training is one of the measures for applying Article 4, and the activities carried out are recorded.
 
 04
 
@@ -123,11 +131,11 @@ Yes, to a limited extent. As a user you are bound by the AI literacy duty in Art
 
 ### What penalties does the AI Act provide for?
 
-Up to 35 million euros or 7% of worldwide annual turnover for prohibited practices, up to 15 million or 3% for the other obligations, and up to 7.5 million or 1% for incorrect information supplied to the authorities. For SMEs the lower of the two amounts applies. In Italy the penalties are governed by Legislative Decree 179/2026.
+Up to 35 million euros or 7% of worldwide annual turnover for prohibited practices, up to 15 million or 3% for the high-risk and transparency obligations, and up to 7.5 million or 1% for incorrect information supplied to the authorities. For SMEs the lower of the two amounts applies. In Italy the penalties are governed by Legislative Decree 179/2026. Liability for damages is added to them: where the damage results from the breach of an AI Act obligation, the causal link is presumed unless proven otherwise (Legislative Decree 160/2026, Article 18).
 
 ### Does Italian law add obligations to the AI Act?
 
-Not for AI systems: Article 3 of Law 132/2025 rules that out. It does lay down sector rules: employers inform workers about the use of AI, professionals inform their clients, and in healthcare and public administration the decision stays with a person.
+Law 132/2025 adds none for AI systems: Article 3 rules that out. It does lay down sector rules. Professionals inform their clients, and in healthcare and public administration the decision stays with a person. Employers inform workers in the cases set out in Article 1-bis of Legislative Decree 152/1997, that is, when they use fully automated decision-making or monitoring systems. Legislative Decree 179/2026 also reserves final decisions on the employment relationship to a person. Searching for and selecting candidates are not among these decisions, but under the AI Act they are a high-risk use.
 
 *Insights*
 

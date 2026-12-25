@@ -21,7 +21,7 @@ Or write to us: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## Compliance depends on how a model is used more than on the model itself.
 
-Claude, from Anthropic, and ChatGPT, from OpenAI, come with different terms depending on the plan. Personal plans follow consumer terms. Business plans and API access, the direct link between your software and the model, instead come with a data processing agreement (DPA), under which the provider acts as processor within the meaning of Article 28 of the GDPR, and by default they do not use customer data to train models.
+Claude, from Anthropic, and ChatGPT, from OpenAI, come with different terms depending on the plan. Personal plans follow consumer terms. For residents of the European Economic Area or Switzerland, Anthropic's consumer terms exclude commercial or professional use. Business plans and API access, the direct link between your software and the model, instead come with a data processing agreement (DPA), under which the provider acts as processor within the meaning of Article 28 of the GDPR, and by default they do not use customer data to train models.
 
 The place of processing changes too. OpenAI offers European data residency for new ChatGPT Enterprise and Edu workspaces and for new API projects in the European region, with processing in Europe on eligible plans. Anthropic stores data in the United States; processing of Claude in a European region is available through Amazon Bedrock and Google Cloud.
 
@@ -69,7 +69,7 @@ On the Mac it allows AI applications to reach only authorised destinations, read
 
 ### Usage policy and training
 
-A written usage policy sets out which tools and which data are allowed; training makes it workable, as Article 4 of the AI Act requires.
+A written usage policy sets out which tools and which data are allowed. Training helps people to follow it, and is one of the measures for applying Article 4 of the AI Act.
 
 - A list of approved tools, accounts and data
 - The client notice required by Italian Law 132/2025
@@ -109,7 +109,7 @@ The usage policy, the entries in the record of processing and the updated notice
 
 ### Can I use ChatGPT or Claude with a personal account for work?
 
-Not for your clients' personal data. Personal plans follow consumer terms and come with no data processing agreement. Work calls for a business plan or API access, with the agreement signed.
+Not for your clients' personal data. Personal plans follow consumer terms and come with no data processing agreement. For Claude the rule is broader: [Anthropic's terms](https://assets.claude.com/399b2834d66aef85393d3c0ebe02a68c58dd59a3.pdf) for residents of the European Economic Area or Switzerland exclude commercial or professional use. Work calls for a business plan or API access, with the agreement signed.
 
 ### Can ChatGPT process data in Europe?
 

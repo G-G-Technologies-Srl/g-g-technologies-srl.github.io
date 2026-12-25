@@ -21,7 +21,7 @@ Oppure scriveteci: [info@ggtechnologies.sm](mailto:info@ggtechnologies.sm)
 
 ## La conformità dipende dal modo d'uso più che dal modello.
 
-Claude, di Anthropic, e ChatGPT, di OpenAI, offrono condizioni diverse a seconda del piano. I piani personali seguono condizioni per i consumatori. I piani aziendali e l'accesso tramite API, cioè il collegamento diretto fra il vostro software e il modello, prevedono invece un accordo sul trattamento dei dati (in inglese DPA), con cui il fornitore agisce come responsabile del trattamento ai sensi dell'articolo 28 del GDPR, e per impostazione predefinita non usano i dati dei clienti per addestrare i modelli.
+Claude, di Anthropic, e ChatGPT, di OpenAI, offrono condizioni diverse a seconda del piano. I piani personali seguono condizioni per i consumatori. Per chi risiede nello Spazio economico europeo o in Svizzera, quelle di Anthropic escludono l'uso commerciale o professionale. I piani aziendali e l'accesso tramite API, cioè il collegamento diretto fra il vostro software e il modello, prevedono invece un accordo sul trattamento dei dati (in inglese DPA), con cui il fornitore agisce come responsabile del trattamento ai sensi dell'articolo 28 del GDPR, e per impostazione predefinita non usano i dati dei clienti per addestrare i modelli.
 
 Cambia anche il luogo del trattamento. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea, con l'elaborazione in Europa sui piani idonei. Anthropic conserva i dati negli Stati Uniti; l'elaborazione di Claude in una regione europea è disponibile tramite Amazon Bedrock e Google Cloud.
 
@@ -69,7 +69,7 @@ Sul Mac consente alle applicazioni AI solo le destinazioni autorizzate, legge in
 
 ### Regole d'uso e formazione
 
-Una regola d'uso scritta stabilisce quali strumenti e quali dati sono ammessi; la formazione la rende applicabile, come chiede l'articolo 4 dell'AI Act.
+Una regola d'uso scritta stabilisce quali strumenti e quali dati sono ammessi. La formazione aiuta a rispettarla, ed è una delle misure con cui si applica l'articolo 4 dell'AI Act.
 
 - Elenco di strumenti, account e dati ammessi
 - Informativa ai clienti prevista dalla legge 132/2025
@@ -109,7 +109,7 @@ Si scrivono la regola d'uso, le voci del registro dei trattamenti e le informati
 
 ### Posso usare ChatGPT o Claude con un account personale per lavoro?
 
-Per i dati personali dei clienti, no. I piani personali seguono condizioni per i consumatori e non prevedono un accordo sul trattamento dei dati. Per il lavoro servono un piano aziendale o l'accesso tramite API, con l'accordo sottoscritto.
+Per i dati personali dei clienti, no. I piani personali seguono condizioni per i consumatori e non prevedono un accordo sul trattamento dei dati. Per Claude la regola è più ampia: le [condizioni di Anthropic](https://assets.claude.com/399b2834d66aef85393d3c0ebe02a68c58dd59a3.pdf) per chi risiede nello Spazio economico europeo o in Svizzera escludono l'uso commerciale o professionale. Per il lavoro servono un piano aziendale o l'accesso tramite API, con l'accordo sottoscritto.
 
 ### ChatGPT può trattare i dati in Europa?
 

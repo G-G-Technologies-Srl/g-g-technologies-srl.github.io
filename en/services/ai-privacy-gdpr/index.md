@@ -105,7 +105,7 @@ On the basis of the classification, the choice is made between a local model, a 
 
 ### Install and document
 
-The tools are installed, the people who will use them are trained, as Article 4 of the AI Act requires, and the documentation for the data controller is prepared.
+The tools are installed, the people who will use them are trained and the documentation for the data controller is prepared. Training is one of the measures for applying Article 4 of the AI Act.
 
 *FAQ*
 
@@ -129,7 +129,7 @@ In Italy, if you practise a liberal profession, yes. Article 13 of Law 132/2025 
 
 ### What do I need to be able to show if there is an inspection?
 
-Which tools are used, on which data, on which lawful basis and with which security measures. This is why the tools we propose keep a record of decisions: Podz.AI shows in every conversation what was protected, and Titanium Fences will record every connection it allows or blocks.
+Which tools are used, on which data, on which lawful basis and with which security measures. This is why the tools we propose keep a record of decisions: Podz.AI shows in every conversation what was protected, and Titanium Fences, coming soon, records every connection it allows or blocks.
 
 *Insights*
 
