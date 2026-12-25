@@ -42,7 +42,7 @@ Windows, macOS e Linux. Apple verifica i pacchetti per macOS prima della pubblic
 
 #### Prezzo
 
-Licenza perpetua: 2.400 € una tantum per postazione, IVA esclusa. Sconti da 3 postazioni.
+La licenza costa 199 € l'anno per postazione, IVA esclusa, con le nuove versioni comprese. L'avvio in studio è facoltativo e costa 1.600 €.
 
 #### Origine
 
@@ -126,7 +126,7 @@ Sì, con la vostra chiave API di Anthropic o di OpenAI. G&G non rivende il servi
 
 ### Quanto costa?
 
-La licenza è perpetua: 2.400 € una tantum per postazione, IVA esclusa, con 12 mesi di aggiornamenti inclusi. Dopo, il rinnovo è facoltativo — 900 € l'anno per continuare a ricevere le nuove versioni; se non rinnovate, la versione che avete resta vostra. Sconti a volume da 3 postazioni: [prezzi e condizioni](https://ggtechnologies.sm/digisense-releases/pricing.html).
+La licenza costa 199 € l'anno per postazione, IVA esclusa, e comprende le nuove versioni. L'avvio in studio è facoltativo e costa 1.600 €: comprende una giornata nella vostra sede, due ore di formazione e sessanta giorni di assistenza. Il listino completo è nella pagina [prezzi e condizioni](https://ggtechnologies.sm/digisense-releases/pricing.html).
 
 ### Dove trovo download e documentazione?
 

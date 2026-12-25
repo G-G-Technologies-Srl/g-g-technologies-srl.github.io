@@ -42,7 +42,7 @@ Windows, macOS and Linux. Apple checks the macOS packages before release (notari
 
 #### Price
 
-Perpetual licence: €2,400 one-time per seat, VAT excluded. Discounts from 3 seats.
+The licence costs €199 a year per seat, VAT excluded, with new versions included. The on-site setup is optional and costs €1,600.
 
 #### Origin
 
@@ -126,7 +126,7 @@ Yes, with your own Anthropic or OpenAI API key. G&G does not resell the service:
 
 ### How much does it cost?
 
-The licence is perpetual: €2,400 one-time per seat, VAT excluded, with 12 months of updates included. After that, renewal is optional — €900 a year to keep receiving new versions; if you do not renew, the version you have stays yours. Volume discounts from 3 seats: [prices and terms](https://ggtechnologies.sm/digisense-releases/pricing.html).
+The licence costs €199 a year per seat, VAT excluded, and includes new versions. The on-site setup is optional and costs €1,600: it includes one day at your office, two hours of training and sixty days of assistance. The full price list is on the page [prices and terms](https://ggtechnologies.sm/digisense-releases/pricing.html).
 
 ### Where do I find downloads and documentation?
 
