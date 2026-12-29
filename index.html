@@ -911,6 +911,9 @@
     .stat .num { background: none; color: var(--text); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
     .hero-stats { flex-wrap: nowrap; gap: 32px; }
     .shot-frame { margin: 0; }
+    /* A screenshot that opens in the viewer (assets/viewer.js): the link is as large as the picture. */
+    a[data-zoom] { display: block; }
+    a[data-zoom]:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 14px; }
     .shot-frame img {
       display: block; width: 100%; height: auto;
       border: 1px solid var(--border-strong); border-radius: 14px;
@@ -1091,8 +1094,8 @@
         </div>
 
         <figure class="shot-frame">
-          <span class="it"><img src="/assets/shot-podz-it.webp" width="1600" height="1000" decoding="async"
-               alt="Podz.AI: l'Assistente Legale segnala tre clausole di un contratto, con i dati personali mascherati prima dell'invio"></span>
+          <span class="it"><a href="/assets/shot-podz-it.webp" target="_blank" rel="noopener" data-zoom><img src="/assets/shot-podz-it.webp" width="1600" height="1000" decoding="async"
+               alt="Podz.AI: l'Assistente Legale segnala tre clausole di un contratto, con i dati personali mascherati prima dell'invio"></a></span>
           
           <figcaption class="it">Podz.AI legge un contratto e maschera i dati personali prima dell'invio al motore cloud.</figcaption>
           
@@ -1774,5 +1777,6 @@
       }
     })();
   </script>
+  <script src="/assets/viewer.js?v=002.b423ee22" defer></script>
 </body>
 </html>

@@ -807,6 +807,9 @@
     .stat .num { background: none; color: var(--text); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
     .hero-stats { flex-wrap: nowrap; gap: 32px; }
     .shot-frame { margin: 0; }
+    /* A screenshot that opens in the viewer (assets/viewer.js): the link is as large as the picture. */
+    a[data-zoom] { display: block; }
+    a[data-zoom]:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 14px; }
     .shot-frame img {
       display: block; width: 100%; height: auto;
       border: 1px solid var(--border-strong); border-radius: 14px;
@@ -1029,8 +1032,8 @@ section.tinted {
 
 /* A screenshot inside an article, written in the Markdown as ![caption](file). Same box as the
    screenshot on an app's scheda — the minor panel recipe, 1px border and --radius — because it is
-   the same kind of picture. The image opens full size in a new tab: a 1600px screen shown at the
-   width of the prose is legible, but the detail is in the original. */
+   the same kind of picture. The image opens in the viewer, over the page: a 1600px screen shown at
+   the width of the prose is legible, but the detail is in the original. */
 .article-shot { margin: 34px 0; }
 .article-shot a { display: block; }
 .article-shot img {
