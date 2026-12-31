@@ -75,6 +75,18 @@ Coming soon · Licensed · macOS
 
 [How to tell what is slowing a Mac down →](https://ggtechnologies.sm/en/insights/titanium-monitor-mac/) [How to use several Claude accounts →](https://ggtechnologies.sm/en/insights/multiple-claude-accounts/)
 
+*Private communication*
+
+## Private messages and files, from person to person.
+
+### Krikri
+
+Krikri is for writing to each other and sending files in private, between friends, professionals, companies and institutions. Messages and files travel encrypted and stay on the computers of the people in the conversation. To confirm who is on the other side, the app shows each person a code: if the two codes match when compared in person or by phone, the identity is confirmed.
+
+Coming soon · macOS · Windows · Linux
+
+- [Krikri website ↗](https://ggtechnologies.sm/titanium_krikri/en/)
+
 *Business tools*
 
 ## Free apps for projects, invoices, questionnaires and CSV files.

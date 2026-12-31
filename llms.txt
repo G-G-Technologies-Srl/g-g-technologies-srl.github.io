@@ -22,6 +22,7 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Podz.AI: agenti AI per i vostri documenti](https://ggtechnologies.sm/podz-ai/index.md): Podz.AI, la postazione di lavoro con AI di G&G Technologies: agenti AI sul vostro computer, motore locale o cloud e dati personali protetti prima dell'invio.
 - [Prodotti: Podz.AI, Titanium e app gratuite](https://ggtechnologies.sm/prodotti/index.md): I prodotti di G&G Technologies: Podz.AI per l'intelligenza artificiale sul vostro computer, le utility della suite Titanium e le app gratuite nel browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium è la suite di app desktop di G&G Technologies: la pagina dei download elenca l'ultima versione di ogni app ed è anche il canale di aggiornamento delle app.
+- [Krikri](https://ggtechnologies.sm/titanium_krikri/): Krikri è l'app di G&G Technologies per scambiare messaggi e file riservati da persona a persona. In arrivo per macOS, Windows e Linux.
 
 ## Servizi e progetti (italiano)
 
@@ -87,6 +88,7 @@ Contatti / Contact: info@ggtechnologies.sm
 - [Podz.AI: AI agents for your documents](https://ggtechnologies.sm/en/podz-ai/index.md): Podz.AI, the AI workstation by G&G Technologies: AI agents on your own computer, a local or cloud engine and personal data protected before it is sent.
 - [Products: Podz.AI, Titanium and free apps](https://ggtechnologies.sm/en/products/index.md): G&G Technologies products: Podz.AI for artificial intelligence on your own computer, the utilities of the Titanium suite and free apps in the browser.
 - [Titanium](https://ggtechnologies.sm/gg-releases/llms.txt): Titanium is the G&G Technologies desktop app suite: the download page lists the latest version of each app and is also the update channel for the apps.
+- [Krikri](https://ggtechnologies.sm/titanium_krikri/en/): Krikri is the G&G Technologies app for exchanging private messages and files from person to person. Coming to macOS, Windows and Linux.
 
 ## Services and projects (English)
 
