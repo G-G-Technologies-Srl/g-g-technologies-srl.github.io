@@ -1,6 +1,6 @@
 ---
 title: "AI on-premise: modelli sui vostri server — G&G Technologies"
-description: "AI on-premise, cioè in sede: i modelli vengono eseguiti sui vostri server e i documenti restano nella vostra infrastruttura. Progettazione europea."
+description: "AI on-premise, cioè in sede: i modelli vengono eseguiti sui vostri server e i documenti restano nella vostra infrastruttura. Progettiamo a San Marino."
 publisher: "G&G Technologies"
 lang: it
 canonical: https://ggtechnologies.sm/servizi/ai-on-premise/

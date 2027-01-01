@@ -115,6 +115,10 @@ Si scrivono la regola d'uso, le voci del registro dei trattamenti e le informati
 
 Per i dati personali dei clienti, no. I piani personali seguono condizioni per i consumatori e non prevedono un accordo sul trattamento dei dati. Per Claude la regola è più ampia: le [condizioni di Anthropic](https://assets.claude.com/399b2834d66aef85393d3c0ebe02a68c58dd59a3.pdf) per chi risiede nello Spazio economico europeo o in Svizzera escludono l'uso commerciale o professionale. Per il lavoro servono un piano aziendale o l'accesso tramite API, con l'accordo sottoscritto.
 
+### Posso incollare i dati di un cliente in ChatGPT o Claude?
+
+Con un piano aziendale o tramite API sì, dopo aver sottoscritto l'accordo sul trattamento dei dati e aver valutato quali dati servono al compito. I dati dei clienti che il compito non richiede si sostituiscono con segnaposto prima dell'invio: è una pseudonimizzazione, che riduce il rischio mentre il GDPR continua ad applicarsi. Per i professionisti la legge 132/2025 chiede anche di informare il cliente; le regole sono nella pagina [AI negli studi professionali](https://ggtechnologies.sm/servizi/ai-studi-professionali/).
+
 ### ChatGPT può trattare i dati in Europa?
 
 Sì, sui piani idonei. OpenAI offre la residenza dei dati in Europa per i nuovi spazi di lavoro di ChatGPT Enterprise ed Edu e per i nuovi progetti API nella regione europea. Per gli altri piani la disponibilità va verificata piano per piano.

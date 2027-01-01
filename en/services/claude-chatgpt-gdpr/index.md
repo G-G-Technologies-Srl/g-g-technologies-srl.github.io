@@ -115,6 +115,10 @@ The usage policy, the entries in the record of processing and the updated notice
 
 Not for your clients' personal data. Personal plans follow consumer terms and come with no data processing agreement. For Claude the rule is broader: [Anthropic's terms](https://assets.claude.com/399b2834d66aef85393d3c0ebe02a68c58dd59a3.pdf) for residents of the European Economic Area or Switzerland exclude commercial or professional use. Work calls for a business plan or API access, with the agreement signed.
 
+### Can I paste a client's data into ChatGPT or Claude?
+
+With a business plan or through the API, yes, once the data processing agreement is signed and you have assessed which data the task needs. Client data the task does not need is replaced with placeholders before it is sent: this is pseudonymisation, which reduces the risk while the GDPR continues to apply. For professionals, Italian Law 132/2025 also requires the client to be informed; the rules are on the page [AI in professional firms](https://ggtechnologies.sm/en/services/ai-professional-firms/).
+
 ### Can ChatGPT process data in Europe?
 
 Yes, on eligible plans. OpenAI offers European data residency for new ChatGPT Enterprise and Edu workspaces and for new API projects in the European region. For other plans, availability has to be checked plan by plan.
